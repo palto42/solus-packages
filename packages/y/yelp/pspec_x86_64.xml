@@ -355,7 +355,7 @@
 </Description>
         <PartOf>programming.devel</PartOf>
         <RuntimeDependencies>
-            <Dependency release="36">yelp</Dependency>
+            <Dependency release="38">yelp</Dependency>
         </RuntimeDependencies>
         <Files>
             <Path fileType="header">/usr/include/libyelp-1/yelp-bookmarks.h</Path>
@@ -380,9 +380,9 @@
         </Files>
     </Package>
     <History>
-        <Update release="36">
-            <Date>2026-05-12</Date>
-            <Version>49.1</Version>
+        <Update release="38">
+            <Date>2026-09-18</Date>
+            <Version>49.2</Version>
             <Comment>Packaging update</Comment>
             <Name>Joey Riches</Name>
             <Email>josephriches@gmail.com</Email>

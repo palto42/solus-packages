@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kirigami-addons
-version    : 1.13.1
-release    : 25
+version    : 1.16.2
+release    : 32
 source     :
-    - https://download.kde.org/stable/kirigami-addons/kirigami-addons-1.13.1.tar.xz : 76026f0abe8c948208ce75a02a9ecac60c618ac5288ca546e09da64bc4af7050
+    - https://download.kde.org/stable/kirigami-addons/kirigami-addons-1.16.2.tar.xz : 71e5c4dcadfb73547450bae0f8bfe3688832045aa7a84e5b9027fe9d810a9673
 homepage   : https://invent.kde.org/libraries/kirigami-addons
 license    :
     - BSD-3-Clause

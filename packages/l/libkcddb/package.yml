@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : libkcddb
-version    : 26.04.3
-release    : 97
+version    : 26.08.3
+release    : 100
 source     :
-    - https://download.kde.org/stable/release-service/26.04.3/src/libkcddb-26.04.3.tar.xz : c5af21abfc86438c576c84846f95d895c10e9be9d5f40bac5df45000b993c38d
+    - https://download.kde.org/stable/release-service/26.08.3/src/libkcddb-26.08.3.tar.xz : 8c8b77ac7e907f8f660cd6adebe4095b38f7394018b5d026ab236d52b9ab1c9f
 homepage   : https://kde.org/
 license    :
     - BSD-3-Clause

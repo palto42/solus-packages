@@ -6,7 +6,7 @@
             <Name>Jakob Gezelius</Name>
             <Email>jakob@knugen.nu</Email>
         </Packager>
-        <License>GPL-2.0-or-later</License>
+        <License>GPL-3.0-or-later</License>
         <PartOf>games.emulator</PartOf>
         <Summary xml:lang="en">An open-source 3DS emulator project based on Citra</Summary>
         <Description xml:lang="en">Azahar is an open-source 3DS emulator project based on Citra. It was created from the merging of PabloMK7&apos;s Citra fork and the Lime3DS project, both of which emerged shortly after Citra was taken down.
@@ -26,7 +26,7 @@
             <Path fileType="data">/usr/share/applications/org.azahar_emu.Azahar.desktop</Path>
             <Path fileType="data">/usr/share/icons/hicolor/512x512/apps/org.azahar_emu.Azahar.png</Path>
             <Path fileType="data">/usr/share/icons/hicolor/scalable/apps/org.azahar_emu.Azahar.svg</Path>
-            <Path fileType="data">/usr/share/licenses/azahar/license.txt</Path>
+            <Path fileType="data">/usr/share/licenses/azahar/LICENSE.txt</Path>
             <Path fileType="data">/usr/share/metainfo/org.azahar_emu.Azahar.metainfo.xml</Path>
             <Path fileType="data">/usr/share/mime/packages/org.azahar_emu.Azahar.xml</Path>
         </Files>
@@ -36,9 +36,9 @@
         </Replaces>
     </Package>
     <History>
-        <Update release="18">
-            <Date>2026-07-17</Date>
-            <Version>2125.1.3</Version>
+        <Update release="28">
+            <Date>2026-12-01</Date>
+            <Version>2127.1</Version>
             <Comment>Packaging update</Comment>
             <Name>Jakob Gezelius</Name>
             <Email>jakob@knugen.nu</Email>

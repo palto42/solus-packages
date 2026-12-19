@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : extra-cmake-modules
-version    : 6.28.0
-release    : 110
+version    : 6.33.0
+release    : 115
 source     :
-    - https://download.kde.org/stable/frameworks/6.28/extra-cmake-modules-6.28.0.tar.xz : a32e24b267e8528d0253bc8df18bdc00e676560a43b796533e1b1406f4eef4db
+    - https://download.kde.org/stable/frameworks/6.33/extra-cmake-modules-6.33.0.tar.xz : fac715dbed88a9faa8ca0c43d7c2fc83d748707a5038178c472ed469cef6fd12
 homepage   : https://community.kde.org/Frameworks
 license    :
     - BSD-2-Clause

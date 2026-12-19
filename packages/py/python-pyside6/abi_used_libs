@@ -13,6 +13,7 @@ libQt6DataVisualization.so.6
 libQt6Designer.so.6
 libQt6Gui.so.6
 libQt6Help.so.6
+libQt6LabsStyleKit.so.6
 libQt6Location.so.6
 libQt6Multimedia.so.6
 libQt6MultimediaWidgets.so.6
@@ -53,10 +54,10 @@ libQt6WebView.so.6
 libQt6Widgets.so.6
 libQt6Xml.so.6
 libc.so.6
-libclang.so.21.1
+libclang.so.22.1
 libgcc_s.so.1
 libm.so.6
 libpython3.14.so.1.0
 libstdc++.so.6
-libxml2.so.2
+libxml2.so.16
 libxslt.so.1

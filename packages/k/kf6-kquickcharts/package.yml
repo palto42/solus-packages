@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kf6-kquickcharts
-version    : 6.28.0
-release    : 37
+version    : 6.33.0
+release    : 45
 source     :
-    - https://download.kde.org/stable/frameworks/6.28/kquickcharts-6.28.0.tar.xz : c5d361d90861b4cd3db861568da5279ae2b1cb953e874126c15abbd7138378e5
+    - https://download.kde.org/stable/frameworks/6.33/kquickcharts-6.33.0.tar.xz : 159ffa25099f9bf45888e437ed48fc1a95cada9bb643bf49b78e224e24fc8f21
 homepage   : https://community.kde.org/Frameworks
 license    :
     - BSD-2-Clause

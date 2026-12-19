@@ -1,0 +1,12 @@
+diff --git extras/pkgconfig/slang-compiler.pc.in extras/pkgconfig/slang-compiler.pc.in
+index fdd916f..87afc50 100644
+--- slang-orig/extras/pkgconfig/slang-compiler.pc.in
++++ slang-work/extras/pkgconfig/slang-compiler.pc.in
+@@ -1,6 +1,6 @@
+ prefix=${pcfiledir}/../..
+ exec_prefix=${prefix}
+-libdir=${prefix}/lib
++libdir=${prefix}/@CMAKE_INSTALL_LIBDIR@
+ includedir=@SLANG_PC_INCLUDEDIR@
+ 
+ Name: slang-compiler

@@ -1,5 +1,5 @@
 libX11.so.6
-libaccountsservice.so.0
+libaccountsservice.so.1
 libadwaita-1.so.0
 libc.so.6
 libcairo.so.2
@@ -15,6 +15,7 @@ libglib-2.0.so.0
 libgnome-bg-4.so.2
 libgnome-bluetooth-ui-3.0.so.13
 libgnome-desktop-4.so.2
+libgnome-qr-gtk-4.so.0
 libgnutls.so.30
 libgoa-1.0.so.0
 libgoa-backend-1.0.so.2
@@ -43,4 +44,4 @@ libudisks2.so.0
 libupower-glib.so.3
 libwacom.so.9
 libwayland-client.so.0
-libxml2.so.2
+libxml2.so.16

@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : protonmail-bridge
-version    : 3.25.0
-release    : 36
+version    : 3.27.1
+release    : 40
 source     :
-    - https://github.com/ProtonMail/proton-bridge/archive/refs/tags/v3.25.0.tar.gz : a73fea9d1868f59c36852f438e3f8a2d96a3c4e26822382f0be466edc7021bd5
+    - https://github.com/ProtonMail/proton-bridge/archive/refs/tags/v3.27.1.tar.gz : 57191e08f5f3204d414aabe54972ea18d9e1dd76d7f71d21a1456a280aa52605
 homepage   : https://proton.me/mail/bridge
 license    : GPL-3.0-or-later
 component  : network.mail
@@ -68,7 +68,7 @@ build      : |
         ./cmd/Desktop-Bridge/
 
     pushd internal/frontend/bridge-gui/bridge-gui
-    %ninja_build
+    %cmake_build
 install    : |
     %install_bin proton-bridge
     %install_exe internal/frontend/bridge-gui/bridge-gui/solusBuildDir/bridge-gui ${installdir}/usr/bin/protonmail-bridge

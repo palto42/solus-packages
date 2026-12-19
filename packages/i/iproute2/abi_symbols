@@ -187,6 +187,7 @@ genl:print_color_tv
 genl:print_color_u64
 genl:print_color_uint
 genl:print_escape_buf
+genl:print_hexstring
 genl:print_indent
 genl:print_name_and_link
 genl:print_nl
@@ -239,6 +240,7 @@ genl:rtnl_linkdump_req_filter
 genl:rtnl_linkdump_req_filter_fn
 genl:rtnl_listen
 genl:rtnl_listen_all_nsid
+genl:rtnl_mcaddrdump_req
 genl:rtnl_mdbdump_req
 genl:rtnl_neighdump_req
 genl:rtnl_neightbldump_req
@@ -594,6 +596,7 @@ ip:open_fds_close
 ip:open_json_array
 ip:open_json_object
 ip:oper_state_color
+ip:ovpn_link_util
 ip:parse_mapping
 ip:parse_mapping_gen
 ip:parse_mapping_num_all
@@ -629,6 +632,7 @@ ip:print_color_u64
 ip:print_color_uint
 ip:print_escape_buf
 ip:print_headers
+ip:print_hexstring
 ip:print_indent
 ip:print_linkinfo
 ip:print_mpls_link_stats
@@ -696,6 +700,7 @@ ip:rtnl_linkdump_req_filter
 ip:rtnl_linkdump_req_filter_fn
 ip:rtnl_listen
 ip:rtnl_listen_all_nsid
+ip:rtnl_mcaddrdump_req
 ip:rtnl_mdbdump_req
 ip:rtnl_neighdump_req
 ip:rtnl_neightbldump_req
@@ -985,6 +990,7 @@ rtmon:print_color_tv
 rtmon:print_color_u64
 rtmon:print_color_uint
 rtmon:print_escape_buf
+rtmon:print_hexstring
 rtmon:print_indent
 rtmon:print_name_and_link
 rtmon:print_nl
@@ -1037,6 +1043,7 @@ rtmon:rtnl_linkdump_req_filter
 rtmon:rtnl_linkdump_req_filter_fn
 rtmon:rtnl_listen
 rtmon:rtnl_listen_all_nsid
+rtmon:rtnl_mcaddrdump_req
 rtmon:rtnl_mdbdump_req
 rtmon:rtnl_neighdump_req
 rtmon:rtnl_neightbldump_req
@@ -1446,6 +1453,7 @@ tc:print_ematch
 tc:print_escape_buf
 tc:print_ext_msg
 tc:print_filter
+tc:print_hexstring
 tc:print_indent
 tc:print_masked_be16
 tc:print_masked_u16
@@ -1524,6 +1532,7 @@ tc:rtnl_linkdump_req_filter
 tc:rtnl_linkdump_req_filter_fn
 tc:rtnl_listen
 tc:rtnl_listen_all_nsid
+tc:rtnl_mcaddrdump_req
 tc:rtnl_mdbdump_req
 tc:rtnl_neighdump_req
 tc:rtnl_neightbldump_req

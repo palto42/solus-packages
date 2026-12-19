@@ -33,6 +33,7 @@ libX11.so.6:XDefaultDepthOfScreen
 libX11.so.6:XDefaultGCOfScreen
 libX11.so.6:XDefaultScreenOfDisplay
 libX11.so.6:XDefaultVisualOfScreen
+libX11.so.6:XDeleteContext
 libX11.so.6:XDeleteProperty
 libX11.so.6:XDestroyIC
 libX11.so.6:XDestroyRegion
@@ -54,6 +55,7 @@ libX11.so.6:XFillPolygon
 libX11.so.6:XFillRectangle
 libX11.so.6:XFillRectangles
 libX11.so.6:XFilterEvent
+libX11.so.6:XFindContext
 libX11.so.6:XFlush
 libX11.so.6:XFree
 libX11.so.6:XFreeColormap
@@ -129,6 +131,7 @@ libX11.so.6:XResizeWindow
 libX11.so.6:XRestackWindows
 libX11.so.6:XRootWindow
 libX11.so.6:XRootWindowOfScreen
+libX11.so.6:XSaveContext
 libX11.so.6:XScreenCount
 libX11.so.6:XScreenNumberOfScreen
 libX11.so.6:XSelectInput
@@ -189,6 +192,7 @@ libX11.so.6:XkbTranslateKeyCode
 libX11.so.6:XmbDrawString
 libX11.so.6:XmbLookupString
 libX11.so.6:XmbResetIC
+libX11.so.6:XrmUniqueQuark
 libX11.so.6:Xutf8TextListToTextProperty
 libXext.so.6:XShapeCombineMask
 libXext.so.6:XShapeCombineRectangles
@@ -403,7 +407,6 @@ libc.so.6:calloc
 libc.so.6:chdir
 libc.so.6:chmod
 libc.so.6:chown
-libc.so.6:clock_getres
 libc.so.6:clock_gettime
 libc.so.6:close
 libc.so.6:closedir
@@ -544,11 +547,10 @@ libc.so.6:open64
 libc.so.6:open_memstream
 libc.so.6:opendir
 libc.so.6:pathconf
-libc.so.6:pclose
 libc.so.6:perror
 libc.so.6:pipe
+libc.so.6:pipe2
 libc.so.6:poll
-libc.so.6:popen
 libc.so.6:posix_fadvise64
 libc.so.6:posix_fallocate64
 libc.so.6:posix_spawn
@@ -907,7 +909,6 @@ libstdc++.so.6:_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE8_M_eraseEmm
 libstdc++.so.6:_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_appendEPKcm
 libstdc++.so.6:_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_assignERKS4_
 libstdc++.so.6:_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_createERmm
-libstdc++.so.6:_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_mutateEmmPKcm
 libstdc++.so.6:_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEaSEOS4_
 libstdc++.so.6:_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEaSEPKc
 libstdc++.so.6:_ZNSt7__cxx1118basic_stringstreamIcSt11char_traitsIcESaIcEEC1Ev

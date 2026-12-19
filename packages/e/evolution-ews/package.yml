@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : evolution-ews
-version    : 3.60.2
-release    : 73
+version    : 3.62.2
+release    : 78
 source     :
-    - https://download.gnome.org/sources/evolution-ews/3.60/evolution-ews-3.60.2.tar.xz : 940205818f6988411457ddf5804d210f3515c26e33415debd8fbb2731b1daf2b
+    - https://download.gnome.org/sources/evolution-ews/3.62/evolution-ews-3.62.2.tar.xz : 34ec9a82518ff91ea352193241e81827b384c75767fcad52a15a1c328e4c21ee
 homepage   : https://gitlab.gnome.org/GNOME/evolution/-/wikis/home
 license    : LGPL-2.1-or-later
 component  : network.mail
@@ -22,9 +22,11 @@ builddeps  :
     - pkgconfig(libuhttpmock-1.0)
     - pkgconfig(sqlite3)
 setup      : |
-    %cmake -DLIB_INSTALL_DIR=%libdir% -DSYSCONF_INSTALL_DIR=/etc .
+    %cmake_ninja \
+        -DLIB_INSTALL_DIR=%libdir% \
+        -DSYSCONF_INSTALL_DIR=/etc
 build      : |
-    %make
+    %cmake_build
 install    : |
-    %make_install
+    %cmake_install
     %install_license COPYING

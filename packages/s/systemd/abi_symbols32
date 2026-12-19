@@ -507,8 +507,6 @@ libsystemd-core-261.so:exec_directory_is_private
 libsystemd-core-261.so:exec_directory_sort
 libsystemd-core-261.so:exec_directory_type_mode_from_string
 libsystemd-core-261.so:exec_directory_type_mode_to_string
-libsystemd-core-261.so:exec_directory_type_symlink_from_string
-libsystemd-core-261.so:exec_directory_type_symlink_to_string
 libsystemd-core-261.so:exec_get_private_notify_socket_path
 libsystemd-core-261.so:exec_get_protect_control_groups
 libsystemd-core-261.so:exec_import_credential_free
@@ -1243,6 +1241,7 @@ libsystemd-shared-261.so:ask_password_agent
 libsystemd-shared-261.so:ask_password_agent_close
 libsystemd-shared-261.so:ask_password_agent_open
 libsystemd-shared-261.so:ask_password_agent_open_if_enabled
+libsystemd-shared-261.so:ask_password_agent_prompt_fields_are_safe
 libsystemd-shared-261.so:ask_password_auto
 libsystemd-shared-261.so:ask_password_plymouth
 libsystemd-shared-261.so:ask_password_tty
@@ -1732,6 +1731,7 @@ libsystemd-shared-261.so:cg_pid_get_user_slice
 libsystemd-shared-261.so:cg_pid_get_user_unit_full
 libsystemd-shared-261.so:cg_pidref_get_owner_uid
 libsystemd-shared-261.so:cg_pidref_get_path
+libsystemd-shared-261.so:cg_pidref_get_path_shifted
 libsystemd-shared-261.so:cg_pidref_get_session
 libsystemd-shared-261.so:cg_pidref_get_unit_full
 libsystemd-shared-261.so:cg_pidref_get_user_unit_full
@@ -2363,6 +2363,7 @@ libsystemd-shared-261.so:dns_packet_set_flags
 libsystemd-shared-261.so:dns_packet_size_unfragmented
 libsystemd-shared-261.so:dns_packet_truncate
 libsystemd-shared-261.so:dns_packet_truncate_opt
+libsystemd-shared-261.so:dns_packet_truncate_rrs
 libsystemd-shared-261.so:dns_packet_unref
 libsystemd-shared-261.so:dns_packet_validate
 libsystemd-shared-261.so:dns_packet_validate_query
@@ -2542,7 +2543,6 @@ libsystemd-shared-261.so:env_file_fputs_assignment
 libsystemd-shared-261.so:env_name_is_valid
 libsystemd-shared-261.so:env_value_is_valid
 libsystemd-shared-261.so:epoll_events_to_poll
-libsystemd-shared-261.so:epoll_pwait2_shim
 libsystemd-shared-261.so:erase_and_free
 libsystemd-shared-261.so:errno_from_name
 libsystemd-shared-261.so:errno_name
@@ -2587,10 +2587,15 @@ libsystemd-shared-261.so:exec_command_flags_from_strv
 libsystemd-shared-261.so:exec_command_flags_to_string
 libsystemd-shared-261.so:exec_command_flags_to_strv
 libsystemd-shared-261.so:exec_directory_flags_from_string
+libsystemd-shared-261.so:exec_directory_flags_to_string
 libsystemd-shared-261.so:exec_directory_type_from_string
+libsystemd-shared-261.so:exec_directory_type_symlink_from_string
+libsystemd-shared-261.so:exec_directory_type_symlink_to_string
 libsystemd-shared-261.so:exec_directory_type_to_string
 libsystemd-shared-261.so:execute_directories
 libsystemd-shared-261.so:execute_strv
+libsystemd-shared-261.so:execvp_safe
+libsystemd-shared-261.so:execvpe_safe
 libsystemd-shared-261.so:exit_failure_if_negative
 libsystemd-shared-261.so:exit_failure_if_nonzero
 libsystemd-shared-261.so:exit_status_class
@@ -2621,6 +2626,7 @@ libsystemd-shared-261.so:fd_chown_recursive
 libsystemd-shared-261.so:fd_cloexec
 libsystemd-shared-261.so:fd_cloexec_many
 libsystemd-shared-261.so:fd_columns
+libsystemd-shared-261.so:fd_dup_or_reopen_stdio_nonblock
 libsystemd-shared-261.so:fd_get_diskseq
 libsystemd-shared-261.so:fd_get_luo_session_name
 libsystemd-shared-261.so:fd_get_path
@@ -2640,7 +2646,6 @@ libsystemd-shared-261.so:fd_move_above_stdio
 libsystemd-shared-261.so:fd_nonblock
 libsystemd-shared-261.so:fd_reopen
 libsystemd-shared-261.so:fd_reopen_condition
-libsystemd-shared-261.so:fd_reopen_propagate_append_and_position
 libsystemd-shared-261.so:fd_set_rcvbuf
 libsystemd-shared-261.so:fd_set_sndbuf
 libsystemd-shared-261.so:fd_setcrtime
@@ -2811,6 +2816,7 @@ libsystemd-shared-261.so:future_new_time
 libsystemd-shared-261.so:future_new_time_relative
 libsystemd-shared-261.so:fw_nftables_add_local_dnat
 libsystemd-shared-261.so:fw_nftables_add_masquerade
+libsystemd-shared-261.so:fw_nftables_del_table
 libsystemd-shared-261.so:gather_environment
 libsystemd-shared-261.so:generator_add_symlink_full
 libsystemd-shared-261.so:generator_binary_paths_internal
@@ -2994,6 +3000,7 @@ libsystemd-shared-261.so:hostname_source_from_string
 libsystemd-shared-261.so:hostname_source_to_string
 libsystemd-shared-261.so:hostname_substitute_wildcards
 libsystemd-shared-261.so:hostname_update_source_hint
+libsystemd-shared-261.so:hostname_was_set_to_default
 libsystemd-shared-261.so:hsv_to_rgb
 libsystemd-shared-261.so:http_etag_is_valid
 libsystemd-shared-261.so:http_header_valid
@@ -3736,6 +3743,7 @@ libsystemd-shared-261.so:memfd_get_size
 libsystemd-shared-261.so:memfd_new_and_seal
 libsystemd-shared-261.so:memfd_new_full
 libsystemd-shared-261.so:memfd_set_sealed
+libsystemd-shared-261.so:memfd_set_sealed_gracefully
 libsystemd-shared-261.so:memfd_set_size
 libsystemd-shared-261.so:mempool_alloc0_tile
 libsystemd-shared-261.so:mempool_alloc_tile
@@ -3760,6 +3768,7 @@ libsystemd-shared-261.so:metrics_method_list
 libsystemd-shared-261.so:metrics_setup_varlink_server
 libsystemd-shared-261.so:minimal_size_by_fs_magic
 libsystemd-shared-261.so:minimal_size_by_fs_name
+libsystemd-shared-261.so:missing_epoll_pwait2
 libsystemd-shared-261.so:mkdir_p
 libsystemd-shared-261.so:mkdir_p_internal
 libsystemd-shared-261.so:mkdir_p_label
@@ -3855,10 +3864,11 @@ libsystemd-shared-261.so:name_to_handle_at_loop
 libsystemd-shared-261.so:name_to_handle_at_try_fid
 libsystemd-shared-261.so:name_to_handle_at_u64
 libsystemd-shared-261.so:namespace_complex_pattern
-libsystemd-shared-261.so:namespace_enter
+libsystemd-shared-261.so:namespace_enter_full
 libsystemd-shared-261.so:namespace_flags_from_string
 libsystemd-shared-261.so:namespace_flags_to_string
 libsystemd-shared-261.so:namespace_flags_to_strv
+libsystemd-shared-261.so:namespace_fork
 libsystemd-shared-261.so:namespace_fork_full
 libsystemd-shared-261.so:namespace_get_leader
 libsystemd-shared-261.so:namespace_info
@@ -4159,6 +4169,7 @@ libsystemd-shared-261.so:path_is_temporary_fs
 libsystemd-shared-261.so:path_is_user_config_dir
 libsystemd-shared-261.so:path_is_user_data_dir
 libsystemd-shared-261.so:path_is_valid_full
+libsystemd-shared-261.so:path_is_valid_search_path
 libsystemd-shared-261.so:path_make_absolute
 libsystemd-shared-261.so:path_make_absolute_cwd
 libsystemd-shared-261.so:path_make_relative
@@ -4201,6 +4212,7 @@ libsystemd-shared-261.so:pe_is_native
 libsystemd-shared-261.so:pe_is_native_fd
 libsystemd-shared-261.so:pe_is_uki
 libsystemd-shared-261.so:pe_load_headers
+libsystemd-shared-261.so:pe_load_headers_and_sections
 libsystemd-shared-261.so:pe_load_sections
 libsystemd-shared-261.so:pe_read_section_data
 libsystemd-shared-261.so:pe_read_section_data_by_name
@@ -4278,12 +4290,12 @@ libsystemd-shared-261.so:pidref_namespace_open_by_type
 libsystemd-shared-261.so:pidref_new_from_pid
 libsystemd-shared-261.so:pidref_safe_fork_full
 libsystemd-shared-261.so:pidref_set_parent
-libsystemd-shared-261.so:pidref_set_pid
 libsystemd-shared-261.so:pidref_set_pid_and_pidfd_id
+libsystemd-shared-261.so:pidref_set_pid_full
 libsystemd-shared-261.so:pidref_set_pidfd
 libsystemd-shared-261.so:pidref_set_pidfd_consume
 libsystemd-shared-261.so:pidref_set_pidfd_take
-libsystemd-shared-261.so:pidref_set_pidstr
+libsystemd-shared-261.so:pidref_set_pidstr_full
 libsystemd-shared-261.so:pidref_sigqueue
 libsystemd-shared-261.so:pidref_verify
 libsystemd-shared-261.so:pidref_wait_for_terminate_and_check
@@ -4297,6 +4309,7 @@ libsystemd-shared-261.so:pkcs11_rsa_padding_from_string
 libsystemd-shared-261.so:pkcs11_rsa_padding_to_string
 libsystemd-shared-261.so:pkcs11_uri_valid
 libsystemd-shared-261.so:pkcs7_extract_signers
+libsystemd-shared-261.so:plymouth_build_password_packet
 libsystemd-shared-261.so:plymouth_connect
 libsystemd-shared-261.so:plymouth_hide_splash
 libsystemd-shared-261.so:plymouth_send_msg
@@ -4392,6 +4405,8 @@ libsystemd-shared-261.so:putenv_dup
 libsystemd-shared-261.so:putgrent_sane
 libsystemd-shared-261.so:putpwent_sane
 libsystemd-shared-261.so:putspent_sane
+libsystemd-shared-261.so:pwrite_full
+libsystemd-shared-261.so:pwritev_full
 libsystemd-shared-261.so:qemu_device_driver_from_string
 libsystemd-shared-261.so:qemu_device_driver_to_string
 libsystemd-shared-261.so:qmp_client_attach_event
@@ -4505,6 +4520,7 @@ libsystemd-shared-261.so:reread_partition_table_fd
 libsystemd-shared-261.so:reset_all_signal_handlers
 libsystemd-shared-261.so:reset_ansi_feature_caches
 libsystemd-shared-261.so:reset_cached_pid
+libsystemd-shared-261.so:reset_cached_pidfd_id
 libsystemd-shared-261.so:reset_cached_udev_availability
 libsystemd-shared-261.so:reset_dev_console_fd
 libsystemd-shared-261.so:reset_signal_mask
@@ -6225,9 +6241,12 @@ libsystemd-shared-261.so:sysctl_normalize
 libsystemd-shared-261.so:sysctl_printk_read
 libsystemd-shared-261.so:sysctl_printk_write
 libsystemd-shared-261.so:sysctl_read
+libsystemd-shared-261.so:sysctl_read_int
 libsystemd-shared-261.so:sysctl_read_ip_property
 libsystemd-shared-261.so:sysctl_read_ip_property_int
 libsystemd-shared-261.so:sysctl_read_ip_property_uint32
+libsystemd-shared-261.so:sysctl_read_uint64
+libsystemd-shared-261.so:sysctl_read_unsigned
 libsystemd-shared-261.so:sysctl_write_full
 libsystemd-shared-261.so:sysctl_write_ip_neighbor_property
 libsystemd-shared-261.so:sysctl_write_ip_neighbor_property_uint32
@@ -6289,6 +6308,7 @@ libsystemd-shared-261.so:take_fdopen
 libsystemd-shared-261.so:take_fdopen_unlocked
 libsystemd-shared-261.so:take_fdopendir
 libsystemd-shared-261.so:tar_c
+libsystemd-shared-261.so:tar_hardlink_db_new
 libsystemd-shared-261.so:tar_strip_suffixes
 libsystemd-shared-261.so:tar_x
 libsystemd-shared-261.so:target_state_from_string
@@ -6617,6 +6637,7 @@ libsystemd-shared-261.so:userns_acquire_empty
 libsystemd-shared-261.so:userns_acquire_self_root
 libsystemd-shared-261.so:userns_enter_and_pin
 libsystemd-shared-261.so:userns_get_base_uid
+libsystemd-shared-261.so:userns_has_root_mapping
 libsystemd-shared-261.so:userns_supported
 libsystemd-shared-261.so:usleep_safe
 libsystemd-shared-261.so:utf16_encode_unichar
@@ -6902,6 +6923,7 @@ libsystemd-shared-261.so:x11_context_empty_to_null
 libsystemd-shared-261.so:x11_context_equal
 libsystemd-shared-261.so:x11_context_is_safe
 libsystemd-shared-261.so:x11_context_isempty
+libsystemd-shared-261.so:x11_context_normalize
 libsystemd-shared-261.so:x11_context_replace
 libsystemd-shared-261.so:x11_convert_to_vconsole
 libsystemd-shared-261.so:xattr_is_acl

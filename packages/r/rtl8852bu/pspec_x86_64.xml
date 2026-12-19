@@ -6,7 +6,7 @@
             <Name>Troy Harvey</Name>
             <Email>harvey@getsol.us</Email>
         </Packager>
-        <License>Distributable</License>
+        <License>GPL-2.0-only</License>
         <PartOf>kernel.drivers</PartOf>
         <Summary xml:lang="en">Realtek RTL8832BU/RTL8852BU Driver</Summary>
         <Description xml:lang="en">Linux Driver for USB WiFi Adapters that are based on the RTL8832BU and RTL8852BU Chipsets
@@ -20,11 +20,10 @@
 </Description>
         <PartOf>kernel.drivers</PartOf>
         <RuntimeDependencies>
-            <Dependency releaseFrom="86">rtl8852bu-common</Dependency>
+            <Dependency releaseFrom="114">rtl8852bu-common</Dependency>
         </RuntimeDependencies>
         <Files>
-            <Path fileType="data">/lib64/modules/6.18.44-302.lts/extra/drivers/net/wireless/rtl8852bu/8852bu.ko.zst</Path>
-            <Path fileType="library">/usr/lib64/modules/6.18.44-302.lts/extra/drivers/net/wireless/rtl8852bu/8852bu.ko.zst</Path>
+            <Path fileType="library">/usr/lib64/modules/6.18.68-329.lts/extra/drivers/net/wireless/rtl8852bu/8852bu.ko.zst</Path>
             <Path fileType="data">/usr/share/licenses/rtl8852bu/LICENSE</Path>
         </Files>
     </Package>
@@ -45,11 +44,10 @@
 </Description>
         <PartOf>kernel.drivers</PartOf>
         <RuntimeDependencies>
-            <Dependency releaseFrom="86">rtl8852bu-common</Dependency>
+            <Dependency releaseFrom="114">rtl8852bu-common</Dependency>
         </RuntimeDependencies>
         <Files>
-            <Path fileType="data">/lib64/modules/7.1.8-352.current/extra/drivers/net/wireless/rtl8852bu/8852bu.ko.zst</Path>
-            <Path fileType="library">/usr/lib64/modules/7.1.8-352.current/extra/drivers/net/wireless/rtl8852bu/8852bu.ko.zst</Path>
+            <Path fileType="library">/usr/lib64/modules/7.3.9-380.current/extra/drivers/net/wireless/rtl8852bu/8852bu.ko.zst</Path>
         </Files>
     </Package>
     <Package>
@@ -63,8 +61,8 @@
         </Files>
     </Package>
     <History>
-        <Update release="86">
-            <Date>2026-08-10</Date>
+        <Update release="114">
+            <Date>2026-12-15</Date>
             <Version>1.19.3</Version>
             <Comment>Packaging update</Comment>
             <Name>Troy Harvey</Name>

@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
+name       : spacenavd
+version    : '1.4'
+release    : 2
+source     :
+    - https://github.com/FreeSpacenav/spacenavd/releases/download/v1.4/spacenavd-1.4.tar.gz : de57c7e16520c0ae6fa123108231d316aab69a74c1b2ee46972cfd4a3b0c43e0
+homepage   : https://spacenav.sourceforge.net/
+license    : GPL-3.0-or-later
+component  : programming.tools
+summary    : Free user-space driver for 6-dof space-mice.
+description: |
+    Free user-space driver for 6-dof space-mice.
+builddeps  :
+    - pkgconfig(x11)
+    - pkgconfig(xext)
+setup      : |
+    # Correct service bindir
+    sed -i 's:/usr/local/bin:/usr/bin:' contrib/systemd/spacenavd.service
+
+    %configure
+build      : |
+    %make
+install    : |
+    %make_install
+    %install_file ${workdir}/contrib/systemd/spacenavd.service -t ${installdir}/%libdir%/systemd/system
+    %install_file ${pkgfiles}/spacenavd.preset ${installdir}/%libdir%/systemd/system-preset/60-spacenavd.preset
+    %install_license COPYING

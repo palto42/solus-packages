@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : libkeduvocdocument
-version    : 26.04.3
-release    : 101
+version    : 26.08.3
+release    : 104
 source     :
-    - https://download.kde.org/stable/release-service/26.04.3/src/libkeduvocdocument-26.04.3.tar.xz : 023c9bb69a98ddb897bc15dd0e526f98817f20acb6cf34068a8382d850003b64
+    - https://download.kde.org/stable/release-service/26.08.3/src/libkeduvocdocument-26.08.3.tar.xz : c31d072cec35ad2c32f35d6ce305639aa6616e06d2662631c2c0b9120d1b63d9
 homepage   : https://kde.org/
 license    :
     - BSD-1-Clause

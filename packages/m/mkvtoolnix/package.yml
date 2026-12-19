@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : mkvtoolnix
-version    : '100.0'
-release    : 115
+version    : '104.0'
+release    : 122
 source     :
-    - https://codeberg.org/mbunkus/mkvtoolnix/archive/release-100.0.tar.gz : 189a0f92aca523099aa0b532b3850f12d06544882b75ee8c89c33350b42309df
+    - https://codeberg.org/mbunkus/mkvtoolnix/archive/release-104.0.tar.gz : 45b39a8080306deb5136303904ff1c49a147f46257e28463500908f6a291a773
 homepage   : https://codeberg.org/mbunkus/mkvtoolnix
 license    : GPL-2.0-or-later
 component  : multimedia.video
@@ -29,7 +29,9 @@ builddeps  :
     - docbook-xml
     - libboost-devel
 setup      : |
-    %autogen --disable-static --disable-update-check
+    %autogen \
+         --disable-static \
+         --disable-update-check
 build      : |
     rake %JOBS% --libdir %libdir%
 install    : |

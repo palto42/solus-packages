@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kasts
-version    : 26.04.3
-release    : 40
+version    : 26.08.3
+release    : 46
 source     :
-    - https://download.kde.org/stable/release-service/26.04.3/src/kasts-26.04.3.tar.xz : 086e61a1d05b94a50e27b5412b01b35c89158c27ff8601f9d59e94c52e931a5e
+    - https://download.kde.org/stable/release-service/26.08.3/src/kasts-26.08.3.tar.xz : b0ccdadaa78f5a250b3ca8c257986e618b123a8b6a489ec2526dca7dc88457fb
 homepage   : https://apps.kde.org/kasts/
 license    :
     - BSD-2-Clause

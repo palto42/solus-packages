@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : neovim
-version    : 0.12.4
-release    : 62
+version    : 0.13.0
+release    : 67
 source     :
-    - https://github.com/neovim/neovim/archive/refs/tags/v0.12.4.tar.gz : 2727da95d2b8b809bc7c71e085452e47dfe1d8aa7cfaa15c68004e23f6f0a6dd
+    - https://github.com/neovim/neovim/archive/refs/tags/v0.13.0.tar.gz : 1f2ca24d1286b611400d6db83edf46d98d67c0a52fa67d17929d5af3436e55e3
 homepage   : https://neovim.io
 license    : Apache-2.0
 component  : editor
@@ -19,7 +19,6 @@ builddeps  :
     - pkgconfig(tree-sitter)
     - pkgconfig(unibilium)
     - gperf
-    - libmpack
     - lpeg
 rundeps    :
     - lpeg
@@ -34,21 +33,20 @@ setup      : |
 
     cmake --build .deps
 
-    %cmake_ninja -DUSE_BUNDLED=OFF \
+    %cmake_ninja \
+        -DUSE_BUNDLED=OFF \
         -DUSE_BUNDLED_TS_PARSERS=ON \
         -DENABLE_TRANSLATIONS=ON
 build      : |
-    %ninja_build
+    %cmake_build
 install    : |
-    %ninja_install
-    ln -s /usr/bin/nvim $installdir/usr/bin/neovim
+    %cmake_install
+    ln -sv /usr/bin/nvim ${installdir}/usr/bin/neovim
 
     %install_license LICENSE.txt
 
     # Install Appstream data
-    install -Dm00644 runtime/nvim.appdata.xml $installdir/usr/share/metainfo/io.neovim.nvim.metainfo.xml
+    %install_file runtime/org.neovim.nvim.appdata.xml ${installdir}/usr/share/metainfo/io.neovim.nvim.metainfo.xml
 
     # Set EDITOR and VISUAL defaults should nano be removed.
-
-    install -Dm00644 $pkgfiles/80-neovim-is-default-EDITOR-and-VISUAL.sh $installdir/usr/share/defaults/etc/profile.d/80-neovim-is-default-EDITOR-and-VISUAL.sh
-    install -Dm00644 $pkgfiles/80-neovim-is-default-EDITOR-and-VISUAL.fish $installdir/usr/share/defaults/etc/profile.d/80-neovim-is-default-EDITOR-and-VISUAL.fish
+    %install_file -t ${installdir}/usr/share/defaults/etc/profile.d ${pkgfiles}/80-neovim-is-default-EDITOR-and-VISUAL.{sh,fish}

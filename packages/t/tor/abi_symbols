@@ -288,6 +288,7 @@ tor:bloomfilt_new
 tor:bloomfilt_probably_contains
 tor:bridge_add_from_config
 tor:bridge_get_addr_port
+tor:bridge_get_dl_status
 tor:bridge_get_rsa_id_digest
 tor:bridge_has_invalid_transport
 tor:bridge_line_free_
@@ -405,6 +406,7 @@ tor:cell_queue_high
 tor:cell_queue_init
 tor:cell_queue_low
 tor:cell_queues_get_total_allocation
+tor:cell_queues_reclaim_memory
 tor:certs_cell_add_certs
 tor:certs_cell_cert_add_body
 tor:certs_cell_cert_check
@@ -538,6 +540,8 @@ tor:channel_more_to_flush
 tor:channel_next_with_rsa_identity
 tor:channel_note_destroy_not_pending
 tor:channel_note_destroy_pending
+tor:channel_note_establishment_cancelled
+tor:channel_note_establishment_failure
 tor:channel_notify_flushed
 tor:channel_num_cells_writeable
 tor:channel_num_circuits
@@ -692,7 +696,9 @@ tor:circuit_append_new_exit
 tor:circuit_build_failed
 tor:circuit_build_needed_circs
 tor:circuit_build_times_add_time
+tor:circuit_build_times_circ_can_record
 tor:circuit_build_times_close_rate
+tor:circuit_build_times_count_circ_timeout
 tor:circuit_build_times_count_close
 tor:circuit_build_times_count_timeout
 tor:circuit_build_times_disabled
@@ -709,8 +715,13 @@ tor:circuit_build_times_network_check_live
 tor:circuit_build_times_network_circ_success
 tor:circuit_build_times_network_is_live
 tor:circuit_build_times_new_consensus_params
+tor:circuit_build_times_note_channel_timeout
+tor:circuit_build_times_note_connection_failure
+tor:circuit_build_times_note_expiry
 tor:circuit_build_times_parse_state
+tor:circuit_build_times_qualify_timeout
 tor:circuit_build_times_quantile_cutoff
+tor:circuit_build_times_report_diagnostics
 tor:circuit_build_times_reset
 tor:circuit_build_times_set_timeout
 tor:circuit_build_times_timeout_rate
@@ -724,6 +735,7 @@ tor:circuit_clear_cpath
 tor:circuit_clear_isolation
 tor:circuit_clear_testing_cell_stats
 tor:circuit_close_all_marked
+tor:circuit_copy_isolation
 tor:circuit_count_pending_on_channel
 tor:circuit_deliver_create_cell
 tor:circuit_describe_status_for_controller
@@ -734,6 +746,7 @@ tor:circuit_end_reason_to_control_string
 tor:circuit_enough_testing_circs
 tor:circuit_establish_circuit
 tor:circuit_establish_circuit_conflux
+tor:circuit_establish_circuit_with_guard
 tor:circuit_event_status
 tor:circuit_expire_building
 tor:circuit_expire_old_circs_as_needed
@@ -800,6 +813,7 @@ tor:circuit_read_valid_data
 tor:circuit_receive_relay_cell
 tor:circuit_remove_handled_ports
 tor:circuit_reset_failure_count
+tor:circuit_reset_isolation
 tor:circuit_reset_sendme_randomness
 tor:circuit_send_next_onion_skin
 tor:circuit_sent_cell_for_sendme
@@ -810,6 +824,7 @@ tor:circuit_set_state
 tor:circuit_should_use_vanguards
 tor:circuit_state_to_string
 tor:circuit_stream_is_being_handled
+tor:circuit_sync_isolation
 tor:circuit_synchronize_written_or_bandwidth
 tor:circuit_timeout_want_to_count_circ
 tor:circuit_truncated
@@ -944,6 +959,7 @@ tor:conflux_cell_send_linked_ack
 tor:conflux_circuit_about_to_free
 tor:conflux_circuit_has_closed
 tor:conflux_circuit_has_opened
+tor:conflux_clear_ooo_q
 tor:conflux_decide_circ_for_send
 tor:conflux_decide_next_circ
 tor:conflux_dequeue_relay_msg
@@ -961,6 +977,7 @@ tor:conflux_is_enabled
 tor:conflux_launch_leg
 tor:conflux_log_set
 tor:conflux_mark_all_for_close
+tor:conflux_msg_alloc_cost
 tor:conflux_note_cell_sent
 tor:conflux_notify_shutdown
 tor:conflux_params_get_drain_pct
@@ -1044,6 +1061,7 @@ tor:connection_ap_mark_as_pending_circuit_
 tor:connection_ap_mark_as_waiting_for_renddesc
 tor:connection_ap_process_transparent
 tor:connection_ap_rescan_and_attach_pending
+tor:connection_ap_retry_pending
 tor:connection_ap_rewrite_and_attach_if_allowed
 tor:connection_ap_warn_and_unmark_if_pending_circ
 tor:connection_bucket_adjust
@@ -1164,6 +1182,7 @@ tor:connection_or_get_num_circuits
 tor:connection_or_group_set_badness_
 tor:connection_or_init_conn_from_address
 tor:connection_or_nonopen_was_started_here
+tor:connection_or_note_establishment_failure
 tor:connection_or_notify_error
 tor:connection_or_num_cells_writeable
 tor:connection_or_process_inbuf
@@ -1799,6 +1818,10 @@ tor:domainname_set_name
 tor:domainname_setlen_name
 tor:domainname_setstr0_name
 tor:domainname_setstr_name
+tor:dos_begindir_init_circ_tbf
+tor:dos_begindir_new_request
+tor:dos_begindir_should_refuse
+tor:dos_bridge_init
 tor:dos_cc_get_defense_type
 tor:dos_cc_new_create_cell
 tor:dos_close_client_conn
@@ -1808,6 +1831,9 @@ tor:dos_enabled
 tor:dos_free_all
 tor:dos_geoip_entry_about_to_free
 tor:dos_geoip_entry_init
+tor:dos_get_num_begindir_hsdir_rejected
+tor:dos_get_num_begindir_rate_rejected
+tor:dos_get_num_begindir_rejected
 tor:dos_get_num_cc_marked_addr
 tor:dos_get_num_cc_marked_addr_maxq
 tor:dos_get_num_cc_rejected
@@ -1819,12 +1845,13 @@ tor:dos_get_options
 tor:dos_init
 tor:dos_log_heartbeat
 tor:dos_new_client_conn
+tor:dos_note_begindir_hsdir_rejected
 tor:dos_note_circ_max_outq
 tor:dos_note_refuse_single_hop_client
 tor:dos_options_fmt
 tor:dos_should_refuse_single_hop_client
 tor:dos_stream_init_circ_tbf
-tor:dos_stream_new_begin_or_resolve_cell
+tor:dos_stream_new_request
 tor:double_digest_map_HT_CLEAR
 tor:double_digest_map_HT_GROW
 tor:double_digest_map_HT_REP_IS_BAD_
@@ -1979,15 +2006,16 @@ tor:end_reason_to_http_connect_response_line
 tor:entry_connection_describe_status_for_controller
 tor:entry_connection_new
 tor:entry_guard_cancel
-tor:entry_guard_chan_failed
+tor:entry_guard_connection_failed
 tor:entry_guard_could_succeed
 tor:entry_guard_describe
-tor:entry_guard_failed
 tor:entry_guard_find_node
 tor:entry_guard_get_by_id_digest
 tor:entry_guard_get_by_id_digest_for_guard_selection
 tor:entry_guard_get_pathbias_state
 tor:entry_guard_get_rsa_id_digest
+tor:entry_guard_handle_from_state
+tor:entry_guard_handle_release
 tor:entry_guard_learned_bridge_identity
 tor:entry_guard_pick_for_circuit
 tor:entry_guard_state_should_expire
@@ -2726,6 +2754,7 @@ tor:mainloop_event_free_
 tor:mainloop_event_new
 tor:mainloop_event_postloop_new
 tor:mainloop_event_schedule
+tor:mainloop_must_free_memory
 tor:mainloop_schedule_postloop_cleanup
 tor:mainloop_schedule_shutdown
 tor:maintain_layer2_guards
@@ -2827,6 +2856,7 @@ tor:monotime_msec_to_approx_coarse_stamp_units
 tor:monotime_zero
 tor:n_bits_set_u8
 tor:n_tor_subsystems
+tor:name_is_valid_for_dns
 tor:namemap_clear
 tor:namemap_fmt_name
 tor:namemap_get_id
@@ -3483,7 +3513,6 @@ tor:rep_hist_init
 tor:rep_hist_load_mtbf_data
 tor:rep_hist_log_circuit_handshake_stats
 tor:rep_hist_log_link_protocol_counts
-tor:rep_hist_make_router_pessimal
 tor:rep_hist_note_circuit_handshake_assigned
 tor:rep_hist_note_circuit_handshake_dropped
 tor:rep_hist_note_circuit_handshake_requested
@@ -3518,11 +3547,13 @@ tor:rep_history_clean
 tor:rephist_total_alloc
 tor:rephist_total_num
 tor:replace_file
+tor:replay_cache_count
 tor:replaycache_add_and_test
 tor:replaycache_add_test_and_elapsed
 tor:replaycache_free_
 tor:replaycache_new
 tor:replaycache_scrub_if_needed
+tor:replaycache_test_and_elapsed
 tor:replyqueue_new
 tor:replyqueue_process
 tor:rescan_periodic_events
@@ -4453,6 +4484,7 @@ tor:tor_init_connection_lists
 tor:tor_init_libevent_rng
 tor:tor_init_weak_random
 tor:tor_is_using_nss
+tor:tor_isfinite
 tor:tor_isinf
 tor:tor_libc_get_header_version_str
 tor:tor_libc_get_name
@@ -5590,6 +5622,7 @@ tor-gencert:mark_logs_temp
 tor-gencert:memcpy_if_true_timei
 tor-gencert:memwipe
 tor-gencert:n_bits_set_u8
+tor-gencert:name_is_valid_for_dns
 tor-gencert:network_init
 tor-gencert:parse_http_time
 tor-gencert:parse_iso_time
@@ -6717,6 +6750,7 @@ tor-resolve:mark_logs_temp
 tor-resolve:memcpy_if_true_timei
 tor-resolve:memwipe
 tor-resolve:n_bits_set_u8
+tor-resolve:name_is_valid_for_dns
 tor-resolve:network_init
 tor-resolve:parse_log_level
 tor-resolve:parse_log_severity_config

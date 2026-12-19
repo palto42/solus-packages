@@ -2,5 +2,5 @@ releases:
   id: 6782
   rss: https://github.com/OpenShot/openshot-qt/releases.atom
 security:
-  # No known CPE, last checked 2024-09-25
+  # No known CPE, last checked 2026-10-01
   cpe: ~

@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : boomaga
-version    : 3.0.0
-release    : 19
+version    : 3.9.3
+release    : 21
 source     :
-    - https://github.com/Boomaga/boomaga/archive/v3.0.0.tar.gz : 74af10ec5a78008d335011eca0f63ed7ccd4bc2fdac2f4cffa73db7acc05e767
+    - https://github.com/Boomaga/boomaga/archive/refs/tags/v3.9.3.tar.gz : f3fc4cfb877c78051563716335d2f6730bef42efb20a00a469d4208c9eea9d9c
 homepage   : https://www.boomaga.org/
 license    :
     - GPL-2.0-or-later
@@ -13,13 +13,12 @@ summary    : Boomaga (BOOklet MAnager) is a virtual printer for viewing a docume
 description: |
     Boomaga (BOOklet MAnager) is a virtual printer for viewing a document before printing it out using the physical printer. The program is very simple to work with. Running any program, click “print” and select “Boomaga” to see in several seconds (CUPS takes some time to respond) the Boomaga window open. If you print out one more document, it gets added to the previous one, and you can also print them out as one.
 builddeps  :
-    - pkgconfig(Qt5Help)
+    - pkgconfig(Qt6Help)
     - pkgconfig(cups)
     - pkgconfig(poppler)
     - pkgconfig(snappy)
 setup      : |
-    %cmake_ninja \
-        -DCMAKE_POLICY_VERSION_MINIMUM=3.5
+    %cmake_ninja
 build      : |
     %ninja_build
 install    : |
@@ -27,4 +26,4 @@ install    : |
     %install_license GPL LGPL
 
     # Install metainfo
-    install -Dm00644 $pkgfiles/org.boomaga.Boomaga.metainfo.xml -t $installdir/usr/share/metainfo/
+    %install_file $pkgfiles/org.boomaga.Boomaga.metainfo.xml -t $installdir/usr/share/metainfo/

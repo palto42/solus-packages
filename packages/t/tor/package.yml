@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : tor
-version    : 0.4.9.6
-release    : 46
+version    : 0.4.9.17
+release    : 49
 source     :
-    - https://dist.torproject.org/tor-0.4.9.6.tar.gz : a89aba97052e9963a654b40df2d46be07e8a6b6e24e5437917fd81acd90a7017
+    - https://dist.torproject.org/tor-0.4.9.17.tar.gz : ff372c41ee7013557fe5b7acd96c909950b27a7959c59fcb87c02591682fabe2
 homepage   : https://www.torproject.org/
 license    : BSD-3-Clause
 component  : security
@@ -22,9 +22,9 @@ build      : |
     %make
 install    : |
     %make_install
-    rm $installdir/etc/tor/torrc.sample
-    install -Dm00644 $pkgfiles/torrc $installdir/etc/tor/torrc
-    install -Dm00644 $pkgfiles/tor.service $installdir/%libdir%/systemd/system/tor.service
-    install -Dm00644 $pkgfiles/tor.sysusers $installdir/%libdir%/sysusers.d/tor.conf
-    install -Dm00644 $pkgfiles/tor.tmpfiles $installdir/%libdir%/tmpfiles.d/tor.conf
+    rm ${installdir}/etc/tor/torrc.sample
+    %install_file ${pkgfiles}/torrc ${installdir}/etc/tor/torrc
+    %install_file ${pkgfiles}/tor.service ${installdir}/%libdir%/systemd/system/tor.service
+    %install_file ${pkgfiles}/tor.sysusers ${installdir}/%libdir%/sysusers.d/tor.conf
+    %tmpfiles 'd /var/cache/tor 0755 - - -'
     %install_license LICENSE

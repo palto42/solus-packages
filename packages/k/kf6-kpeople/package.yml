@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kf6-kpeople
-version    : 6.28.0
-release    : 37
+version    : 6.33.0
+release    : 45
 source     :
-    - https://download.kde.org/stable/frameworks/6.28/kpeople-6.28.0.tar.xz : a5bcf11a6cbca46d4bf83399fe9c0c3c9aaf228be81b05ba966a4ba51256fd0a
+    - https://download.kde.org/stable/frameworks/6.33/kpeople-6.33.0.tar.xz : ca26ba6dadacdf6730e970b9fabb0fadcbbd719aa8fbd5ea4500200f9a77ed02
 homepage   : https://community.kde.org/Frameworks
 license    :
     - BSD-3-Clause

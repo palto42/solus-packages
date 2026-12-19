@@ -1,10 +1,10 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : virtualbox
-version    : 7.2.14
-release    : 398
+version    : 7.2.24
+release    : 430
 source     :
-    - https://download.virtualbox.org/virtualbox/7.2.14/VirtualBox-7.2.14.tar.bz2 : 384f293184c52fd51bc941c17d753b4019446f53a6b07c828adfb3e61fe0a500
-    - https://download.virtualbox.org/virtualbox/7.2.14/VBoxGuestAdditions_7.2.14.iso : 4f51a073296de31cce53924860549149be5dc339f65dcd1dbf34fd7accefe8fb
+    - https://download.virtualbox.org/virtualbox/7.2.24/VirtualBox-7.2.24.tar.bz2 : 5edaf2571f419052470d2884ec38896867300b6314b2acf752591854c07c82d8
+    - https://download.virtualbox.org/virtualbox/7.2.24/VBoxGuestAdditions_7.2.24.iso : 6efb75ecc1faf55354bf8149a6e812c5de6f352370caf1153e110c2a03e8ae0f
 homepage   : https://www.virtualbox.org
 license    : GPL-2.0-only
 component  :
@@ -59,8 +59,6 @@ builddeps  :
     - linux-lts-headers
     - python-setuptools
     - yasm
-permanent  :
-    - /usr/lib64/modules
 autodep    : false
 rundeps    :
     - common :
@@ -87,34 +85,6 @@ rundeps    :
         - virtualbox-guest-common
     - linux-lts
     - virtualbox-common
-patterns   :
-    - common : /usr
-    - devel :
-        - /usr/lib/python*
-        - /usr/lib64/virtualbox/sdk
-    - current :
-        - /usr/lib64/modules/*.current/extra/vbox
-    - guest :
-        - /usr/lib64/modules/*.lts/extra/vbox-guest
-    - guest-current :
-        - /usr/lib64/modules/*.current/extra/vbox-guest
-    - guest-common :
-        - /usr/sbin
-        - /usr/bin/VBoxClient
-        - /usr/bin/VBoxControl
-        - /usr/bin/VBoxClient-all
-        - /usr/lib64/security
-        - /usr/lib64/vboxguestadditions
-        - /usr/lib64/udev/rules.d/60-vboxguest.rules
-        - /usr/lib64/modules-load.d/vboxguest.conf
-        - /usr/lib64/sysusers.d/vboxguest.conf
-        - /usr/lib64/systemd/system/vboxservice.service
-        - /usr/lib64/systemd/system-preset/60-virtualbox-guest.preset
-        - /usr/share/xdg
-    - guest-additions-iso :
-        - /usr/share/virtualbox/VBoxGuestAdditions.iso
-    - main :
-        - /usr/lib64/modules/*.lts/extra/vbox
 setup      : |
     # Apply patches before we go off changing the tree
     %apply_patches
@@ -194,15 +164,20 @@ install    : |
         done
     popd
     # desktop Icon=virtualbox
-    %install_file icons/scalable/virtualbox.svg ${installdir}/usr/share/icons/hicolor/scalable/apps/virtualbox.svg
+    %install_file icons/scalable/virtualbox.svg ${installdir}/usr/share/icons/hicolor/scalable/apps/virtualbox-lts.svg
+    %install_file icons/scalable/virtualbox.svg ${installdir}/usr/share/icons/hicolor/scalable/apps/virtualbox-current.svg
     rm -f ${installdir}/usr/share/icons/hicolor/scalable/mimetypes/virtualbox.svg
 
     # .desktop
-    %install_file virtualbox.desktop ${installdir}/usr/share/applications/virtualbox.desktop
+    %install_file virtualbox.desktop ${installdir}/usr/share/applications/virtualbox-lts.desktop
+    sed -i "s/^Icon=virtualbox$/Icon=virtualbox-lts/" ${installdir}/usr/share/applications/virtualbox-lts.desktop
+    %install_file virtualbox.desktop ${installdir}/usr/share/applications/virtualbox-current.desktop
+    sed -i "s/^Icon=virtualbox$/Icon=virtualbox-current/" ${installdir}/usr/share/applications/virtualbox-current.desktop
     %install_file virtualbox.xml ${installdir}/usr/share/mime/packages/virtualbox.xml
 
     # appstream metainfo
-    %install_file ${pkgfiles}/org.virtualbox.virtualbox.metainfo.xml -t ${installdir}/usr/share/metainfo
+    %install_file ${pkgfiles}/org.virtualbox.virtualbox-lts.metainfo.xml -t ${installdir}/usr/share/metainfo
+    %install_file ${pkgfiles}/org.virtualbox.virtualbox-current.metainfo.xml -t ${installdir}/usr/share/metainfo
 
     # kernel modules
     for kern in "%kernel_version_lts%" "%kernel_version_current%"; do
@@ -255,10 +230,28 @@ install    : |
     %install_file ${pkgfiles}/vboxservice.service ${installdir}/%libdir%/systemd/system/vboxservice.service
     %install_file -t ${installdir}/%libdir%/systemd/system-preset/ ${pkgfiles}/60-virtualbox-guest.preset
 
-    # Compress modules with zstd
-    find "${installdir}" -name '*.ko' -exec strip --strip-debug {} \; -exec zstd {} \; -exec rm -v {} \;
+    # Strip debug symbols first (before signing!)
+    find "$installdir" -type f -name '*.ko' -exec strip --strip-unneeded {} +
 
-    # Install Guest Additons ISO
+    # Sign the stripped .ko modules
+    if [[ -e $pkgfiles/secureboot-keys/MOK.key ]]; then
+        pushd "$installdir/usr/lib64/modules/"
+            find . -type f -name "*.ko" -print0 | while IFS= read -r -d '' file; do
+                /usr/src/linux-headers-%kernel_version_current%/scripts/sign-file \
+                    sha512 \
+                    "$pkgfiles/secureboot-keys/MOK.key" \
+                    "$pkgfiles/secureboot-keys/MOK.cer" \
+                    "${file}"
+                echo "Signed: ${file}"
+            done
+        popd
+    fi
+
+    # Compress signed modules with zstd
+    # TODO fix this so that we're able to capture the debug symbols (needs ypkg changes)
+    find "$installdir" -type f -name '*.ko' -exec zstd -19 --rm {} +
+
+    # Install Guest Additions ISO
     %install_file ${sources}/VBoxGuestAdditions_*.iso ${installdir}/usr/share/virtualbox/VBoxGuestAdditions.iso
 
     # Disable KVM
@@ -267,3 +260,39 @@ install    : |
     # Install licenses
     cd ${workdir}
     %install_license COPYING COPYING.CDDL LICENSE.txt THIRD_PARTY_LICENSES.txt
+patterns   :
+    - common : /usr
+    - devel :
+        - /usr/lib/python*
+        - /usr/lib64/virtualbox/sdk
+    - current :
+        - /usr/lib64/modules/*.current/extra/vbox
+        - /usr/share/applications/virtualbox-current.desktop
+        - /usr/share/icons/hicolor/scalable/apps/virtualbox-current.svg
+        - /usr/share/metainfo/org.virtualbox.virtualbox-current.metainfo.xml
+    - guest :
+        - /usr/lib64/modules/*.lts/extra/vbox-guest
+    - guest-current :
+        - /usr/lib64/modules/*.current/extra/vbox-guest
+    - guest-common :
+        - /usr/sbin
+        - /usr/bin/VBoxClient
+        - /usr/bin/VBoxControl
+        - /usr/bin/VBoxClient-all
+        - /usr/lib64/security
+        - /usr/lib64/vboxguestadditions
+        - /usr/lib64/udev/rules.d/60-vboxguest.rules
+        - /usr/lib64/modules-load.d/vboxguest.conf
+        - /usr/lib64/sysusers.d/vboxguest.conf
+        - /usr/lib64/systemd/system/vboxservice.service
+        - /usr/lib64/systemd/system-preset/60-virtualbox-guest.preset
+        - /usr/share/xdg
+    - guest-additions-iso :
+        - /usr/share/virtualbox/VBoxGuestAdditions.iso
+    - main :
+        - /usr/lib64/modules/*.lts/extra/vbox
+        - /usr/share/applications/virtualbox-lts.desktop
+        - /usr/share/metainfo/org.virtualbox.virtualbox-lts.metainfo.xml
+        - /usr/share/icons/hicolor/scalable/apps/virtualbox-lts.svg
+permanent  :
+    - /usr/lib64/modules

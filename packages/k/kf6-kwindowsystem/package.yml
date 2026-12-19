@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kf6-kwindowsystem
-version    : 6.28.0
-release    : 40
+version    : 6.33.0
+release    : 48
 source     :
-    - https://download.kde.org/stable/frameworks/6.28/kwindowsystem-6.28.0.tar.xz : 5adbdf9c82b1ecbb92bda6498ea1b8f88c08f9ec57dbff70d582e2453bf16b12
+    - https://download.kde.org/stable/frameworks/6.33/kwindowsystem-6.33.0.tar.xz : 1ca3494a26ef7dd0a77e71739bd08393b526c750749373ef2bfaaea24e0a4946
 homepage   : https://community.kde.org/Frameworks
 license    :
     - CC0-1.0

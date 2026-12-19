@@ -31,9 +31,9 @@ simple, modern, BSD-licensed alternative to programs such as GNU screen.
         </Files>
     </Package>
     <History>
-        <Update release="34">
-            <Date>2026-07-01</Date>
-            <Version>3.7b</Version>
+        <Update release="37">
+            <Date>2026-12-09</Date>
+            <Version>3.8a</Version>
             <Comment>Packaging update</Comment>
             <Name>Jared Cervantes</Name>
             <Email>jared@jaredcervantes.com</Email>

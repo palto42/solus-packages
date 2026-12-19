@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kf6-modemmanager-qt
-version    : 6.28.0
-release    : 35
+version    : 6.33.0
+release    : 40
 source     :
-    - https://download.kde.org/stable/frameworks/6.28/modemmanager-qt-6.28.0.tar.xz : 742891c3c1dfcd6c9eaa2b1664cfe7e9b311187eec7ecd9d8812829dce8485c9
+    - https://download.kde.org/stable/frameworks/6.33/modemmanager-qt-6.33.0.tar.xz : 0e4bb8b89f44f224c7c7795254cf9bfaf5eb54a973014a8564bab624ceb9b2aa
 homepage   : https://community.kde.org/Frameworks
 license    :
     - BSD-3-Clause

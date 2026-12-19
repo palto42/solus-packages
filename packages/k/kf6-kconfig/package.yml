@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kf6-kconfig
-version    : 6.28.0
-release    : 39
+version    : 6.33.0
+release    : 47
 source     :
-    - https://download.kde.org/stable/frameworks/6.28/kconfig-6.28.0.tar.xz : 24e26e516b7904a26661eab7d2064bee1ac57165571e85b4da6020fd36f14322
+    - https://download.kde.org/stable/frameworks/6.33/kconfig-6.33.0.tar.xz : d99d1d45b9bf21c50196eee6a0d57c16019941055c74a511d6bf5b63b6512cf4
 homepage   : https://community.kde.org/Frameworks
 license    :
     - BSD-2-Clause

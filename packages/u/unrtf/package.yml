@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : unrtf
-version    : 0.21.10
-release    : 3
+version    : 0.21.13
+release    : 5
 source     :
-    - https://ftpmirror.gnu.org/gnu/unrtf/unrtf-0.21.10.tar.gz : b49f20211fa69fff97d42d6e782a62d7e2da670b064951f14bbff968c93734ae
+    - https://www.gnu.org/software/unrtf/unrtf-0.21.13.tar.gz : ff227d1a0adb84a9e1a51b5e5c3cecbda3d67c8a31dbd7e8593a040a438fb44c
 homepage   : https://www.gnu.org/software/unrtf/
 license    : GPL-3.0-only
 component  : office.viewers
@@ -11,9 +11,9 @@ summary    : convert RTF documents to HTML, LaTeX, troff macros
 description: |
     UnRTF is a command-line program written in C which converts documents in Rich Text Format (.rtf) to HTML, LaTeX, troff macros, and RTF itself. Converting to HTML, it supports a number of features of Rich Text
 setup      : |
-    %patch -p1 -i $pkgfiles/0001-Adjust-malloc-types.patch
     %reconfigure
 build      : |
     %make
 install    : |
     %make_install
+    %install_license COPYING

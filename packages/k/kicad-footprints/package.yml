@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kicad-footprints
-version    : 10.0.5
-release    : 24
+version    : 10.0.9
+release    : 28
 source     :
-    - https://gitlab.com/kicad/libraries/kicad-footprints/-/archive/10.0.5/kicad-footprints-10.0.5.tar.gz : f6305041ea72ab9c55461873dfd67359d28fa9639e7a11952b81d468b2155a8d
+    - https://gitlab.com/kicad/libraries/kicad-footprints/-/archive/10.0.9/kicad-footprints-10.0.9.tar.gz : 5ac3610ab9474c6409e63a2c235fcc7028c104213c0b77a74315497c96775635
 homepage   : https://www.kicad.org/
 license    : CC-BY-SA-4.0
 component  : office.scientific
@@ -13,5 +13,5 @@ description: |
 setup      : |
     %cmake
 install    : |
-    %make_install
+    %cmake_install
     %install_license LICENSE.md

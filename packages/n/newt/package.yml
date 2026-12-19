@@ -1,10 +1,10 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : newt
-version    : 0.52.24
-release    : 13
+version    : 0.52.25
+release    : 15
 source     :
-    - https://releases.pagure.org/newt/newt-0.52.24.tar.gz : 5ded7e221f85f642521c49b1826c8de19845aa372baf5d630a51774b544fbdbb
-homepage   : https://pagure.io/newt
+    - https://gitlab.com/newt-ui/newt/-/archive/0.52.25/newt-0.52.25.tar.gz : ab170283f4d1f90e3712ed0e4708e8939755a275c7c95be1610a87b1a9f667cc
+homepage   : https://gitlab.com/newt-ui/newt
 license    : LGPL-2.0-or-later
 component  : programming.library
 summary    : Newt is a programming library for color text mode, widget based user interfaces
@@ -15,9 +15,10 @@ builddeps  :
     - pkgconfig(python3)
     - pkgconfig(slang)
 setup      : |
-    %configure --disable-static --with-python=python%python3_version%
+    %reconfigure --disable-static --with-python=python%python3_version%
 build      : |
     %make
 install    : |
     %make_install
     rm $installdir/%libdir%/*.a
+    %install_license COPYING

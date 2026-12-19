@@ -140,6 +140,7 @@
             <Path fileType="data">/lib64/firmware/intel-ucode/06-af-03</Path>
             <Path fileType="data">/lib64/firmware/intel-ucode/06-b5-00</Path>
             <Path fileType="data">/lib64/firmware/intel-ucode/06-b7-01</Path>
+            <Path fileType="data">/lib64/firmware/intel-ucode/06-b7-04</Path>
             <Path fileType="data">/lib64/firmware/intel-ucode/06-ba-02</Path>
             <Path fileType="data">/lib64/firmware/intel-ucode/06-ba-03</Path>
             <Path fileType="data">/lib64/firmware/intel-ucode/06-bd-01</Path>
@@ -151,6 +152,9 @@
             <Path fileType="data">/lib64/firmware/intel-ucode/06-cc-02</Path>
             <Path fileType="data">/lib64/firmware/intel-ucode/06-cc-03</Path>
             <Path fileType="data">/lib64/firmware/intel-ucode/06-cf-02</Path>
+            <Path fileType="data">/lib64/firmware/intel-ucode/06-d5-01</Path>
+            <Path fileType="data">/lib64/firmware/intel-ucode/06-d7-00</Path>
+            <Path fileType="data">/lib64/firmware/intel-ucode/06-dd-01</Path>
             <Path fileType="data">/lib64/firmware/intel-ucode/0f-00-07</Path>
             <Path fileType="data">/lib64/firmware/intel-ucode/0f-00-0a</Path>
             <Path fileType="data">/lib64/firmware/intel-ucode/0f-01-02</Path>
@@ -293,6 +297,7 @@
             <Path fileType="library">/usr/lib64/firmware/intel-ucode/06-af-03</Path>
             <Path fileType="library">/usr/lib64/firmware/intel-ucode/06-b5-00</Path>
             <Path fileType="library">/usr/lib64/firmware/intel-ucode/06-b7-01</Path>
+            <Path fileType="library">/usr/lib64/firmware/intel-ucode/06-b7-04</Path>
             <Path fileType="library">/usr/lib64/firmware/intel-ucode/06-ba-02</Path>
             <Path fileType="library">/usr/lib64/firmware/intel-ucode/06-ba-03</Path>
             <Path fileType="library">/usr/lib64/firmware/intel-ucode/06-bd-01</Path>
@@ -304,6 +309,9 @@
             <Path fileType="library">/usr/lib64/firmware/intel-ucode/06-cc-02</Path>
             <Path fileType="library">/usr/lib64/firmware/intel-ucode/06-cc-03</Path>
             <Path fileType="library">/usr/lib64/firmware/intel-ucode/06-cf-02</Path>
+            <Path fileType="library">/usr/lib64/firmware/intel-ucode/06-d5-01</Path>
+            <Path fileType="library">/usr/lib64/firmware/intel-ucode/06-d7-00</Path>
+            <Path fileType="library">/usr/lib64/firmware/intel-ucode/06-dd-01</Path>
             <Path fileType="library">/usr/lib64/firmware/intel-ucode/0f-00-07</Path>
             <Path fileType="library">/usr/lib64/firmware/intel-ucode/0f-00-0a</Path>
             <Path fileType="library">/usr/lib64/firmware/intel-ucode/0f-01-02</Path>
@@ -329,9 +337,9 @@
         </Files>
     </Package>
     <History>
-        <Update release="38">
-            <Date>2026-05-14</Date>
-            <Version>20260512</Version>
+        <Update release="40">
+            <Date>2026-12-12</Date>
+            <Version>20261110</Version>
             <Comment>Packaging update</Comment>
             <Name>Troy Harvey</Name>
             <Email>harvey@getsol.us</Email>

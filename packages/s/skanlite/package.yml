@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : skanlite
-version    : 26.04.3
-release    : 56
+version    : 26.08.3
+release    : 59
 source     :
-    - https://download.kde.org/stable/release-service/26.04.3/src/skanlite-26.04.3.tar.xz : dac757451b430192a00eef7a90aad14f5e59d9460e9ff5fb162922ca47403417
+    - https://download.kde.org/stable/release-service/26.08.3/src/skanlite-26.08.3.tar.xz : 0216bdcf517ed5ee9e170cbbb5d43120329499796896f4cfc0740bf7f3508270
 homepage   : https://apps.kde.org/skanlite/
 license    :
     - GPL-2.0-only

@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : duplicity
-version    : 3.0.4.0
-release    : 36
+version    : 3.2.2
+release    : 39
 source     :
-    - https://files.pythonhosted.org/packages/source/d/duplicity/duplicity-3.0.4.0.tar.gz : a5a6454041b21db1b97033d37b297b301b9c0bf3faa459c89b5eafb5ff7e0103
+    - https://gitlab.com/duplicity/duplicity/-/archive/rel.3.2.2/duplicity-rel.3.2.2.tar.gz : a9fc2e472eb96255e3591c334baf5063935af1d3df8763d1f8bb72a61676a59f
 license    : GPL-2.0-or-later
 homepage   : https://gitlab.com/duplicity/duplicity
 summary    : Duplicity backs directories by producing encrypted tar-format volumes and uploading them to a remote or local file server
@@ -21,8 +21,9 @@ builddeps  :
 rundeps    :
     - python-fasteners
     - python-future
+    - python-gnupg
 build      : |
-    %python3_setup --skip-dependency-check
+    %pyproject_build --skip-dependency-check
 install    : |
-    %python3_install
+    %pyproject_install
     rm -rf $installdir/usr/share/doc

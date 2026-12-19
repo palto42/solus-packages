@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : umbrello
-version    : 26.04.3
-release    : 116
+version    : 26.08.3
+release    : 121
 source     :
-    - https://download.kde.org/stable/release-service/26.04.3/src/umbrello-26.04.3.tar.xz : 48fc62edb58bf3c65cc5d89e8fd4927f441902a163e47a55ff1b6d4b7ed40d56
+    - https://download.kde.org/stable/release-service/26.08.3/src/umbrello-26.08.3.tar.xz : 6395fee2110eb4de73c84aad1128a7c58e4898064bc03d48f38812a0f90bd38a
 homepage   : https://kde.org/applications/development/org.kde.umbrello
 license    :
     - BSD-3-Clause
@@ -20,21 +20,22 @@ summary    : Umbrello UML Modeller is a UML diagramming tool for KDE
 description: |
     Umbrello UML Modeller is a UML diagramming tool for KDE
 builddeps  :
-    - pkgconfig(Qt5Svg)
+    - pkgconfig(Qt6Svg)
     - pkgconfig(libxslt)
-    - karchive-devel
-    - kcrash-devel
     - kdevelop-devel
     - kdevelop-pg-qt-devel
-    - kdoctools-devel
-    - kiconthemes-devel
-    - ktexteditor-devel
+    - kf6-karchive-devel
+    - kf6-kcrash-devel
+    - kf6-kdoctools-devel
+    - kf6-kiconthemes-devel
+    - kf6-ktexteditor-devel
 clang      : true
 optimize   :
     - speed
     - thin-lto
 setup      : |
-    %cmake_kf6
+    %cmake_kf6 \
+        -DBUILD_WITH_QT6=ON
 build      : |
     %ninja_build
 install    : |
@@ -43,4 +44,4 @@ install    : |
 
     #Remove docs
     rm -rfv $installdir/usr/share/doc
-    rm -rfv $installdir/usr/share/umbrello5/apidoc
+    rm -rfv $installdir/usr/share/umbrello6/apidoc

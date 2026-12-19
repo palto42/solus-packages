@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : tesseract
-version    : 5.3.4
-release    : 21
+version    : 5.5.5
+release    : 23
 source     :
-    - https://github.com/tesseract-ocr/tesseract/archive/refs/tags/5.3.4.tar.gz : 141afc12b34a14bb691a939b4b122db0d51bd38feda7f41696822bacea7710c7
+    - https://github.com/tesseract-ocr/tesseract/archive/refs/tags/5.5.5.tar.gz : b02cf6f37cfc95be5bf7e4b2d39e51997b1ac41f7beb4e2bd16777bb67561c79
 homepage   : https://tesseract-ocr.github.io/
 license    : Apache-2.0
 component  : office
@@ -24,5 +24,6 @@ setup      : |
     %autogen --disable-static
 build      : |
     %make
-install    : |
+install    : |-
     %make_install
+    %install_license LICENSE

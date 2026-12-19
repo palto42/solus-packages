@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : knighttime
-version    : 6.7.4
-release    : 17
+version    : 6.8.4
+release    : 25
 source     :
-    - https://download.kde.org/stable/plasma/6.7.4/knighttime-6.7.4.tar.xz : df367488f087897156523ea98cd239297642de10e5e053b8e7255e94e7935ede
+    - https://download.kde.org/stable/plasma/6.8.4/knighttime-6.8.4.tar.xz : 4a18703f9957bf451d0729bfd5d58eef1fe9f09c79003f59201db6f8a249bd73
 homepage   : https://kde.org/plasma-desktop/
 license    :
     - BSD-3-Clause

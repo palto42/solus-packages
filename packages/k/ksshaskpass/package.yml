@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : ksshaskpass
-version    : 6.7.4
-release    : 143
+version    : 6.8.4
+release    : 152
 source     :
-    - https://download.kde.org/stable/plasma/6.7.4/ksshaskpass-6.7.4.tar.xz : d3843061584f25269771b2cf72ba4a930f6b21e3da697b0ef9d569a99e995c67
+    - https://download.kde.org/stable/plasma/6.8.4/ksshaskpass-6.8.4.tar.xz : f5b166a115db5b7a526e2cd810941e6bd72e8697b23c57c487a05258dee52a6f
 homepage   : https://www.kde.org/workspaces/plasmadesktop/
 license    :
     - CC0-1.0
@@ -13,6 +13,7 @@ summary    : Front-end for ssh-add which stores the password of the ssh key in K
 description: |
     Front-end for ssh-add which stores the password of the ssh key in KWallet.
 builddeps  :
+    - kf6-kconfig-devel
     - kf6-kcoreaddons-devel
     - kf6-kdoctools-devel
     - kf6-ki18n-devel
@@ -32,4 +33,4 @@ install    : |
     %ninja_install
     %install_license LICENSES/*
 
-    %install_file ${pkgfiles}/ksshaskpass.env ${installdir}/usr/share/xdg/plasma-workspace/env/ksshaskpass.sh
+    %install_file ${pkgfiles}/ksshaskpass.env ${installdir}/usr/share/xdg/plasma-workspace/env/60-ksshaskpass.sh

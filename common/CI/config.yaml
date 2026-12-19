@@ -35,6 +35,7 @@ static_libs:
     - libffcall
     - libnss
     - libuv
+    - libxml2
     - llvm
     - llvm-15
     - llvm-bolt
@@ -65,7 +66,9 @@ static_libs:
     - shadow
     - spirv-cross
     - sysprof
+    - tcl
     - util-linux
+    - valgrind
     - vlc
     - vulkan-utility-libraries
     - vulkan-volk
@@ -86,6 +89,7 @@ static_libs:
     - /usr/lib64/libcrashpad_*/**
     - /usr/lib64/libgodot-cpp.a
     - /usr/lib64/libmini_chromium.a
+    - /usr/lib64/libphysfs.a
     - /usr/lib64/libtcod.a
     - /usr/lib64/libselinux.a
     - /usr/lib64/libsepol.a

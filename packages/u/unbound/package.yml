@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : unbound
-version    : 1.25.2
-release    : 23
+version    : 1.26.3
+release    : 26
 source     :
-    - https://nlnetlabs.nl/downloads/unbound/unbound-1.25.2.tar.gz : 0d92275c703d5f5f8baba3dab22117dd8c29b495588a5c229768ed6581566600
+    - https://nlnetlabs.nl/downloads/unbound/unbound-1.26.3.tar.gz : 9a5d920d9bfbfda561a9e14fad286f3d76906d037c5a152c75c895539da5df04
 homepage   : https://nlnetlabs.nl/projects/unbound/about/
 license    : BSD-3-Clause
 component  : network.util
@@ -29,13 +29,13 @@ install    : |
     %make_install
     %install_license LICENSE
 
-    install -Dm00644 contrib/unbound.{service,socket} -t ${installdir}/%libdir%/systemd/system
-    install -Dm00644 contrib/libunbound.pc -t ${installdir}/%libdir%/pkgconfig
-    install -Dm00644 ${pkgfiles}/unbound.tmpfiles ${installdir}/%libdir%/tmpfiles.d/unbound.conf
-    install -Dm00644 ${pkgfiles}/unbound.sysusers ${installdir}/%libdir%/sysusers.d/unbound.conf
+    %install_file contrib/unbound.{service,socket} -t ${installdir}/%libdir%/systemd/system
+    %install_file contrib/libunbound.pc -t ${installdir}/%libdir%/pkgconfig
+    %install_file ${pkgfiles}/unbound.tmpfiles ${installdir}/%libdir%/tmpfiles.d/unbound.conf
+    %install_file ${pkgfiles}/unbound.sysusers ${installdir}/%libdir%/sysusers.d/unbound.conf
 
     # Use our own settings (lot of work is still required to provide sane config but at least this allows to start the service)
-    install -Dm00644 ${pkgfiles}/unbound.service ${installdir}/%libdir%/systemd/system/unbound.service
-    install -Dm00644 ${pkgfiles}/unbound.conf ${installdir}/%libdir%/unbound/unbound.conf
+    %install_file ${pkgfiles}/unbound.service ${installdir}/%libdir%/systemd/system/unbound.service
+    %install_file ${pkgfiles}/unbound.conf ${installdir}/%libdir%/unbound/unbound.conf
 check      : |
     %make check

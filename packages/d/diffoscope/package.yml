@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : diffoscope
-version    : '318'
-release    : 21
+version    : '342'
+release    : 29
 source     :
-    - https://diffoscope.org/archive/diffoscope-318.tar.bz2 : aef6717749850f398c160d906228647e2cd81b088ad50401f5f972627d6e1123
+    - https://diffoscope.org/archive/diffoscope-342.tar.bz2 : 04e3fa7ccf27953c240aa87a125a1de538204c880ce6704769016e04339dde5b
 homepage   : https://diffoscope.org/
 license    : GPL-3.0-or-later
 component  : programming.python
@@ -39,10 +39,10 @@ rundeps    :
     - xz
     - zstd
 build      : |
-    %python3_setup
+    %pyproject_build
     make -C doc
 install    : |
-    %python3_install
+    %pyproject_install
     %install_license COPYING
-    install -Dm00644 debian/zsh-completion/_diffoscope -t $installdir/usr/share/zsh/site-functions/
-    install -Dm00644 doc/diffoscope.1 -t $installdir/usr/share/man/man1
+    %install_file debian/zsh-completion/_diffoscope -t ${installdir}/usr/share/zsh/site-functions/
+    %install_file doc/diffoscope.1 -t ${installdir}/usr/share/man/man1

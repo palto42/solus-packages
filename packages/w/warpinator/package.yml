@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : warpinator
-version    : 2.0.4
-release    : 7
+version    : 2.0.10
+release    : 13
 source     :
-    - https://github.com/linuxmint/warpinator/archive/refs/tags/2.0.4.tar.gz : 2e36a58a621a31594131855c9ccbc88d352fec647536b1fa798fc09faf8bb42c
+    - https://github.com/linuxmint/warpinator/archive/refs/tags/2.0.10.tar.gz : dbc15ff6528d2dda31a446f8583ec7eff866932a289e1d87fb3a7cc747d7ca97
 homepage   : https://github.com/linuxmint/warpinator/
 license    : GPL-3.0-or-later
 component  : network.util

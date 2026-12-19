@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kf6-kirigami
-version    : 6.28.0
-release    : 43
+version    : 6.33.0
+release    : 51
 source     :
-    - https://download.kde.org/stable/frameworks/6.28/kirigami-6.28.0.tar.xz : 30fc6bd928a7124ace334944c8b45748603d37e45464db874903d7eb91f41d36
+    - https://download.kde.org/stable/frameworks/6.33/kirigami-6.33.0.tar.xz : 2c92fcac6ba5361257920aa85b1395dac34b89932fffa3e471a546968d432e01
 homepage   : https://community.kde.org/Frameworks
 license    :
     - BSD-2-Clause

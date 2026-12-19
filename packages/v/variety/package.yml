@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : variety
-version    : 0.9.0
-release    : 46
+version    : 0.9.3
+release    : 48
 source     :
-    - https://github.com/varietywalls/variety/archive/refs/tags/0.9.0.tar.gz : cfd3927d01d0415116a03886d0f54c3a8d5133360c1aef14a693cf76e97927de
+    - https://github.com/varietywalls/variety/archive/refs/tags/0.9.3.tar.gz : ffc161b36d991720828a695d3947d9b16438363ec4f87ee062fb1785f9b4bc19
 homepage   : https://github.com/varietywalls/variety
 license    : GPL-3.0-or-later
 component  : multimedia.graphics
@@ -33,14 +33,14 @@ rundeps    :
     - python3-dbus
     - xdg-user-dirs
 build      : |
-    %python3_setup
+    %pyproject_build
 install    : |
-    %python3_install
+    %pyproject_install
     # setuptools no longer installs the desktop entry or theme icons
-    install -Dm00644 variety.desktop -t ${installdir}/usr/share/applications/
-    install -Dm00644 variety/data/icons/scalable/apps/variety.svg -t ${installdir}/usr/share/icons/hicolor/scalable/apps/
-    install -Dm00644 variety/data/icons/22x22/apps/variety-indicator.png -t ${installdir}/usr/share/icons/hicolor/22x22/apps/
-    install -Dm00644 variety/data/icons/22x22/apps/variety-indicator-dark.png -t ${installdir}/usr/share/icons/hicolor/22x22/apps/
-    
+    %install_file variety.desktop -t ${installdir}/usr/share/applications/
+    %install_file variety/data/icons/scalable/apps/variety.svg -t ${installdir}/usr/share/icons/hicolor/scalable/apps/
+    %install_file variety/data/icons/22x22/apps/variety-indicator.png -t ${installdir}/usr/share/icons/hicolor/22x22/apps/
+    %install_file variety/data/icons/22x22/apps/variety-indicator-dark.png -t ${installdir}/usr/share/icons/hicolor/22x22/apps/
+
     # setuptools-gettext installs locales to /usr/share/locale; Variety loads variety/locale
     cp -a --no-preserve=ownership variety/locale ${installdir}/usr/lib/python%python3_version%/site-packages/variety/

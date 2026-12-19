@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : OTPClient
-version    : 5.1.7
-release    : 19
+version    : 5.5.0
+release    : 27
 source     :
-    - https://github.com/paolostivanin/OTPClient/archive/refs/tags/v5.1.7.tar.gz : 36e63a9156467210f3a84de258c9d4237f98be80061335ee87c64adbf5034b61
+    - https://github.com/paolostivanin/OTPClient/archive/refs/tags/v5.5.0.tar.gz : 296ba2cb7f168ed1f99edb609089f27e3aae2e7882495ccc5ecce75a0ee69be9
 homepage   : https://github.com/paolostivanin/OTPClient
 license    : GPL-3.0-or-later
 component  : security
@@ -12,16 +12,18 @@ description: |
     Highly secure and easy to use GTK+ software for two-factor authentication that supports both Time-based One-time Passwords (TOTP) and HMAC-Based One-Time Passwords (HOTP).
 builddeps  :
     - pkgconfig(cotp)
+    - pkgconfig(gstreamer-app-1.0)
+    - pkgconfig(gstreamer-video-1.0)
     - pkgconfig(jansson)
     - pkgconfig(libadwaita-1)
     - pkgconfig(libgcrypt)
     - pkgconfig(libpng)
     - pkgconfig(libprotobuf-c)
-    - pkgconfig(libqrencode)
     - pkgconfig(libsecret-1)
     - pkgconfig(protobuf)
-    - pkgconfig(zbar)
+    - pkgconfig(zxing)
     - crossguid-devel
+    - zxcvbn-c-devel
 setup      : |
     %cmake_ninja -DCMAKE_BUILD_TYPE=Release
 build      : |

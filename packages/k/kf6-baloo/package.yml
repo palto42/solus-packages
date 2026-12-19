@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kf6-baloo
-version    : 6.28.0
-release    : 41
+version    : 6.33.0
+release    : 50
 source     :
-    - https://download.kde.org/stable/frameworks/6.28/baloo-6.28.0.tar.xz : 9cc6ac9ab0605eab7f337b7ea1803348da4a71173b722d5047748c557ba22c0f
+    - https://download.kde.org/stable/frameworks/6.33/baloo-6.33.0.tar.xz : 4d78d6336d73605688af0ec89325587d14d556bef7fc897f2aff48d1869a204e
 homepage   : https://community.kde.org/Frameworks
 license    :
     - BSD-3-Clause

@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kf6-kitemmodels
-version    : 6.28.0
-release    : 37
+version    : 6.33.0
+release    : 45
 source     :
-    - https://download.kde.org/stable/frameworks/6.28/kitemmodels-6.28.0.tar.xz : e03c5dbfc97fa298de9be58bfeb686518a52ae1236389fbc2436ff84165e7e2b
+    - https://download.kde.org/stable/frameworks/6.33/kitemmodels-6.33.0.tar.xz : 76f2778d648536bbe64fc791113095138a2a5a55d06906111bc9d65d0f8b6061
 homepage   : https://community.kde.org/Frameworks
 license    :
     - CC0-1.0

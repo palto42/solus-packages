@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kanagram
-version    : 26.04.3
-release    : 102
+version    : 26.08.3
+release    : 105
 source     :
-    - https://download.kde.org/stable/release-service/26.04.3/src/kanagram-26.04.3.tar.xz : ef08ea3ed240c2a163e2b2abf1a19fcfbda079c8f000f9dd1e14fab44851fd0d
+    - https://download.kde.org/stable/release-service/26.08.3/src/kanagram-26.08.3.tar.xz : 5665a858eb517f0bcd2976e51e9100552c5d507bbbbcc4d0f630e21801133b20
 homepage   : https://kde.org/applications/education/org.kde.kanagram
 license    :
     - GFDL-1.2-or-later

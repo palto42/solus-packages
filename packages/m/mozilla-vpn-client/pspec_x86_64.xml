@@ -4,7 +4,7 @@
         <Homepage>https://vpn.mozilla.org/</Homepage>
         <Packager>
             <Name>Clint Eschberger</Name>
-            <Email>clint@eschberger.info</Email>
+            <Email>clint@getsol.us</Email>
         </Packager>
         <License>MPL-2.0</License>
         <PartOf>network.util</PartOf>
@@ -21,6 +21,7 @@
         <PartOf>network.util</PartOf>
         <Files>
             <Path fileType="executable">/usr/bin/mozillavpn</Path>
+            <Path fileType="executable">/usr/bin/mozillavpn-obfuscator</Path>
             <Path fileType="executable">/usr/bin/socksproxy</Path>
             <Path fileType="library">/usr/lib/systemd/system/mozillavpn.service</Path>
             <Path fileType="library">/usr/lib/systemd/system/socksproxy.service</Path>
@@ -41,12 +42,12 @@
         </Files>
     </Package>
     <History>
-        <Update release="6">
-            <Date>2026-07-20</Date>
-            <Version>2.38.0</Version>
+        <Update release="11">
+            <Date>2026-12-14</Date>
+            <Version>2.41.0</Version>
             <Comment>Packaging update</Comment>
             <Name>Clint Eschberger</Name>
-            <Email>clint@eschberger.info</Email>
+            <Email>clint@getsol.us</Email>
         </Update>
     </History>
 </PISI>

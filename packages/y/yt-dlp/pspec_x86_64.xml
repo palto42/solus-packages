@@ -23,11 +23,11 @@
             <Path fileType="executable">/usr/bin/youtube-dl</Path>
             <Path fileType="executable">/usr/bin/yt-dlc</Path>
             <Path fileType="executable">/usr/bin/yt-dlp</Path>
-            <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp-2026.7.4.dist-info/METADATA</Path>
-            <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp-2026.7.4.dist-info/RECORD</Path>
-            <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp-2026.7.4.dist-info/WHEEL</Path>
-            <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp-2026.7.4.dist-info/entry_points.txt</Path>
-            <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp-2026.7.4.dist-info/licenses/LICENSE</Path>
+            <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp-2026.12.12.dist-info/METADATA</Path>
+            <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp-2026.12.12.dist-info/RECORD</Path>
+            <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp-2026.12.12.dist-info/WHEEL</Path>
+            <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp-2026.12.12.dist-info/entry_points.txt</Path>
+            <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp-2026.12.12.dist-info/licenses/LICENSE</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/YoutubeDL.py</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/__init__.py</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/__main__.py</Path>
@@ -87,12 +87,6 @@
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/compat/compat_utils.py</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/compat/imghdr.py</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/compat/shutil.py</Path>
-            <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/compat/urllib/__init__.py</Path>
-            <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/compat/urllib/__pycache__/__init__.cpython-314.opt-1.pyc</Path>
-            <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/compat/urllib/__pycache__/__init__.cpython-314.pyc</Path>
-            <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/compat/urllib/__pycache__/request.cpython-314.opt-1.pyc</Path>
-            <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/compat/urllib/__pycache__/request.cpython-314.pyc</Path>
-            <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/compat/urllib/request.py</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/cookies.py</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/dependencies/Cryptodome.py</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/dependencies/__init__.py</Path>
@@ -1294,8 +1288,6 @@
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/__pycache__/peloton.cpython-314.pyc</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/__pycache__/performgroup.cpython-314.opt-1.pyc</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/__pycache__/performgroup.cpython-314.pyc</Path>
-            <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/__pycache__/periscope.cpython-314.opt-1.pyc</Path>
-            <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/__pycache__/periscope.cpython-314.pyc</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/__pycache__/pgatour.cpython-314.opt-1.pyc</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/__pycache__/pgatour.cpython-314.pyc</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/__pycache__/philharmoniedeparis.cpython-314.opt-1.pyc</Path>
@@ -1592,6 +1584,8 @@
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/__pycache__/spreaker.cpython-314.pyc</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/__pycache__/sproutvideo.cpython-314.opt-1.pyc</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/__pycache__/sproutvideo.cpython-314.pyc</Path>
+            <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/__pycache__/spwn.cpython-314.opt-1.pyc</Path>
+            <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/__pycache__/spwn.cpython-314.pyc</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/__pycache__/srgssr.cpython-314.opt-1.pyc</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/__pycache__/srgssr.cpython-314.pyc</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/__pycache__/srmediathek.cpython-314.opt-1.pyc</Path>
@@ -1618,6 +1612,8 @@
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/__pycache__/streetvoice.cpython-314.pyc</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/__pycache__/stripchat.cpython-314.opt-1.pyc</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/__pycache__/stripchat.cpython-314.pyc</Path>
+            <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/__pycache__/studyflix.cpython-314.opt-1.pyc</Path>
+            <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/__pycache__/studyflix.cpython-314.pyc</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/__pycache__/stv.cpython-314.opt-1.pyc</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/__pycache__/stv.cpython-314.pyc</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/__pycache__/subsplash.cpython-314.opt-1.pyc</Path>
@@ -2602,7 +2598,6 @@
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/peertv.py</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/peloton.py</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/performgroup.py</Path>
-            <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/periscope.py</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/pgatour.py</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/philharmoniedeparis.py</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/phoenix.py</Path>
@@ -2751,6 +2746,7 @@
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/sportdeutschland.py</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/spreaker.py</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/sproutvideo.py</Path>
+            <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/spwn.py</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/srgssr.py</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/srmediathek.py</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/stacommu.py</Path>
@@ -2764,6 +2760,7 @@
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/streamcz.py</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/streetvoice.py</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/stripchat.py</Path>
+            <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/studyflix.py</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/stv.py</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/subsplash.py</Path>
             <Path fileType="library">/usr/lib/python3.14/site-packages/yt_dlp/extractor/substack.py</Path>
@@ -3177,9 +3174,9 @@
         </Replaces>
     </Package>
     <History>
-        <Update release="273">
-            <Date>2026-07-04</Date>
-            <Version>2026.07.04</Version>
+        <Update release="279">
+            <Date>2026-12-13</Date>
+            <Version>2026.12.12</Version>
             <Comment>Packaging update</Comment>
             <Name>Troy Harvey</Name>
             <Email>harvey@getsol.us</Email>

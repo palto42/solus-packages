@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : union
-version    : 6.7.4
-release    : 3
+version    : 6.8.4
+release    : 8
 source     :
-    - https://download.kde.org/stable/plasma/6.7.4/union-6.7.4.tar.xz : b1a83dc6b831fb3e46d18d4c6441822c94e386299ef37b816148215480d325ac
+    - https://download.kde.org/stable/plasma/6.8.4/union-6.8.4.tar.xz : 4a6df78894c1d6b6591316e291a69bf2451d6d3059e632a52e99921c1ba2f615
 homepage   : https://www.kde.org/workspaces/plasmadesktop/
 license    :
     - BSD-2-Clause
@@ -20,7 +20,6 @@ description: |
     A Qt style supporting both QtQuick and QtWidgets
 builddeps  :
     - pkgconfig(Qt6ShaderTools)
-    - breeze-devel
     - cxx-rust-cssparser-devel
     - extra-cmake-modules
     - kf6-kcolorscheme-devel
@@ -28,8 +27,6 @@ builddeps  :
     - kf6-kguiaddons-devel
     - kf6-kiconthemes-devel
     - kf6-kirigami-devel
-rundeps    :
-    - breeze
 clang      : true
 optimize   :
     - speed

@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kf6-qqc2-desktop-style
-version    : 6.28.0
-release    : 40
+version    : 6.33.0
+release    : 48
 source     :
-    - https://download.kde.org/stable/frameworks/6.28/qqc2-desktop-style-6.28.0.tar.xz : 8748d01f401cb16a34adbdf568b2bde2cc1820f82c38249fdec11b66d9da97d1
+    - https://download.kde.org/stable/frameworks/6.33/qqc2-desktop-style-6.33.0.tar.xz : 5624e9c7c5f6d42bc9fe156566b54c03bc055c9e75b486dd03e499d28566b914
 homepage   : https://community.kde.org/Frameworks
 license    :
     - CC0-1.0

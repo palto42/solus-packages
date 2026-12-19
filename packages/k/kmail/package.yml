@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kmail
-version    : 26.04.3
-release    : 109
+version    : 26.08.3
+release    : 114
 source     :
-    - https://download.kde.org/stable/release-service/26.04.3/src/kmail-26.04.3.tar.xz : 7abd2c0e88779f18eff35ebb4f72f6447e25c0db6867a1edf94536052a1ae952
+    - https://download.kde.org/stable/release-service/26.08.3/src/kmail-26.08.3.tar.xz : b67d3d47ab772a28916a1633302e0901ced65d36638a5806cf0c7134b6570436
 homepage   : https://apps.kde.org/kmail2/
 license    :
     - BSD-3-Clause
@@ -31,6 +31,7 @@ builddeps  :
     - kf6-kdbusaddons-devel
     - kf6-kdoctools-devel
     - kf6-kiconthemes-devel
+    - kf6-kmime-devel
     - kf6-knotifications-devel
     - kf6-knotifyconfig-devel
     - kf6-kparts-devel

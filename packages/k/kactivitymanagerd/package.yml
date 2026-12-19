@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kactivitymanagerd
-version    : 6.7.4
-release    : 141
+version    : 6.8.4
+release    : 146
 source     :
-    - https://download.kde.org/stable/plasma/6.7.4/kactivitymanagerd-6.7.4.tar.xz : b2e9c2537ddcc243774d41355428335167c2bb8e9fc48143c4e467528536c87f
+    - https://download.kde.org/stable/plasma/6.8.4/kactivitymanagerd-6.8.4.tar.xz : 42c4a8da0068870c16a06cfc4396e3162859317815d7129df98fd4efd35ed88c
 homepage   : https://www.kde.org/workspaces/plasmadesktop/
 license    :
     - CC0-1.0

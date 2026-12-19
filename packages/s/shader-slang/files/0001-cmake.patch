@@ -1,0 +1,13 @@
+diff --git CMakeLists.txt CMakeLists.txt
+index 29f2524..7f4b479 100644
+--- slang-orig/CMakeLists.txt
++++ slang-work/CMakeLists.txt
+@@ -1002,7 +1002,7 @@ if(NOT CMAKE_SYSTEM_NAME STREQUAL "Emscripten")
+         # update this destination.
+         install(
+             FILES "${PROJECT_BINARY_DIR}/slang-compiler.pc"
+-            DESTINATION "lib/pkgconfig"
++            DESTINATION "${CMAKE_INSTALL_LIBDIR}/pkgconfig"
+         )
+     endif()
+ endif()

@@ -1,10 +1,10 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : solseek
-version    : 1.4.17
-release    : 48
+version    : 1.6.4
+release    : 60
 source     :
-    - https://github.com/clintre/solseek/archive/refs/tags/v1.4.17.tar.gz : 951a9574aa970a8ea0c2192ddcd5b82034007c65198365fc3546a2d500465f70
-homepage   : https://github.com/clintre/solseek
+    - https://codeberg.org/clintre/solseek/archive/v1.6.4.tar.gz : 682be68f70a2b5012612edf234162a669540439a84c9dde3058991d7d2e9e72d
+homepage   : https://codeberg.org/clintre/solseek
 license    : GPL-3.0-or-later
 component  : system.utils
 summary    : A TUI Package Manager for Solus
@@ -16,21 +16,23 @@ rundeps    :
     - fzf
     - libayatana-appindicator
     - packagekit
+    - python-rich-cli
     - python3
     - xdg-terminal-exec
 install    : |-
-    install -Dm00755 $workdir/package/bin/solseek $installdir/usr/bin/solseek
-    install -dm00755 $installdir/usr/share
-    cp -r $workdir/package/share/solseek $installdir/usr/share/
-    chmod 00755 $installdir/usr/share/solseek/helpers/eopkg-info.py
-    chmod 00755 $installdir/usr/share/solseek/helpers/solseek-tray.py
+    %install_bin ${workdir}/package/bin/solseek
+    %install_dir ${installdir}/usr/share
 
-    install -Dm00644 $workdir/package/share/applications/Solseek.desktop $installdir/usr/share/applications/Solseek.desktop
-    install -Dm00644 $workdir/package/share/icons/hicolor/scalable/apps/solseek.svg $installdir/usr/share/icons/hicolor/scalable/apps/solseek.svg
-    install -Dm00644 $workdir/package/share/metainfo/solseek.metainfo.xml $installdir/usr/share/metainfo/solseek.metainfo.xml
+    cp -r ${workdir}/package/share/solseek ${installdir}/usr/share/
+    chmod 00755 ${installdir}/usr/share/solseek/helpers/eopkg-info.py
+    chmod 00755 ${installdir}/usr/share/solseek/helpers/solseek-tray.py
 
-    install -Dm00644 $workdir/package/share/applications/solseek-uc.service $installdir/%libdir%/systemd/user/solseek-uc.service
-    install -Dm00644 $workdir/package/share/applications/solseek-uc.timer $installdir/%libdir%/systemd/user/solseek-uc.timer
-    install -Dm00644 $workdir/package/share/applications/60-solseek-uc.preset $installdir/%libdir%/systemd/user-preset/60-solseek-uc.preset
+    %install_file ${workdir}/package/system/Solseek.desktop ${installdir}/usr/share/applications/Solseek.desktop
+    %install_file ${workdir}/package/system/solseek.svg ${installdir}/usr/share/icons/hicolor/scalable/apps/solseek.svg
+    %install_file ${workdir}/package/system/solseek.metainfo.xml ${installdir}/usr/share/metainfo/solseek.metainfo.xml
+
+    %install_file ${workdir}/package/system/solseek-uc.service ${installdir}/%libdir%/systemd/user/solseek-uc.service
+    %install_file ${workdir}/package/system/solseek-uc.timer ${installdir}/%libdir%/systemd/user/solseek-uc.timer
+    %install_file ${workdir}/package/system/60-solseek-uc.preset ${installdir}/%libdir%/systemd/user-preset/60-solseek-uc.preset
 
     %install_license LICENSE

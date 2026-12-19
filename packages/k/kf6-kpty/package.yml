@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kf6-kpty
-version    : 6.28.0
-release    : 35
+version    : 6.33.0
+release    : 40
 source     :
-    - https://download.kde.org/stable/frameworks/6.28/kpty-6.28.0.tar.xz : 5a08d641e43fa8fd071d759d84e930251aa111973b362edce14d49032aa731d1
+    - https://download.kde.org/stable/frameworks/6.33/kpty-6.33.0.tar.xz : 1c444a01dbfad70f8ad8ebc016ea1fe53b1fc90c7447a7825186d25e61ce188e
 homepage   : https://community.kde.org/Frameworks
 license    :
     - BSD-3-Clause

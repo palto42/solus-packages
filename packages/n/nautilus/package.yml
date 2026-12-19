@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : nautilus
-version    : 50.2.2
-release    : 108
+version    : '51.2'
+release    : 113
 source     :
-    - https://download.gnome.org/sources/nautilus/50/nautilus-50.2.2.tar.xz : e1e285efddf42ed30dda5b29f7f8d242dab4bc1409a9054863b367bad4b34d5a
+    - https://download.gnome.org/sources/nautilus/51/nautilus-51.2.tar.xz : 11e3784441cd59a4696b47ed458dddaacf5b1b616f71686d6738fdbaa4809db1
 homepage   : https://apps.gnome.org/Nautilus/
 license    : GPL-3.0-or-later
 component  :
@@ -37,6 +37,8 @@ rundeps    :
         - nautilus-extension
     - gvfs
     - localsearch
+    - papers-nautilus
+    - papers-thumbnailer
 patterns   :
     - /usr/share
     - extension-devel :

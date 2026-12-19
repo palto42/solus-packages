@@ -24,7 +24,7 @@
         <PartOf>desktop.theme</PartOf>
         <Files>
             <Path fileType="library">/usr/lib64/libKF6BreezeIcons.so.6</Path>
-            <Path fileType="library">/usr/lib64/libKF6BreezeIcons.so.6.28.0</Path>
+            <Path fileType="library">/usr/lib64/libKF6BreezeIcons.so.6.33.0</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/12/external-link-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/12/mobile-close-app.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/12/mobile-task-switcher.svg</Path>
@@ -316,6 +316,8 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/chronometer.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/circular-arrow-shape-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/circular-arrow-shape.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/city-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/city.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/class-or-package-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/class-or-package.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/class-symbolic.svg</Path>
@@ -410,6 +412,10 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/contents.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/convert-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/convert.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/country-state-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/country-state.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/country-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/country.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/createpath-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/createpath.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/cross-shape-symbolic.svg</Path>
@@ -1564,6 +1570,10 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/im-jabber.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/im-kick-user-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/im-kick-user.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/im-mastodon-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/im-mastodon.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/im-matrix-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/im-matrix.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/im-msn-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/im-msn.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/im-user-away-symbolic.svg</Path>
@@ -1867,6 +1877,10 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/lighttable.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/lighttableadd-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/lighttableadd.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/like-liked-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/like-liked.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/like-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/like.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/lines-connector-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/lines-connector.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/link-symbolic.svg</Path>
@@ -3508,6 +3522,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/window-close.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/window-duplicate-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/window-duplicate.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/window-focus.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/window-keep-above-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/window-keep-above.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/16/window-keep-below-symbolic.svg</Path>
@@ -3945,6 +3960,8 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/chronometer.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/circular-arrow-shape-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/circular-arrow-shape.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/city-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/city.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/class-or-package-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/class-or-package.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/class-symbolic.svg</Path>
@@ -4051,6 +4068,10 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/coordinate.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/copy-coordinates-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/copy-coordinates.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/country-state-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/country-state.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/country-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/country.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/createpath-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/createpath.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/cross-shape-symbolic.svg</Path>
@@ -5244,6 +5265,10 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/im-jabber.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/im-kick-user-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/im-kick-user.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/im-mastodon-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/im-mastodon.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/im-matrix-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/im-matrix.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/im-msn-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/im-msn.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/im-user-away-symbolic.svg</Path>
@@ -5673,6 +5698,10 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/lighttable.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/lighttableadd-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/lighttableadd.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/like-liked-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/like-liked.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/like-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/like.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/lilypond-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/lilypond.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/linear-symbolic.svg</Path>
@@ -7404,6 +7433,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/window-close.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/window-duplicate-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/window-duplicate.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/window-focus.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/window-keep-above-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/window-keep-above.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/22/window-keep-below-symbolic.svg</Path>
@@ -7837,6 +7867,8 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/chronometer.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/circular-arrow-shape-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/circular-arrow-shape.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/city-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/city.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/class-or-package-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/class-or-package.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/class-symbolic.svg</Path>
@@ -7943,6 +7975,10 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/coordinate.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/copy-coordinates-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/copy-coordinates.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/country-state-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/country-state.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/country-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/country.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/createpath-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/createpath.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/cross-shape-symbolic.svg</Path>
@@ -9136,6 +9172,10 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/im-jabber.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/im-kick-user-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/im-kick-user.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/im-mastodon-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/im-mastodon.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/im-matrix-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/im-matrix.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/im-msn-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/im-msn.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/im-user-away-symbolic.svg</Path>
@@ -9565,6 +9605,10 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/lighttable.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/lighttableadd-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/lighttableadd.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/like-liked-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/like-liked.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/like-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/like.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/lilypond-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/lilypond.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/linear-symbolic.svg</Path>
@@ -11296,6 +11340,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/window-close.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/window-duplicate-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/window-duplicate.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/window-focus.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/window-keep-above-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/window-keep-above.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/actions/24/window-keep-below-symbolic.svg</Path>
@@ -12063,6 +12108,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/applets/128/osd-sbs-sright.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/applets/128/osd-shutd-laptop.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/applets/128/osd-shutd-screen.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/applets/128/osd-use-all.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/applets/128/user-ada-lovelace.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/applets/128/user-alice-in-wonderland.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/applets/128/user-grace-hopper.svg</Path>
@@ -12154,6 +12200,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/applets/32/osd-sbs-sright.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/applets/32/osd-shutd-laptop.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/applets/32/osd-shutd-screen.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/applets/32/osd-use-all.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/applets/48/osd-duplicate.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/applets/48/osd-rotate-ccw.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/applets/48/osd-rotate-cw.svg</Path>
@@ -12163,6 +12210,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/applets/48/osd-sbs-sright.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/applets/48/osd-shutd-laptop.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/applets/48/osd-shutd-screen.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/applets/48/osd-use-all.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/applets/48/weather-clear-night-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/applets/48/weather-clear-night.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/applets/48/weather-clear-symbolic.svg</Path>
@@ -12287,6 +12335,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/applets/64/osd-sbs-sright.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/applets/64/osd-shutd-laptop.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/applets/64/osd-shutd-screen.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/applets/64/osd-use-all.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/applets/64/preferences-system-tabbox.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/applets/64/preferences-system-windows-effect-blur.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/applets/64/preferences-system-windows-effect-contrast.svg</Path>
@@ -12330,6 +12379,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/applets/64/preferences-system-windows-effect-wobblywindows.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/applets/64/preferences-system-windows-effect-zoom.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/apps/16/accessories-text-editor.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/apps/16/alligator-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/apps/16/elisa-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/apps/16/fifteenpuzzle-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/apps/16/hotspot-symbolic.svg</Path>
@@ -12352,6 +12402,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/apps/22/accessories-text-editor.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/apps/22/akonadi-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/apps/22/akregator-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/apps/22/alligator-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/apps/22/amarok-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/apps/22/cantata-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/apps/22/elisa-symbolic.svg</Path>
@@ -12400,6 +12451,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/apps/24/accessories-text-editor.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/apps/24/akonadi-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/apps/24/akregator-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/apps/24/alligator-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/apps/24/amarok-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/apps/24/cantata-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/apps/24/elisa-symbolic.svg</Path>
@@ -12453,7 +12505,6 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/apps/32/hwinfo.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/apps/32/kate-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/apps/32/kdeconnect-symbolic.svg</Path>
-            <Path fileType="data">/usr/share/icons/breeze-dark/apps/32/klipper-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/apps/32/knotes-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/apps/32/krfb-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/apps/32/kup.svg</Path>
@@ -13011,6 +13062,8 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/16/network-bluetooth.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/16/network-modem-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/16/network-modem.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/devices/16/network-nfc-inactive.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/devices/16/network-nfc.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/16/network-rj11-female-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/16/network-rj11-female.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/16/network-rj45-female-symbolic.svg</Path>
@@ -13061,16 +13114,22 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/16/uav.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/16@2x</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/16@3x</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/devices/22/audio-card-bluetooth.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/22/audio-card-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/22/audio-card.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/devices/22/audio-headphones-bluetooth.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/22/audio-headphones-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/22/audio-headphones.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/devices/22/audio-headset-bluetooth.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/22/audio-headset-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/22/audio-headset.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/22/audio-input-microphone-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/22/audio-input-microphone.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/22/audio-radio-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/22/audio-radio.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/devices/22/audio-speakers-bluetooth.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/devices/22/audio-speakers-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/devices/22/audio-speakers.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/22/auth-sim-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/22/auth-sim.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/22/battery-ups-symbolic.svg</Path>
@@ -13195,6 +13254,8 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/22/smartphone.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/22/tablet-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/22/tablet.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/devices/22/tv-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/devices/22/tv.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/22/uav-quadcopter-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/22/uav-quadcopter.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/22/uav-symbolic.svg</Path>
@@ -13204,16 +13265,22 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/22/video-television.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/22@2x</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/22@3x</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/devices/24/audio-card-bluetooth.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/24/audio-card-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/24/audio-card.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/devices/24/audio-headphones-bluetooth.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/24/audio-headphones-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/24/audio-headphones.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/devices/24/audio-headset-bluetooth.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/24/audio-headset-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/24/audio-headset.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/24/audio-input-microphone-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/24/audio-input-microphone.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/24/audio-radio-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/24/audio-radio.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/devices/24/audio-speakers-bluetooth.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/devices/24/audio-speakers-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/devices/24/audio-speakers.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/24/auth-sim-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/24/auth-sim.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/24/battery-ups-symbolic.svg</Path>
@@ -13338,6 +13405,8 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/24/smartphone.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/24/tablet-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/24/tablet.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/devices/24/tv-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/devices/24/tv.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/24/uav-quadcopter-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/24/uav-quadcopter.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/24/uav-symbolic.svg</Path>
@@ -13361,10 +13430,14 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/32/phone-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/32/printer-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/32/video-display-brightness-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/devices/64/audio-card-bluetooth.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/64/audio-card.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/devices/64/audio-headphones-bluetooth.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/64/audio-headphones.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/devices/64/audio-headset-bluetooth.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/64/audio-headset.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/64/audio-input-microphone.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/devices/64/audio-speakers-bluetooth.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/64/audio-speakers.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/64/auth-sim.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/64/battery.svg</Path>
@@ -13419,6 +13492,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/64/printer.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/64/scanner.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/64/smartphone.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/devices/64/tv.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/64/video-display.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/devices/64/video-television.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/emblems/16/checkmark.svg</Path>
@@ -13663,6 +13737,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/application-sql.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/application-sxw.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/application-toml.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/application-vnd.android.app-bundle.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/application-vnd.android.package-archive.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/application-vnd.appimage.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/application-vnd.apple.pkpass.svg</Path>
@@ -13756,6 +13831,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/application-x-arc.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/application-x-archive.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/application-x-arj.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/application-x-audacity-project+sqlite3.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/application-x-audacity-project.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/application-x-awk.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/application-x-bittorrent.svg</Path>
@@ -14024,6 +14100,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/text-vnd.abc.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/text-vnd.kde.kcrash-report.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/text-vnd.trolltech.linguist.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/text-vnd.typst.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/text-vnd.wap.wml.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/text-vtt.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/text-wiki.svg</Path>
@@ -14082,13 +14159,13 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/text-x-rust.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/text-x-scala.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/text-x-script.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/text-x-shellscript.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/text-x-sql.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/text-x-ssa.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/text-x-subviewer.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/text-x-tcl.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/text-x-tex.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/text-x-texinfo.svg</Path>
-            <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/text-x-typst.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/text-x-vcard.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/text-x-xslfo.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/16/text-xmcd.svg</Path>
@@ -14180,6 +14257,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/application-sql.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/application-sxw.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/application-toml.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/application-vnd.android.app-bundle.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/application-vnd.android.package-archive.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/application-vnd.appimage.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/application-vnd.apple.pkpass.svg</Path>
@@ -14273,6 +14351,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/application-x-arc.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/application-x-archive.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/application-x-arj.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/application-x-audacity-project+sqlite3.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/application-x-audacity-project.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/application-x-awk.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/application-x-bittorrent.svg</Path>
@@ -14541,6 +14620,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/text-vnd.abc.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/text-vnd.kde.kcrash-report.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/text-vnd.trolltech.linguist.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/text-vnd.typst.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/text-vnd.wap.wml.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/text-vtt.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/text-wiki.svg</Path>
@@ -14596,13 +14676,13 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/text-x-rpm-spec.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/text-x-rust.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/text-x-script.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/text-x-shellscript.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/text-x-sql.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/text-x-ssa.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/text-x-subviewer.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/text-x-tcl.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/text-x-tex.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/text-x-texinfo.svg</Path>
-            <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/text-x-typst.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/text-x-vcard.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/text-x-xslfo.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/22/text-xmcd.svg</Path>
@@ -14694,6 +14774,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/application-sql.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/application-sxw.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/application-toml.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/application-vnd.android.app-bundle.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/application-vnd.android.package-archive.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/application-vnd.appimage.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/application-vnd.apple.pkpass.svg</Path>
@@ -14787,6 +14868,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/application-x-arc.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/application-x-archive.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/application-x-arj.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/application-x-audacity-project+sqlite3.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/application-x-audacity-project.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/application-x-awk.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/application-x-bittorrent.svg</Path>
@@ -15054,6 +15136,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/text-vnd.abc.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/text-vnd.kde.kcrash-report.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/text-vnd.trolltech.linguist.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/text-vnd.typst.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/text-vnd.wap.wml.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/text-vtt.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/text-wiki.svg</Path>
@@ -15109,13 +15192,13 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/text-x-rpm-spec.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/text-x-rust.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/text-x-script.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/text-x-shellscript.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/text-x-sql.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/text-x-ssa.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/text-x-subviewer.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/text-x-tcl.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/text-x-tex.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/text-x-texinfo.svg</Path>
-            <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/text-x-typst.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/text-x-vcard.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/text-x-xslfo.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/24/text-xmcd.svg</Path>
@@ -15208,6 +15291,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/application-sql.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/application-sxw.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/application-toml.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/application-vnd.android.app-bundle.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/application-vnd.android.package-archive.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/application-vnd.appimage.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/application-vnd.apple.pkpass.svg</Path>
@@ -15300,6 +15384,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/application-x-arc.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/application-x-archive.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/application-x-arj.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/application-x-audacity-project+sqlite3.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/application-x-audacity-project.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/application-x-awk.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/application-x-bittorrent.svg</Path>
@@ -15568,6 +15653,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/text-vnd.abc.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/text-vnd.kde.kcrash-report.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/text-vnd.trolltech.linguist.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/text-vnd.typst.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/text-vnd.wap.wml.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/text-vtt.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/text-wiki.svg</Path>
@@ -15626,13 +15712,13 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/text-x-rust.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/text-x-scala.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/text-x-script.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/text-x-shellscript.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/text-x-sql.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/text-x-ssa.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/text-x-subviewer.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/text-x-tcl.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/text-x-tex.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/text-x-texinfo.svg</Path>
-            <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/text-x-typst.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/text-x-vcard.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/text-x-xslfo.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/text-xmcd.svg</Path>
@@ -15688,6 +15774,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/x-office-drawing.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/x-office-presentation.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/32/x-office-spreadsheet.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/48/inode-directory.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/android-package-archive.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/application-atom+xml.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/application-certificate.svg</Path>
@@ -15722,6 +15809,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/application-sql.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/application-sxw.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/application-toml.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/application-vnd.android.app-bundle.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/application-vnd.android.package-archive.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/application-vnd.appimage.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/application-vnd.apple.pkpass.svg</Path>
@@ -15815,6 +15903,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/application-x-arc.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/application-x-archive.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/application-x-arj.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/application-x-audacity-project+sqlite3.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/application-x-audacity-project.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/application-x-awk.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/application-x-bittorrent.svg</Path>
@@ -16082,6 +16171,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/text-vnd.abc.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/text-vnd.kde.kcrash-report.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/text-vnd.trolltech.linguist.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/text-vnd.typst.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/text-vnd.wap.wml.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/text-vtt.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/text-wiki.svg</Path>
@@ -16141,13 +16231,13 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/text-x-scala.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/text-x-script.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/text-x-scss.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/text-x-shellscript.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/text-x-sql.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/text-x-ssa.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/text-x-subviewer.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/text-x-tcl.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/text-x-tex.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/text-x-texinfo.svg</Path>
-            <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/text-x-typst.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/text-x-vcard.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/text-x-xslfo.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/mimetypes/64/text-xmcd.svg</Path>
@@ -17269,6 +17359,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/places/96/user-home.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/places/96/user-trash-full.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/places/96/user-trash.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/preferences/16/preferences-system-windows-move.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/preferences/22/device-notifier.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/preferences/22/plasma-search.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/preferences/22/preferences-desktop-accessibility-symbolic.svg</Path>
@@ -17363,6 +17454,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/preferences/22/preferences-system-users-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/preferences/22/preferences-system-windows-actions.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/preferences/22/preferences-system-windows-behavior.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/preferences/22/preferences-system-windows-move-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/preferences/22/preferences-system-windows-move.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/preferences/22/preferences-system-windows.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/preferences/22/preferences-virtualization-container.svg</Path>
@@ -17466,6 +17558,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/preferences/24/preferences-system-users-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/preferences/24/preferences-system-windows-actions.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/preferences/24/preferences-system-windows-behavior.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/preferences/24/preferences-system-windows-move-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/preferences/24/preferences-system-windows-move.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/preferences/24/preferences-system-windows.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/preferences/24/preferences-virtualization-container.svg</Path>
@@ -18071,6 +18164,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/status/16/view-wrapped-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/status/16/waveform-off-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/status/16/waveform-off.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/status/16/zeal-tray.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/status/16@2x</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/status/16@3x</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/status/22/appointment-recurring-symbolic.svg</Path>
@@ -18901,6 +18995,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/status/22/video-off.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/status/22/waveform-off-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/status/22/waveform-off.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/status/22/zeal-tray.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/status/22@2x</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/status/22@3x</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/status/24/appointment-recurring-symbolic.svg</Path>
@@ -19730,6 +19825,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/status/24/video-off.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/status/24/waveform-off-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/status/24/waveform-off.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/status/24/zeal-tray.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/status/24@2x</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/status/24@3x</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/status/32/appointment-recurring-symbolic.svg</Path>
@@ -19884,6 +19980,7 @@
             <Path fileType="data">/usr/share/icons/breeze-dark/status/32/input-keyboard-virtual-on.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/status/32/input-num-on.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/status/32/keyboard-layout.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze-dark/status/32/klipper-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/status/32/plasmavault_error.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/status/32/quassel_inactive.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze-dark/status/32/quassel_message.svg</Path>
@@ -20206,6 +20303,8 @@
             <Path fileType="data">/usr/share/icons/breeze/actions/16/chronometer.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/16/circular-arrow-shape-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/16/circular-arrow-shape.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/16/city-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/16/city.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/16/class-or-package-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/16/class-or-package.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/16/class-symbolic.svg</Path>
@@ -20300,6 +20399,10 @@
             <Path fileType="data">/usr/share/icons/breeze/actions/16/contents.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/16/convert-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/16/convert.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/16/country-state-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/16/country-state.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/16/country-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/16/country.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/16/createpath-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/16/createpath.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/16/cross-shape-symbolic.svg</Path>
@@ -21454,6 +21557,10 @@
             <Path fileType="data">/usr/share/icons/breeze/actions/16/im-jabber.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/16/im-kick-user-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/16/im-kick-user.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/16/im-mastodon-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/16/im-mastodon.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/16/im-matrix-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/16/im-matrix.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/16/im-msn-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/16/im-msn.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/16/im-user-away-symbolic.svg</Path>
@@ -21757,6 +21864,10 @@
             <Path fileType="data">/usr/share/icons/breeze/actions/16/lighttable.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/16/lighttableadd-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/16/lighttableadd.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/16/like-liked-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/16/like-liked.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/16/like-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/16/like.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/16/lines-connector-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/16/lines-connector.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/16/link-symbolic.svg</Path>
@@ -23398,6 +23509,7 @@
             <Path fileType="data">/usr/share/icons/breeze/actions/16/window-close.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/16/window-duplicate-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/16/window-duplicate.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/16/window-focus.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/16/window-keep-above-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/16/window-keep-above.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/16/window-keep-below-symbolic.svg</Path>
@@ -23835,6 +23947,8 @@
             <Path fileType="data">/usr/share/icons/breeze/actions/22/chronometer.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/22/circular-arrow-shape-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/22/circular-arrow-shape.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/22/city-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/22/city.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/22/class-or-package-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/22/class-or-package.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/22/class-symbolic.svg</Path>
@@ -23941,6 +24055,10 @@
             <Path fileType="data">/usr/share/icons/breeze/actions/22/coordinate.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/22/copy-coordinates-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/22/copy-coordinates.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/22/country-state-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/22/country-state.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/22/country-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/22/country.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/22/createpath-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/22/createpath.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/22/cross-shape-symbolic.svg</Path>
@@ -25134,6 +25252,10 @@
             <Path fileType="data">/usr/share/icons/breeze/actions/22/im-jabber.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/22/im-kick-user-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/22/im-kick-user.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/22/im-mastodon-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/22/im-mastodon.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/22/im-matrix-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/22/im-matrix.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/22/im-msn-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/22/im-msn.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/22/im-user-away-symbolic.svg</Path>
@@ -25563,6 +25685,10 @@
             <Path fileType="data">/usr/share/icons/breeze/actions/22/lighttable.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/22/lighttableadd-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/22/lighttableadd.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/22/like-liked-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/22/like-liked.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/22/like-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/22/like.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/22/lilypond-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/22/lilypond.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/22/linear-symbolic.svg</Path>
@@ -27294,6 +27420,7 @@
             <Path fileType="data">/usr/share/icons/breeze/actions/22/window-close.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/22/window-duplicate-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/22/window-duplicate.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/22/window-focus.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/22/window-keep-above-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/22/window-keep-above.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/22/window-keep-below-symbolic.svg</Path>
@@ -27727,6 +27854,8 @@
             <Path fileType="data">/usr/share/icons/breeze/actions/24/chronometer.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/24/circular-arrow-shape-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/24/circular-arrow-shape.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/24/city-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/24/city.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/24/class-or-package-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/24/class-or-package.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/24/class-symbolic.svg</Path>
@@ -27833,6 +27962,10 @@
             <Path fileType="data">/usr/share/icons/breeze/actions/24/coordinate.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/24/copy-coordinates-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/24/copy-coordinates.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/24/country-state-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/24/country-state.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/24/country-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/24/country.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/24/createpath-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/24/createpath.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/24/cross-shape-symbolic.svg</Path>
@@ -29026,6 +29159,10 @@
             <Path fileType="data">/usr/share/icons/breeze/actions/24/im-jabber.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/24/im-kick-user-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/24/im-kick-user.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/24/im-mastodon-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/24/im-mastodon.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/24/im-matrix-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/24/im-matrix.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/24/im-msn-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/24/im-msn.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/24/im-user-away-symbolic.svg</Path>
@@ -29455,6 +29592,10 @@
             <Path fileType="data">/usr/share/icons/breeze/actions/24/lighttable.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/24/lighttableadd-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/24/lighttableadd.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/24/like-liked-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/24/like-liked.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/24/like-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/24/like.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/24/lilypond-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/24/lilypond.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/24/linear-symbolic.svg</Path>
@@ -31186,6 +31327,7 @@
             <Path fileType="data">/usr/share/icons/breeze/actions/24/window-close.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/24/window-duplicate-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/24/window-duplicate.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/actions/24/window-focus.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/24/window-keep-above-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/24/window-keep-above.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/actions/24/window-keep-below-symbolic.svg</Path>
@@ -31953,6 +32095,7 @@
             <Path fileType="data">/usr/share/icons/breeze/applets/128/osd-sbs-sright.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/applets/128/osd-shutd-laptop.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/applets/128/osd-shutd-screen.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/applets/128/osd-use-all.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/applets/128/user-ada-lovelace.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/applets/128/user-alice-in-wonderland.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/applets/128/user-grace-hopper.svg</Path>
@@ -32044,6 +32187,7 @@
             <Path fileType="data">/usr/share/icons/breeze/applets/32/osd-sbs-sright.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/applets/32/osd-shutd-laptop.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/applets/32/osd-shutd-screen.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/applets/32/osd-use-all.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/applets/48/osd-duplicate.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/applets/48/osd-rotate-ccw.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/applets/48/osd-rotate-cw.svg</Path>
@@ -32053,6 +32197,7 @@
             <Path fileType="data">/usr/share/icons/breeze/applets/48/osd-sbs-sright.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/applets/48/osd-shutd-laptop.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/applets/48/osd-shutd-screen.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/applets/48/osd-use-all.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/applets/48/weather-clear-night-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/applets/48/weather-clear-night.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/applets/48/weather-clear-symbolic.svg</Path>
@@ -32177,6 +32322,7 @@
             <Path fileType="data">/usr/share/icons/breeze/applets/64/osd-sbs-sright.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/applets/64/osd-shutd-laptop.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/applets/64/osd-shutd-screen.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/applets/64/osd-use-all.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/applets/64/preferences-system-tabbox.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/applets/64/preferences-system-windows-effect-blur.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/applets/64/preferences-system-windows-effect-contrast.svg</Path>
@@ -32220,6 +32366,7 @@
             <Path fileType="data">/usr/share/icons/breeze/applets/64/preferences-system-windows-effect-wobblywindows.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/applets/64/preferences-system-windows-effect-zoom.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/apps/16/accessories-text-editor.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/apps/16/alligator-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/apps/16/elisa-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/apps/16/fifteenpuzzle-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/apps/16/hotspot-symbolic.svg</Path>
@@ -32242,6 +32389,7 @@
             <Path fileType="data">/usr/share/icons/breeze/apps/22/accessories-text-editor.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/apps/22/akonadi-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/apps/22/akregator-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/apps/22/alligator-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/apps/22/amarok-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/apps/22/cantata-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/apps/22/elisa-symbolic.svg</Path>
@@ -32290,6 +32438,7 @@
             <Path fileType="data">/usr/share/icons/breeze/apps/24/accessories-text-editor.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/apps/24/akonadi-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/apps/24/akregator-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/apps/24/alligator-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/apps/24/amarok-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/apps/24/cantata-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/apps/24/elisa-symbolic.svg</Path>
@@ -32343,7 +32492,6 @@
             <Path fileType="data">/usr/share/icons/breeze/apps/32/hwinfo.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/apps/32/kate-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/apps/32/kdeconnect-symbolic.svg</Path>
-            <Path fileType="data">/usr/share/icons/breeze/apps/32/klipper-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/apps/32/knotes-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/apps/32/krfb-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/apps/32/kup.svg</Path>
@@ -32901,6 +33049,8 @@
             <Path fileType="data">/usr/share/icons/breeze/devices/16/network-bluetooth.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/16/network-modem-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/16/network-modem.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/devices/16/network-nfc-inactive.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/devices/16/network-nfc.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/16/network-rj11-female-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/16/network-rj11-female.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/16/network-rj45-female-symbolic.svg</Path>
@@ -32951,16 +33101,22 @@
             <Path fileType="data">/usr/share/icons/breeze/devices/16/uav.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/16@2x</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/16@3x</Path>
+            <Path fileType="data">/usr/share/icons/breeze/devices/22/audio-card-bluetooth.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/22/audio-card-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/22/audio-card.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/devices/22/audio-headphones-bluetooth.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/22/audio-headphones-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/22/audio-headphones.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/devices/22/audio-headset-bluetooth.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/22/audio-headset-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/22/audio-headset.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/22/audio-input-microphone-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/22/audio-input-microphone.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/22/audio-radio-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/22/audio-radio.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/devices/22/audio-speakers-bluetooth.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/devices/22/audio-speakers-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/devices/22/audio-speakers.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/22/auth-sim-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/22/auth-sim.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/22/battery-ups-symbolic.svg</Path>
@@ -33085,6 +33241,8 @@
             <Path fileType="data">/usr/share/icons/breeze/devices/22/smartphone.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/22/tablet-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/22/tablet.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/devices/22/tv-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/devices/22/tv.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/22/uav-quadcopter-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/22/uav-quadcopter.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/22/uav-symbolic.svg</Path>
@@ -33094,16 +33252,22 @@
             <Path fileType="data">/usr/share/icons/breeze/devices/22/video-television.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/22@2x</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/22@3x</Path>
+            <Path fileType="data">/usr/share/icons/breeze/devices/24/audio-card-bluetooth.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/24/audio-card-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/24/audio-card.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/devices/24/audio-headphones-bluetooth.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/24/audio-headphones-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/24/audio-headphones.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/devices/24/audio-headset-bluetooth.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/24/audio-headset-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/24/audio-headset.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/24/audio-input-microphone-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/24/audio-input-microphone.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/24/audio-radio-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/24/audio-radio.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/devices/24/audio-speakers-bluetooth.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/devices/24/audio-speakers-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/devices/24/audio-speakers.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/24/auth-sim-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/24/auth-sim.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/24/battery-ups-symbolic.svg</Path>
@@ -33228,6 +33392,8 @@
             <Path fileType="data">/usr/share/icons/breeze/devices/24/smartphone.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/24/tablet-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/24/tablet.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/devices/24/tv-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/devices/24/tv.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/24/uav-quadcopter-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/24/uav-quadcopter.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/24/uav-symbolic.svg</Path>
@@ -33251,10 +33417,14 @@
             <Path fileType="data">/usr/share/icons/breeze/devices/32/phone-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/32/printer-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/32/video-display-brightness-symbolic.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/devices/64/audio-card-bluetooth.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/64/audio-card.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/devices/64/audio-headphones-bluetooth.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/64/audio-headphones.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/devices/64/audio-headset-bluetooth.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/64/audio-headset.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/64/audio-input-microphone.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/devices/64/audio-speakers-bluetooth.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/64/audio-speakers.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/64/auth-sim.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/64/battery.svg</Path>
@@ -33309,6 +33479,7 @@
             <Path fileType="data">/usr/share/icons/breeze/devices/64/printer.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/64/scanner.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/64/smartphone.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/devices/64/tv.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/64/video-display.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/devices/64/video-television.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/emblems/16/checkmark.svg</Path>
@@ -33553,6 +33724,7 @@
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/application-sql.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/application-sxw.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/application-toml.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/application-vnd.android.app-bundle.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/application-vnd.android.package-archive.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/application-vnd.appimage.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/application-vnd.apple.pkpass.svg</Path>
@@ -33646,6 +33818,7 @@
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/application-x-arc.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/application-x-archive.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/application-x-arj.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/application-x-audacity-project+sqlite3.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/application-x-audacity-project.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/application-x-awk.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/application-x-bittorrent.svg</Path>
@@ -33914,6 +34087,7 @@
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/text-vnd.abc.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/text-vnd.kde.kcrash-report.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/text-vnd.trolltech.linguist.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/text-vnd.typst.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/text-vnd.wap.wml.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/text-vtt.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/text-wiki.svg</Path>
@@ -33972,13 +34146,13 @@
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/text-x-rust.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/text-x-scala.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/text-x-script.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/text-x-shellscript.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/text-x-sql.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/text-x-ssa.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/text-x-subviewer.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/text-x-tcl.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/text-x-tex.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/text-x-texinfo.svg</Path>
-            <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/text-x-typst.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/text-x-vcard.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/text-x-xslfo.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/16/text-xmcd.svg</Path>
@@ -34070,6 +34244,7 @@
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/application-sql.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/application-sxw.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/application-toml.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/application-vnd.android.app-bundle.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/application-vnd.android.package-archive.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/application-vnd.appimage.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/application-vnd.apple.pkpass.svg</Path>
@@ -34163,6 +34338,7 @@
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/application-x-arc.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/application-x-archive.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/application-x-arj.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/application-x-audacity-project+sqlite3.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/application-x-audacity-project.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/application-x-awk.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/application-x-bittorrent.svg</Path>
@@ -34431,6 +34607,7 @@
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/text-vnd.abc.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/text-vnd.kde.kcrash-report.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/text-vnd.trolltech.linguist.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/text-vnd.typst.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/text-vnd.wap.wml.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/text-vtt.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/text-wiki.svg</Path>
@@ -34486,13 +34663,13 @@
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/text-x-rpm-spec.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/text-x-rust.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/text-x-script.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/text-x-shellscript.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/text-x-sql.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/text-x-ssa.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/text-x-subviewer.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/text-x-tcl.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/text-x-tex.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/text-x-texinfo.svg</Path>
-            <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/text-x-typst.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/text-x-vcard.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/text-x-xslfo.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/22/text-xmcd.svg</Path>
@@ -34584,6 +34761,7 @@
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/application-sql.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/application-sxw.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/application-toml.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/application-vnd.android.app-bundle.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/application-vnd.android.package-archive.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/application-vnd.appimage.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/application-vnd.apple.pkpass.svg</Path>
@@ -34677,6 +34855,7 @@
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/application-x-arc.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/application-x-archive.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/application-x-arj.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/application-x-audacity-project+sqlite3.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/application-x-audacity-project.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/application-x-awk.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/application-x-bittorrent.svg</Path>
@@ -34944,6 +35123,7 @@
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/text-vnd.abc.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/text-vnd.kde.kcrash-report.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/text-vnd.trolltech.linguist.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/text-vnd.typst.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/text-vnd.wap.wml.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/text-vtt.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/text-wiki.svg</Path>
@@ -34999,13 +35179,13 @@
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/text-x-rpm-spec.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/text-x-rust.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/text-x-script.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/text-x-shellscript.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/text-x-sql.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/text-x-ssa.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/text-x-subviewer.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/text-x-tcl.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/text-x-tex.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/text-x-texinfo.svg</Path>
-            <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/text-x-typst.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/text-x-vcard.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/text-x-xslfo.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/24/text-xmcd.svg</Path>
@@ -35098,6 +35278,7 @@
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/application-sql.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/application-sxw.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/application-toml.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/application-vnd.android.app-bundle.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/application-vnd.android.package-archive.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/application-vnd.appimage.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/application-vnd.apple.pkpass.svg</Path>
@@ -35190,6 +35371,7 @@
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/application-x-arc.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/application-x-archive.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/application-x-arj.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/application-x-audacity-project+sqlite3.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/application-x-audacity-project.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/application-x-awk.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/application-x-bittorrent.svg</Path>
@@ -35458,6 +35640,7 @@
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/text-vnd.abc.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/text-vnd.kde.kcrash-report.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/text-vnd.trolltech.linguist.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/text-vnd.typst.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/text-vnd.wap.wml.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/text-vtt.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/text-wiki.svg</Path>
@@ -35516,13 +35699,13 @@
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/text-x-rust.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/text-x-scala.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/text-x-script.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/text-x-shellscript.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/text-x-sql.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/text-x-ssa.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/text-x-subviewer.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/text-x-tcl.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/text-x-tex.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/text-x-texinfo.svg</Path>
-            <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/text-x-typst.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/text-x-vcard.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/text-x-xslfo.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/text-xmcd.svg</Path>
@@ -35578,6 +35761,7 @@
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/x-office-drawing.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/x-office-presentation.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/32/x-office-spreadsheet.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/mimetypes/48/inode-directory.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/android-package-archive.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/application-atom+xml.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/application-certificate.svg</Path>
@@ -35612,6 +35796,7 @@
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/application-sql.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/application-sxw.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/application-toml.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/application-vnd.android.app-bundle.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/application-vnd.android.package-archive.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/application-vnd.appimage.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/application-vnd.apple.pkpass.svg</Path>
@@ -35705,6 +35890,7 @@
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/application-x-arc.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/application-x-archive.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/application-x-arj.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/application-x-audacity-project+sqlite3.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/application-x-audacity-project.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/application-x-awk.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/application-x-bittorrent.svg</Path>
@@ -35972,6 +36158,7 @@
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/text-vnd.abc.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/text-vnd.kde.kcrash-report.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/text-vnd.trolltech.linguist.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/text-vnd.typst.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/text-vnd.wap.wml.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/text-vtt.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/text-wiki.svg</Path>
@@ -36031,13 +36218,13 @@
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/text-x-scala.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/text-x-script.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/text-x-scss.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/text-x-shellscript.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/text-x-sql.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/text-x-ssa.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/text-x-subviewer.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/text-x-tcl.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/text-x-tex.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/text-x-texinfo.svg</Path>
-            <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/text-x-typst.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/text-x-vcard.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/text-x-xslfo.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/mimetypes/64/text-xmcd.svg</Path>
@@ -37159,6 +37346,7 @@
             <Path fileType="data">/usr/share/icons/breeze/places/96/user-home.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/places/96/user-trash-full.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/places/96/user-trash.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/preferences/16/preferences-system-windows-move.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/preferences/22/device-notifier.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/preferences/22/plasma-search.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/preferences/22/preferences-desktop-accessibility-symbolic.svg</Path>
@@ -37253,6 +37441,7 @@
             <Path fileType="data">/usr/share/icons/breeze/preferences/22/preferences-system-users-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/preferences/22/preferences-system-windows-actions.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/preferences/22/preferences-system-windows-behavior.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/preferences/22/preferences-system-windows-move-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/preferences/22/preferences-system-windows-move.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/preferences/22/preferences-system-windows.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/preferences/22/preferences-virtualization-container.svg</Path>
@@ -37356,6 +37545,7 @@
             <Path fileType="data">/usr/share/icons/breeze/preferences/24/preferences-system-users-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/preferences/24/preferences-system-windows-actions.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/preferences/24/preferences-system-windows-behavior.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/preferences/24/preferences-system-windows-move-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/preferences/24/preferences-system-windows-move.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/preferences/24/preferences-system-windows.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/preferences/24/preferences-virtualization-container.svg</Path>
@@ -37961,6 +38151,7 @@
             <Path fileType="data">/usr/share/icons/breeze/status/16/view-wrapped-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/status/16/waveform-off-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/status/16/waveform-off.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/status/16/zeal-tray.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/status/16@2x</Path>
             <Path fileType="data">/usr/share/icons/breeze/status/16@3x</Path>
             <Path fileType="data">/usr/share/icons/breeze/status/22/appointment-recurring-symbolic.svg</Path>
@@ -38791,6 +38982,7 @@
             <Path fileType="data">/usr/share/icons/breeze/status/22/video-off.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/status/22/waveform-off-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/status/22/waveform-off.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/status/22/zeal-tray.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/status/22@2x</Path>
             <Path fileType="data">/usr/share/icons/breeze/status/22@3x</Path>
             <Path fileType="data">/usr/share/icons/breeze/status/24/appointment-recurring-symbolic.svg</Path>
@@ -39620,6 +39812,7 @@
             <Path fileType="data">/usr/share/icons/breeze/status/24/video-off.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/status/24/waveform-off-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/status/24/waveform-off.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/status/24/zeal-tray.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/status/24@2x</Path>
             <Path fileType="data">/usr/share/icons/breeze/status/24@3x</Path>
             <Path fileType="data">/usr/share/icons/breeze/status/32/appointment-recurring-symbolic.svg</Path>
@@ -39774,6 +39967,7 @@
             <Path fileType="data">/usr/share/icons/breeze/status/32/input-keyboard-virtual-on.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/status/32/input-num-on.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/status/32/keyboard-layout.svg</Path>
+            <Path fileType="data">/usr/share/icons/breeze/status/32/klipper-symbolic.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/status/32/plasmavault_error.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/status/32/quassel_inactive.svg</Path>
             <Path fileType="data">/usr/share/icons/breeze/status/32/quassel_message.svg</Path>
@@ -39816,7 +40010,7 @@
 </Description>
         <PartOf>programming.devel</PartOf>
         <RuntimeDependencies>
-            <Dependency release="113">breeze-icons</Dependency>
+            <Dependency release="121">breeze-icons</Dependency>
         </RuntimeDependencies>
         <Files>
             <Path fileType="header">/usr/include/KF6/BreezeIcons/BreezeIcons</Path>
@@ -39831,9 +40025,9 @@
         </Files>
     </Package>
     <History>
-        <Update release="113">
-            <Date>2026-07-10</Date>
-            <Version>6.28.0</Version>
+        <Update release="121">
+            <Date>2026-12-11</Date>
+            <Version>6.33.0</Version>
             <Comment>Packaging update</Comment>
             <Name>Troy Harvey</Name>
             <Email>harvey@getsol.us</Email>

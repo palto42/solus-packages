@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : mutt
-version    : 2.3.2
-release    : 37
+version    : 2.4.3
+release    : 39
 source     :
-    - https://gitlab.com/muttmua/mutt/-/archive/mutt-2-3-2-rel/mutt-mutt-2-3-2-rel.tar.gz : e9fdae5a27fc401f46a561192506f04e49e497104a798a14f29681a8e7de8757
+    - https://gitlab.com/muttmua/mutt/-/archive/mutt-2-4-3-rel/mutt-mutt-2-4-3-rel.tar.gz : 712c220f2f76a27a5014604a4c30d1d422eb6ef19f12af1542abea621e488fde
 homepage   : https://gitlab.com/muttmua/mutt
 license    : GPL-2.0-or-later
 component  : network.mail

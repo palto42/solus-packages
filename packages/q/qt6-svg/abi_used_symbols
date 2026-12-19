@@ -1,4 +1,3 @@
-libQt6Core.so.6:_Z11qFpClassifyf
 libQt6Core.so.6:_Z11qUncompressPKhx
 libQt6Core.so.6:_Z14qDecodeDataUrlRK4QUrlR7QStringR10QByteArray
 libQt6Core.so.6:_Z26qt_QMetaEnum_debugOperatorR6QDebugxPK11QMetaObjectPKc
@@ -51,12 +50,13 @@ libQt6Core.so.6:_ZN12QEasingCurveC1ENS_4TypeE
 libQt6Core.so.6:_ZN12QEasingCurveD1Ev
 libQt6Core.so.6:_ZN13QMimeDatabaseC1Ev
 libQt6Core.so.6:_ZN13QMimeDatabaseD1Ev
-libQt6Core.so.6:_ZN14QObjectPrivateC2E16QtPrivate_6_11_1
+libQt6Core.so.6:_ZN14QObjectPrivateC2E16QtPrivate_6_12_1
 libQt6Core.so.6:_ZN14QObjectPrivateD2Ev
 libQt6Core.so.6:_ZN15QtSharedPointer20ExternalRefCountData9getAndRefEPK7QObject
 libQt6Core.so.6:_ZN16QCoreApplication4selfE
 libQt6Core.so.6:_ZN16QLoggingCategoryC1EPKc9QtMsgType
 libQt6Core.so.6:_ZN16QLoggingCategoryD1Ev
+libQt6Core.so.6:_ZN16QXmlStreamReader15readElementTextENS_24ReadElementTextBehaviourE
 libQt6Core.so.6:_ZN16QXmlStreamReader22setNamespaceProcessingEb
 libQt6Core.so.6:_ZN16QXmlStreamReader8readNextEv
 libQt6Core.so.6:_ZN16QXmlStreamReader9setDeviceEP9QIODevice
@@ -82,6 +82,7 @@ libQt6Core.so.6:_ZN5QFile16staticMetaObjectE
 libQt6Core.so.6:_ZN5QFile4openE6QFlagsIN13QIODeviceBase12OpenModeFlagEE
 libQt6Core.so.6:_ZN5QFileC1ERK7QString
 libQt6Core.so.6:_ZN5QFileD1Ev
+libQt6Core.so.6:_ZN6QDebug12putByteArrayEPKcmNS_13Latin1ContentE
 libQt6Core.so.6:_ZN6QDebug9putStringEPK5QCharm
 libQt6Core.so.6:_ZN6QDebugD1Ev
 libQt6Core.so.6:_ZN6QTimer16staticMetaObjectE
@@ -118,7 +119,6 @@ libQt6Core.so.6:_ZN7QString10fromLatin1E14QByteArrayView
 libQt6Core.so.6:_ZN7QString11reallocDataExN10QArrayData16AllocationOptionE
 libQt6Core.so.6:_ZN7QString14toLower_helperERKS_
 libQt6Core.so.6:_ZN7QString14trimmed_helperERKS_
-libQt6Core.so.6:_ZN7QString14trimmed_helperERS_
 libQt6Core.so.6:_ZN7QString17simplified_helperERKS_
 libQt6Core.so.6:_ZN7QString17toIntegral_helperE11QStringViewPbi
 libQt6Core.so.6:_ZN7QString18toLocal8Bit_helperEPK5QCharx
@@ -143,6 +143,7 @@ libQt6Core.so.6:_ZN7QStringaSERKS_
 libQt6Core.so.6:_ZN8QVariantC1E5QRect
 libQt6Core.so.6:_ZN8QVariantC1E5QSize
 libQt6Core.so.6:_ZN8QVariantC1ERKS_
+libQt6Core.so.6:_ZN8QVariantC1Eb
 libQt6Core.so.6:_ZN8QVariantC1Ed
 libQt6Core.so.6:_ZN8QVariantC1Ei
 libQt6Core.so.6:_ZN8QVariantD1Ev
@@ -185,7 +186,6 @@ libQt6Core.so.6:_ZN9QtPrivate8endsWithE11QStringView13QLatin1StringN2Qt15CaseSen
 libQt6Core.so.6:_ZN9QtPrivate8qustrchrE11QStringViewDs
 libQt6Core.so.6:_ZN9QtPrivate9sizedFreeEPvm
 libQt6Core.so.6:_ZNK10QByteArray8toBase64E6QFlagsINS_12Base64OptionEE
-libQt6Core.so.6:_ZNK10QByteArray8toDoubleEPb
 libQt6Core.so.6:_ZNK11QDataStream26isDeviceTransactionStartedEv
 libQt6Core.so.6:_ZNK11QDataStream5atEndEv
 libQt6Core.so.6:_ZNK11QMetaObject4castEPK7QObject
@@ -217,7 +217,9 @@ libQt6Core.so.6:_ZNK16QXmlStreamReader6deviceEv
 libQt6Core.so.6:_ZNK18QRegularExpression15globalMatchViewE11QStringViewxNS_9MatchTypeE6QFlagsINS_11MatchOptionEE
 libQt6Core.so.6:_ZNK18QRegularExpression9matchViewE11QStringViewxNS_9MatchTypeE6QFlagsINS_11MatchOptionEE
 libQt6Core.so.6:_ZNK20QXmlStreamAttributes5valueE14QAnyStringView
+libQt6Core.so.6:_ZNK23QRegularExpressionMatch12capturedViewEi
 libQt6Core.so.6:_ZNK23QRegularExpressionMatch8capturedEi
+libQt6Core.so.6:_ZNK23QRegularExpressionMatch8hasMatchEv
 libQt6Core.so.6:_ZNK31QRegularExpressionMatchIterator7hasNextEv
 libQt6Core.so.6:_ZNK4QDir16absoluteFilePathERK7QString
 libQt6Core.so.6:_ZNK4QUrl10isRelativeEv
@@ -236,8 +238,7 @@ libQt6Core.so.6:_ZNK7QString10startsWithE5QCharN2Qt15CaseSensitivityE
 libQt6Core.so.6:_ZNK7QString10startsWithERKS_N2Qt15CaseSensitivityE
 libQt6Core.so.6:_ZNK7QString13toHtmlEscapedEv
 libQt6Core.so.6:_ZNK7QString5splitE5QChar6QFlagsIN2Qt18SplitBehaviorFlagsEENS2_15CaseSensitivityE
-libQt6Core.so.6:_ZNK7QString5splitERKS_6QFlagsIN2Qt18SplitBehaviorFlagsEENS3_15CaseSensitivityE
-libQt6Core.so.6:_ZNK7QString7compareERKS_N2Qt15CaseSensitivityE
+libQt6Core.so.6:_ZNK7QString7compareE13QLatin1StringN2Qt15CaseSensitivityE
 libQt6Core.so.6:_ZNK7QString8arg_implE14QAnyStringViewi5QChar
 libQt6Core.so.6:_ZNK7QString8arg_implEdici5QChar
 libQt6Core.so.6:_ZNK7QString8arg_implExii5QChar
@@ -299,6 +300,7 @@ libQt6Gui.so.6:_ZN11QTextLayoutD1Ev
 libQt6Gui.so.6:_ZN11QTextOptionC1ERKS_
 libQt6Gui.so.6:_ZN11QTextOptionD1Ev
 libQt6Gui.so.6:_ZN12QImageReader11imageFormatERK7QString
+libQt6Gui.so.6:_ZN12QImageReader15allocationLimitEv
 libQt6Gui.so.6:_ZN12QPaintDeviceC2Ev
 libQt6Gui.so.6:_ZN12QPaintDeviceD2Ev
 libQt6Gui.so.6:_ZN12QPaintEngine10drawPointsEPK6QPointi
@@ -317,12 +319,9 @@ libQt6Gui.so.6:_ZN12QPaintEngineD2Ev
 libQt6Gui.so.6:_ZN12QPainterPath10addEllipseERK6QRectF
 libQt6Gui.so.6:_ZN12QPainterPath10addPolygonERK9QPolygonF
 libQt6Gui.so.6:_ZN12QPainterPath11setFillRuleEN2Qt8FillRuleE
-libQt6Gui.so.6:_ZN12QPainterPath12closeSubpathEv
 libQt6Gui.so.6:_ZN12QPainterPath6lineToERK7QPointF
 libQt6Gui.so.6:_ZN12QPainterPath6moveToERK7QPointF
-libQt6Gui.so.6:_ZN12QPainterPath6quadToERK7QPointFS2_
 libQt6Gui.so.6:_ZN12QPainterPath7addRectERK6QRectF
-libQt6Gui.so.6:_ZN12QPainterPath7cubicToERK7QPointFS2_S2_
 libQt6Gui.so.6:_ZN12QPainterPathC1ERKS_
 libQt6Gui.so.6:_ZN12QPainterPathC1Ev
 libQt6Gui.so.6:_ZN12QPainterPathD1Ev
@@ -337,9 +336,7 @@ libQt6Gui.so.6:_ZN14QImageIOPlugin16staticMetaObjectE
 libQt6Gui.so.6:_ZN14QImageIOPluginC2EP7QObject
 libQt6Gui.so.6:_ZN14QImageIOPluginD2Ev
 libQt6Gui.so.6:_ZN15QGuiApplication16staticMetaObjectE
-libQt6Gui.so.6:_ZN15QImageIOHandler11jumpToImageEi
 libQt6Gui.so.6:_ZN15QImageIOHandler13allocateImageE5QSizeN6QImage6FormatEPS1_
-libQt6Gui.so.6:_ZN15QImageIOHandler15jumpToNextImageEv
 libQt6Gui.so.6:_ZN15QImageIOHandler5writeERK6QImage
 libQt6Gui.so.6:_ZN15QImageIOHandler9setDeviceEP9QIODevice
 libQt6Gui.so.6:_ZN15QImageIOHandler9setFormatERK10QByteArray
@@ -429,6 +426,14 @@ libQt6Gui.so.6:_ZN6QImageD1Ev
 libQt6Gui.so.6:_ZN6QImageaSERKS_
 libQt6Gui.so.6:_ZN7QBitmap8fromDataERK5QSizePKhN6QImage6FormatE
 libQt6Gui.so.6:_ZN7QBitmapD1Ev
+libQt6Gui.so.6:_ZN7QGuiSvg10parseAngleE11QStringViewb
+libQt6Gui.so.6:_ZN7QGuiSvg11parseLengthE11QStringViewPNS_10LengthTypeEPbb
+libQt6Gui.so.6:_ZN7QGuiSvg15convertToPixelsEdbNS_10LengthTypeE
+libQt6Gui.so.6:_ZN7QGuiSvg17parseNumbersArrayEP11QStringViewR15QVarLengthArrayIdLx8EEPKc
+libQt6Gui.so.6:_ZN7QGuiSvg7isDigitEt
+libQt6Gui.so.6:_ZN7QGuiSvg8toDoubleE11QStringViewPb
+libQt6Gui.so.6:_ZN7QGuiSvg8toDoubleEP11QStringView
+libQt6Gui.so.6:_ZN7QGuiSvg9parsePathE11QStringViewb
 libQt6Gui.so.6:_ZN7QPixmap19setDevicePixelRatioEd
 libQt6Gui.so.6:_ZN7QPixmap4fillERK6QColor
 libQt6Gui.so.6:_ZN7QPixmapC1ERK5QSize
@@ -476,6 +481,7 @@ libQt6Gui.so.6:_ZN8QPainter9drawRectsEPK6QRectFi
 libQt6Gui.so.6:_ZN8QPainter9setWindowERK5QRect
 libQt6Gui.so.6:_ZN8QPainter9translateERK7QPointF
 libQt6Gui.so.6:_ZN8QPainterC1EP12QPaintDevice
+libQt6Gui.so.6:_ZN8QPainterC1Ev
 libQt6Gui.so.6:_ZN8QPainterD1Ev
 libQt6Gui.so.6:_ZN9QGradient10setColorAtEdRK6QColor
 libQt6Gui.so.6:_ZN9QGradient17setCoordinateModeENS_14CoordinateModeE
@@ -515,13 +521,9 @@ libQt6Gui.so.6:_ZNK12QPainterPath9elementAtEi
 libQt6Gui.so.6:_ZNK13QFontMetricsF16averageCharWidthEv
 libQt6Gui.so.6:_ZNK13QFontMetricsF6heightEv
 libQt6Gui.so.6:_ZNK13QFontMetricsF8maxWidthEv
-libQt6Gui.so.6:_ZNK15QImageIOHandler10imageCountEv
-libQt6Gui.so.6:_ZNK15QImageIOHandler14nextImageDelayEv
 libQt6Gui.so.6:_ZNK15QImageIOHandler16currentImageRectEv
-libQt6Gui.so.6:_ZNK15QImageIOHandler18currentImageNumberEv
 libQt6Gui.so.6:_ZNK15QImageIOHandler6deviceEv
 libQt6Gui.so.6:_ZNK15QImageIOHandler6formatEv
-libQt6Gui.so.6:_ZNK15QImageIOHandler9loopCountEv
 libQt6Gui.so.6:_ZNK15QImageIOHandler9setFormatERK10QByteArray
 libQt6Gui.so.6:_ZNK15QLinearGradient5startEv
 libQt6Gui.so.6:_ZNK15QLinearGradient9finalStopEv
@@ -556,6 +558,7 @@ libQt6Gui.so.6:_ZNK5QFont10pointSizeFEv
 libQt6Gui.so.6:_ZNK5QFont14capitalizationEv
 libQt6Gui.so.6:_ZNK5QFont17hintingPreferenceEv
 libQt6Gui.so.6:_ZNK5QFont5styleEv
+libQt6Gui.so.6:_ZNK5QFont6familyEv
 libQt6Gui.so.6:_ZNK5QFont6weightEv
 libQt6Gui.so.6:_ZNK5QFont8familiesEv
 libQt6Gui.so.6:_ZNK5QFont9pixelSizeEv
@@ -666,7 +669,7 @@ libQt6Widgets.so.6:_ZN13QGraphicsItem9dropEventEP27QGraphicsSceneDragDropEvent
 libQt6Widgets.so.6:_ZN14QWidgetPrivate10setVisibleEb
 libQt6Widgets.so.6:_ZN14QWidgetPrivate11focusObjectEv
 libQt6Widgets.so.6:_ZN14QWidgetPrivate14setWindowFlagsE6QFlagsIN2Qt10WindowTypeEE
-libQt6Widgets.so.6:_ZN14QWidgetPrivateC2E16QtPrivate_6_11_1
+libQt6Widgets.so.6:_ZN14QWidgetPrivateC2E16QtPrivate_6_12_1
 libQt6Widgets.so.6:_ZN14QWidgetPrivateD2Ev
 libQt6Widgets.so.6:_ZN15QGraphicsObject11qt_metacallEN11QMetaObject4CallEiPPv
 libQt6Widgets.so.6:_ZN15QGraphicsObject11qt_metacastEPKc
@@ -758,6 +761,9 @@ libQt6Widgets.so.6:_ZThn16_NK7QWidget13sharedPainterEv
 libQt6Widgets.so.6:_ZThn16_NK7QWidget6metricEN12QPaintDevice17PaintDeviceMetricE
 libQt6Widgets.so.6:_ZThn16_NK7QWidget7devTypeEv
 libc.so.6:__cxa_atexit
+libc.so.6:__libc_single_threaded
+libc.so.6:__memcpy_chk
+libc.so.6:__memset_chk
 libc.so.6:__stack_chk_fail
 libc.so.6:abort
 libc.so.6:malloc
@@ -772,12 +778,19 @@ libm.so.6:ceil
 libm.so.6:cos
 libm.so.6:floor
 libm.so.6:hypot
+libm.so.6:round
 libm.so.6:sin
 libm.so.6:tan
 libm.so.6:trunc
+libstdc++.so.6:_ZNKSt8__detail20_Prime_rehash_policy14_M_need_rehashEmmm
+libstdc++.so.6:_ZNSt8__detail15_List_node_base7_M_hookEPS0_
+libstdc++.so.6:_ZNSt8__detail15_List_node_base9_M_unhookEv
+libstdc++.so.6:_ZSt17__throw_bad_allocv
 libstdc++.so.6:_ZSt18_Rb_tree_decrementPSt18_Rb_tree_node_base
 libstdc++.so.6:_ZSt20__throw_length_errorPKc
 libstdc++.so.6:_ZSt21__glibcxx_assert_failPKciS0_S0_
+libstdc++.so.6:_ZSt24__throw_out_of_range_fmtPKcz
+libstdc++.so.6:_ZSt28__throw_bad_array_new_lengthv
 libstdc++.so.6:_ZSt29_Rb_tree_insert_and_rebalancebPSt18_Rb_tree_node_baseS0_RS_
 libstdc++.so.6:_ZTVN10__cxxabiv117__class_type_infoE
 libstdc++.so.6:_ZTVN10__cxxabiv120__si_class_type_infoE

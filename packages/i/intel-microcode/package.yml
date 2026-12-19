@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : intel-microcode
-version    : '20260512'
-release    : 38
+version    : '20261110'
+release    : 40
 source     :
-    - https://github.com/intel/Intel-Linux-Processor-Microcode-Data-Files/archive/refs/tags/microcode-20260512.tar.gz : 5a07ce745d0bd8b360a4713564d46d5e38be797316a52abedaff0761e1b02370
+    - https://github.com/intel/Intel-Linux-Processor-Microcode-Data-Files/archive/refs/tags/microcode-20261110.tar.gz : 989a5cd345808babee491da69ed80ae5741697bc87743a71d0ba611f3fd6afa5
 homepage   : https://github.com/intel/Intel-Linux-Processor-Microcode-Data-Files
 license    : EULA
 component  : system.boot

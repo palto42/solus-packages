@@ -1,11 +1,11 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : bottom
-version    : 0.14.7
-release    : 39
+version    : 0.15.0
+release    : 42
 source     :
-    - https://github.com/ClementTsang/bottom/archive/refs/tags/0.14.7.tar.gz : 249fca780922460278fffa2c3697a30c8a5483d06c14e66f093f51234d49c50c
-    - https://github.com/ClementTsang/bottom/releases/download/0.14.7/completion.tar.gz : 1b6019d10d19ae4ffb47bd0ffe38c05d69488944d5f12c96cf3f828d981d567e
-    - https://github.com/ClementTsang/bottom/releases/download/0.14.7/manpage.tar.gz : 021d493422a6f0d265c824ae659c5937d9f5ec70030ef41ad73aff2742ce0b04
+    - https://github.com/ClementTsang/bottom/archive/refs/tags/0.15.0.tar.gz : 9b38fd551ef9e67bb8dc09a658e7c9594913fc5c43154f264d5b776416ad1c4d
+    - https://github.com/ClementTsang/bottom/releases/download/0.15.0/completion.tar.gz : a257001464e30b51c426b24f371f94fa6dd7f8b35ad66fa04b7203122bf24cdb
+    - https://github.com/ClementTsang/bottom/releases/download/0.15.0/manpage.tar.gz : 25b5df33a5c91ef885c8ea4f1e4890d0e6dcb3240cf36e5de3cc77aedc679159
 homepage   : https://clementtsang.github.io/bottom
 license    : MIT
 component  : system.utils

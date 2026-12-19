@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kwayland-integration
-version    : 6.7.4
-release    : 142
+version    : 6.8.4
+release    : 147
 source     :
-    - https://download.kde.org/stable/plasma/6.7.4/kwayland-integration-6.7.4.tar.xz : 81f0e65271648c612c6899a7d2d3a0d17b77896de096934e0e793b1337546282
+    - https://download.kde.org/stable/plasma/6.8.4/kwayland-integration-6.8.4.tar.xz : b8e2cf816b48dc5a0e8d0045fdb6022e8c3085a530b5c513682fa55f7c2c78a6
 homepage   : https://www.kde.org/workspaces/plasmadesktop/
 license    :
     - CC0-1.0

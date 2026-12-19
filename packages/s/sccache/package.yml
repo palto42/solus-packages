@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : sccache
-version    : 0.13.0
-release    : 12
+version    : 0.21.0
+release    : 14
 source     :
-    - https://github.com/mozilla/sccache/archive/refs/tags/v0.13.0.tar.gz : cc93c603b938f7444c180c049ce9d983e6b08eb2a0d44973b4794508589f891c
+    - https://github.com/mozilla/sccache/archive/refs/tags/v0.21.0.tar.gz : 9c4e1b4f0da88a35b4018141d8331535b538a662027d8138b39d1f8099df7027
 homepage   : https://github.com/mozilla/sccache
 license    : Apache-2.0
 component  : programming.tools
@@ -31,5 +31,5 @@ build      : |
 
     %cargo_build --features all,native-zlib,dist-server
 install    : |
-    install -Dm00755 target/release/sccache{,-dist} -t $installdir/usr/bin
+    %install_bin target/release/sccache{,-dist}
     %install_license LICENSE

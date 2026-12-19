@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : plasma-desktop
-version    : 6.7.4
-release    : 185
+version    : 6.8.4
+release    : 193
 source     :
-    - https://download.kde.org/stable/plasma/6.7.4/plasma-desktop-6.7.4.tar.xz : c2f0c2b7ab70cbd99ef17ffad4c3117dab12ef6a71790da33e39688386474962
+    - https://download.kde.org/stable/plasma/6.8.4/plasma-desktop-6.8.4.tar.xz : b97fd9e0d7dc188b3f1f52bc09ac2896d07c0f69dfe445789fae29ffce83b910
 homepage   : https://www.kde.org/workspaces/plasmadesktop/
 license    :
     - BSD-3-Clause
@@ -32,11 +32,11 @@ builddeps  :
     - pkgconfig(libcanberra)
     - pkgconfig(libwacom)
     - pkgconfig(packagekitqt6)
+    - pkgconfig(polkit-qt6-1)
     - pkgconfig(sdl2)
     - pkgconfig(signon-oauth2plugin)
     - pkgconfig(wayland-protocols)
     - pkgconfig(wayland-server)
-    - pkgconfig(x11)
     - pkgconfig(xcb-atom)
     - pkgconfig(xcb-image)
     - pkgconfig(xcb-keysyms)
@@ -46,8 +46,6 @@ builddeps  :
     - pkgconfig(xkbcommon)
     - pkgconfig(xkbfile)
     - pkgconfig(xkeyboard-config)
-    - pkgconfig(xorg-libinput)
-    - pkgconfig(xorg-server)
     - kaccounts-integration-devel
     - kf6-baloo-devel
     - kf6-kauth-devel

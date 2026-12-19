@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kf6-kcrash
-version    : 6.28.0
-release    : 35
+version    : 6.33.0
+release    : 40
 source     :
-    - https://download.kde.org/stable/frameworks/6.28/kcrash-6.28.0.tar.xz : ddcc14c0c40e24f4c0dc04246b87d11b650e6fd8be2cb00e4f2cc2ee9e605702
+    - https://download.kde.org/stable/frameworks/6.33/kcrash-6.33.0.tar.xz : 4ce5e146185f01044cc31b3b06ad7b1c3e089e06f06cdd2de2ee79264c769559
 homepage   : https://community.kde.org/Frameworks
 license    :
     - CC0-1.0

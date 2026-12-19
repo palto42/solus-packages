@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : erlang
-version    : 29.0.4
-release    : 54
+version    : 29.1.2
+release    : 56
 source     :
-    - https://github.com/erlang/otp/archive/refs/tags/OTP-29.0.4.tar.gz : a1265554cdfbd1c5382b38ed49f51fc2a7616515ff76f68d09288301a167c131
+    - https://github.com/erlang/otp/archive/refs/tags/OTP-29.1.2.tar.gz : 7a4235d19e460ea91798e46a42cf910278d56b56a69af846a058986f703658da
 homepage   : https://www.erlang.org/
 license    : Apache-2.0
 component  : programming

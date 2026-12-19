@@ -1,16 +1,16 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : openrazer
-version    : 3.12.4
-release    : 391
+version    : 3.12.5
+release    : 420
 source     :
-    - https://github.com/openrazer/openrazer/archive/refs/tags/v3.12.4.tar.gz : 99a79465f0501102be47c9ad46ae2df3588f642b4394aef79f96176d74239d1c
+    - https://github.com/openrazer/openrazer/archive/refs/tags/v3.12.5.tar.gz : d82e2b18d1f9abe5ab5f0565c0ffee5fe0eeecd406134749db921093b23f515b
+homepage   : https://openrazer.github.io
 license    : GPL-2.0-or-later
 component  :
     - kernel.drivers
     - current : kernel.drivers
     - common : system.utils
     - modaliases : kernel.drivers
-homepage   : https://openrazer.github.io
 summary    :
     - A collection of Linux drivers for the Razer devices
     - common : Common component for openrazer kernel modules
@@ -30,18 +30,6 @@ builddeps  :
     - linux-lts
     - linux-lts-headers
     - python-setuptools
-patterns   :
-    - common : /*
-    - main :
-        - /lib64/modules/*.lts
-        - /usr/lib64/modules/*.lts
-    - current :
-        - /lib64/modules/*.current
-        - /usr/lib64/modules/*.current
-    - modaliases : /usr/share/linux-driver-management/modaliases
-permanent  :
-    - /lib64/modules
-    - /usr/usr/lib64/modules
 rundeps    :
     - common :
         - numpy
@@ -56,11 +44,6 @@ rundeps    :
     - current :
         - openrazer-common
     - openrazer-common
-replaces   :
-    - razer-drivers
-    - common : razer-drivers-common
-    - current : razer-drivers-current
-    - modaliases : razer-drivers-modaliases
 setup      : |
     sed -i "s|depmod||g" Makefile
     pushd ../
@@ -84,39 +67,57 @@ build      : |
 install    : |
     pushd lts-build
     KVER=%kernel_version_lts%
-    install -d -m 00644 $installdir/usr/lib64/modules/$KVER/extra/drivers/hid
+    %install_dir $installdir/usr/lib64/modules/$KVER/extra/drivers/hid
     %make install_i_know_what_i_am_doing KERNELDIR=/usr/lib64/modules/$KVER/build MODULEDIR=/usr/lib64/modules/$KVER/extra/drivers/hid DESTDIR=$installdir
     popd
     # Razer's build system really flops when things already exist.. Autotools wouldn't hurt.
     rm -rfv $installdir/usr/{lib,share}
     pushd current-build
     KVER=%kernel_version_current%
-    install -d -m 00644 $installdir/usr/lib64/modules/$KVER/extra/drivers/hid
+    %install_dir $installdir/usr/lib64/modules/$KVER/extra/drivers/hid
     %make install_i_know_what_i_am_doing KERNELDIR=/usr/lib64/modules/$KVER/build MODULEDIR=/usr/lib64/modules/$KVER/extra/drivers/hid DESTDIR=$installdir
     popd
 
     # Use example file as default configuration
-    install -D -m 00644 $installdir/usr/share/openrazer/razer.conf.example $installdir/usr/share/openrazer/razer.conf
+    %install_file $installdir/usr/share/openrazer/razer.conf.example $installdir/usr/share/openrazer/razer.conf
 
     # Now install modaliases for LDM
-    install -D -m 00644 lts-build/${package}.modaliases $installdir/usr/share/linux-driver-management/modaliases/${package}.modaliases
+    %install_file lts-build/${package}.modaliases $installdir/usr/share/linux-driver-management/modaliases/${package}.modaliases
 
-    # Compress modules with zstd
-    find "$installdir" -name '*.ko' -exec strip --strip-debug {} \; -exec zstd {} \; -exec rm -v {} \;
+    # Strip debug symbols first (before signing!)
+    find "$installdir" -type f -name '*.ko' -exec strip --strip-unneeded {} +
+
+    # Sign the stripped .ko modules
+    if [[ -e $pkgfiles/secureboot-keys/MOK.key ]]; then
+        pushd "$installdir/usr/lib64/modules/"
+            find . -type f -name "*.ko" -print0 | while IFS= read -r -d '' file; do
+                /usr/src/linux-headers-%kernel_version_current%/scripts/sign-file \
+                    sha512 \
+                    "$pkgfiles/secureboot-keys/MOK.key" \
+                    "$pkgfiles/secureboot-keys/MOK.cer" \
+                    "${file}"
+                echo "Signed: ${file}"
+            done
+        popd
+    fi
+
+    # Compress signed modules with zstd
+    # TODO fix this so that we're able to capture the debug symbols (needs ypkg changes)
+    find "$installdir" -type f -name '*.ko' -exec zstd -19 --rm {} +
 
     # License
     %install_license openrazer-${version}/LICENSES/*.txt
-
-    # Usr-merge
-    install -dm00755 $installdir/lib64
-    pushd $installdir/usr
-    file_list=()
-    while IFS=  read -r -d $'\0'; do
-        file_list+=("$REPLY")
-    done < <(find lib64/modules -type f -print0)
-    for file in "${file_list[@]}"; do
-        parent=$(dirname "$file")
-        install -dm00755 "$installdir/$parent"
-        ln -srv "$installdir/usr/$file" "$installdir/$file"
-    done
-    popd
+patterns   :
+    - common : /*
+    - main :
+        - /usr/lib64/modules/*.lts
+    - current :
+        - /usr/lib64/modules/*.current
+    - modaliases : /usr/share/linux-driver-management/modaliases
+permanent  :
+    - /usr/usr/lib64/modules
+replaces   :
+    - razer-drivers
+    - common : razer-drivers-common
+    - current : razer-drivers-current
+    - modaliases : razer-drivers-modaliases

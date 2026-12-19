@@ -1,18 +1,15 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : yt-dlp
-version    : 2026.07.04
-release    : 273
+version    : 2026.12.12
+release    : 279
 source     :
-    - https://github.com/yt-dlp/yt-dlp/archive/refs/tags/2026.07.04.tar.gz : 7fb7ca0509dd8f21263246d3d749a346e049fa9d3cfdef072e05c7bbd88d6fc0
+    - https://github.com/yt-dlp/yt-dlp/archive/refs/tags/2026.12.12.tar.gz : 9f25064286484d81800b326fce0487eff004a2442fef15b353beb1bcdbcb4fec
+homepage   : https://github.com/yt-dlp/yt-dlp
 license    : Unlicense
 component  : network.download
-homepage   : https://github.com/yt-dlp/yt-dlp
 summary    : yt-dlp is a small command-line program for downloading videos from YouTube and other platforms
 description: |
     yt-dlp, a fork of youtube-dl, is a small command-line program for downloading videos from YouTube and other platforms
-replaces   :
-    - youtube-dl
-    - yt-dlc
 builddeps  :
     - pkgconfig(python3)
     - pandoc
@@ -28,10 +25,19 @@ rundeps    :
     - python3
     - yt-dlp-ejs
 build      : |
-    %make PREFIX=$installdir/usr yt-dlp.1 completion-bash completion-fish completion-zsh
-    python3 -m build --wheel --no-isolation
+    %make PREFIX=${installdir}/usr \
+        yt-dlp.1 \
+        completion-bash \
+        completion-fish \
+        completion-zsh
+
+    %pyproject_build
 install    : |
-    python3 -m installer --destdir="$installdir" dist/*.whl
-    rm -rf $installdir/usr/share/doc
-    ln -s /usr/bin/yt-dlp $installdir/usr/bin/youtube-dl
-    ln -s /usr/bin/yt-dlp $installdir/usr/bin/yt-dlc
+    %pyproject_install
+
+    rm -rf ${installdir}/usr/share/doc
+    ln -s /usr/bin/yt-dlp ${installdir}/usr/bin/youtube-dl
+    ln -s /usr/bin/yt-dlp ${installdir}/usr/bin/yt-dlc
+replaces   :
+    - youtube-dl
+    - yt-dlc

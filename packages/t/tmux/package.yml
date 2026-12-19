@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : tmux
-version    : 3.7b
-release    : 34
+version    : 3.8a
+release    : 37
 source     :
-    - https://github.com/tmux/tmux/archive/refs/tags/3.7b.tar.gz : 156dc43dcbc7f06e35e1fae3118c44d77a370c46676b34b82bbafc4e608d8130
+    - https://github.com/tmux/tmux/archive/refs/tags/3.8a.tar.gz : 89f808374732b8459d2adc03256c7020a8130c168c69d4fa22a57ce63442f8ad
 homepage   : https://github.com/tmux/tmux/wiki
 license    : 0BSD
 component  : system.utils
@@ -15,7 +15,8 @@ description: |
 builddeps  :
     - pkgconfig(libevent)
 setup      : |
-    %reconfigure --enable-sixel
+    %reconfigure \
+        --enable-sixel
 build      : |
     %make
 install    : |

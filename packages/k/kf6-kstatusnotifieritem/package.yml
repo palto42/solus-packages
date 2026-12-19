@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kf6-kstatusnotifieritem
-version    : 6.28.0
-release    : 37
+version    : 6.33.0
+release    : 45
 source     :
-    - https://download.kde.org/stable/frameworks/6.28/kstatusnotifieritem-6.28.0.tar.xz : 595135e16456ed2e86ebdf6919b181426cea2e7449ed7d32905dac52050d22de
+    - https://download.kde.org/stable/frameworks/6.33/kstatusnotifieritem-6.33.0.tar.xz : 7ba77f0e887f954014569b584d829766fa0692a2b7c6b1bc663f19760fb81c44
 homepage   : https://community.kde.org/Frameworks
 license    :
     - CC0-1.0

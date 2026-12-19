@@ -1,10 +1,10 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : ncurses
-version    : 6.6.20260711
-release    : 36
+version    : 6.6.20261212
+release    : 48
 source     :
     # They seem to prune these from time to time. Might be smarter to host the archives ourselves
-    - https://invisible-island.net/archives/ncurses/current/ncurses-6.6-20260711.tgz : dd48b94a0919c00f747bcef75f6c19502c61b3d55f4dd11aa2f7d70b7f8a9864
+    - https://invisible-island.net/archives/ncurses/current/ncurses-6.6-20261212.tgz : 678c18df28195e2ddcd596ff96efffbc8f554f5649078ad82918c523d367a322
 homepage   : https://invisible-island.net/ncurses/announce.html
 license    : MIT-open-group
 component  : system.base

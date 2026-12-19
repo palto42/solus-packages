@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kf6-krunner
-version    : 6.28.0
-release    : 34
+version    : 6.33.0
+release    : 39
 source     :
-    - https://download.kde.org/stable/frameworks/6.28/krunner-6.28.0.tar.xz : c4c1fccbe6e04acc8d5891df4eca20a4b6be24c032a10e92839a41c1bb847cc4
+    - https://download.kde.org/stable/frameworks/6.33/krunner-6.33.0.tar.xz : 341d42de71ca271a626e4556b591266cbb86cd273e8bdd010fec7e2a032a5d8c
 homepage   : https://community.kde.org/Frameworks
 license    :
     - BSD-2-Clause

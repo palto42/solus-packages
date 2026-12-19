@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kf6-kservice
-version    : 6.28.0
-release    : 37
+version    : 6.33.0
+release    : 42
 source     :
-    - https://download.kde.org/stable/frameworks/6.28/kservice-6.28.0.tar.xz : d9151195b748361a12d7aeafd8df531d2f45b55d202d7fa5f47c3a11d59877d6
+    - https://download.kde.org/stable/frameworks/6.33/kservice-6.33.0.tar.xz : 193c2c8840c6384e7d947dff473a8f7e5a681b2b8484e72182d7705758198104
 homepage   : https://community.kde.org/Frameworks
 license    :
     - CC0-1.0

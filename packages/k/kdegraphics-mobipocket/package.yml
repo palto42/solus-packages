@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kdegraphics-mobipocket
-version    : 26.04.3
-release    : 102
+version    : 26.08.3
+release    : 105
 source     :
-    - https://download.kde.org/stable/release-service/26.04.3/src/kdegraphics-mobipocket-26.04.3.tar.xz : 26cf058d441ec1a23768a47026960a0b7b77ca40dc7de51c89a9b4d463851f92
+    - https://download.kde.org/stable/release-service/26.08.3/src/kdegraphics-mobipocket-26.08.3.tar.xz : ea5d978c66332fd377f97d683b4c3902133f22b7aec586fcc9e810307f2f1f38
 homepage   : https://invent.kde.org/graphics/kdegraphics-mobipocket/
 license    : GPL-2.0-or-later
 component  : programming

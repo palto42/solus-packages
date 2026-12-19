@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : localsearch
-version    : 3.11.1
-release    : 14
+version    : 3.12.0
+release    : 17
 source     :
-    - https://download.gnome.org/sources/localsearch/3.11/localsearch-3.11.1.tar.xz : 7b39a6c28a8acf2b172f15b2fb5ee7c7a3764c447c2f4a14caa239b7ebe61942
+    - https://download.gnome.org/sources/localsearch/3.12/localsearch-3.12.0.tar.xz : 4bf45440ce7a899f2eca4d20343d31fc620fa2a3fe53bb929de244305330e930
 homepage   : https://tracker.gnome.org/
 license    :
     - BSD-3-Clause

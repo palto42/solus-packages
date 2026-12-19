@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : gnome-shell
-version    : '50.4'
-release    : 145
+version    : '51.2'
+release    : 150
 source     :
-    - https://download.gnome.org/sources/gnome-shell/50/gnome-shell-50.4.tar.xz : c531939539db316a41aef23670370abd1330d3254f84bcb0f9f4dae5d6e362cf
+    - https://download.gnome.org/sources/gnome-shell/51/gnome-shell-51.2.tar.xz : 70c9439d8f1956acafa92e301c3d95f4f113757db2c1273561d046d2eb5f5399
 homepage   : https://gitlab.gnome.org/GNOME/gnome-shell
 license    : GPL-2.0-or-later
 component  : desktop.gnome
@@ -25,10 +25,11 @@ builddeps  :
     - pkgconfig(libcanberra-gtk3)
     - pkgconfig(libedataserver-1.2)
     - pkgconfig(libical)
-    - pkgconfig(libmutter-18)
+    - pkgconfig(libmutter-51)
     - pkgconfig(libnma)
     - pkgconfig(libpipewire-0.3)
     - pkgconfig(libpulse)
+    - pkgconfig(librsvg-2.0)
     - pkgconfig(libsecret-1)
     - pkgconfig(libsoup-3.0)
     - pkgconfig(libstartup-notification-1.0)
@@ -40,10 +41,10 @@ builddeps  :
 rundeps    :
     - gnome-session
     - gnome-session-shell
+    - libgdm
     - switcheroo-control
     - telepathy-logger
 setup      : |
-    %patch -p1 -i ${pkgfiles}/0001-Fix-build-with-libical-4.patch
     %patch -p1 -i ${pkgfiles}/0001-Ensure-Extensions-app-is-hidden-under-Budgie.patch
 
     %meson_configure -Dtests=false

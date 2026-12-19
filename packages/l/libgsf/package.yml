@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : libgsf
-version    : 1.14.58
-release    : 17
+version    : 1.14.61
+release    : 21
 source     :
-    - https://download.gnome.org/sources/libgsf/1.14/libgsf-1.14.58.tar.xz : 06e07ea12b7a52b9e316faddfecb640b1717a4875c59f0efb3b0cec1e2ccf35a
+    - https://download.gnome.org/sources/libgsf/1.14/libgsf-1.14.61.tar.xz : 59698b8fdf3db2dae03bb492826168dd9073ff762ccc11e980306aabe97087aa
 homepage   : https://gitlab.gnome.org/GNOME/libgsf
 license    : LGPL-2.1-only
 component  : desktop.library
@@ -20,3 +20,4 @@ build      : |
     %make
 install    : |
     %make_install
+    %install_license COPYING

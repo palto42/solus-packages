@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : mumble
-version    : 1.5.901
-release    : 46
+version    : 1.6.1001
+release    : 52
 source     :
-    - https://github.com/mumble-voip/mumble/releases/download/v1.5.901/mumble-1.5.901.tar.gz : fd8d31add7458d157a1087b2b163ccbd340db35708bb2fac16f10e22cbb120b9
+    - https://github.com/mumble-voip/mumble/releases/download/v1.6.0-alpha2/mumble-1.6.1001.tar.gz : 6fbe7f9258dd480a918b868f925620b6dcc8a78e29a326f91d1f8a7842ce5b83
 homepage   : https://www.mumble.info
 license    : BSD-3-Clause
 component  : network.clients
@@ -11,18 +11,21 @@ summary    : High quality voice chat software
 description: |
     Mumble is an open source, low-latency, high quality voice chat software primarily intended for use while gaming.
 builddeps  :
-    - pkgconfig(Qt5Svg)
-    - pkgconfig(Qt5UiTools)
+    - pkgconfig(Qt6Linguist)
+    - pkgconfig(Qt6Svg)
     - pkgconfig(alsa)
     - pkgconfig(avahi-compat-libdns_sd)
+    - pkgconfig(gl)
     - pkgconfig(harfbuzz)
     - pkgconfig(libcap)
     - pkgconfig(libpipewire-0.3)
     - pkgconfig(libpulse)
     - pkgconfig(libutf8proc)
     - pkgconfig(nlohmann_json)
+    - pkgconfig(openssl)
     - pkgconfig(opus)
     - pkgconfig(protobuf)
+    - pkgconfig(rnnoise)
     - pkgconfig(sndfile)
     - pkgconfig(speex)
     - pkgconfig(xi)
@@ -33,10 +36,11 @@ setup      : |
     export CXXFLAGS="${CXXFLAGS} -Wno-error=deprecated-declarations"
     %cmake_ninja \
         -DCMAKE_C_STANDARD=17 \
+        -DCMAKE_CXX_STANDARD=17 \
         -Dbundle-qt-translations=OFF \
         -Dbundled-gsl=OFF \
         -Dbundled-json=OFF \
-        -Dbundled-renamenoise=ON \
+        -Dbundled-rnnoise=OFF \
         -Dbundled-speex=OFF \
         -Dice=OFF \
         -Doverlay-xcompile=OFF \
@@ -45,7 +49,7 @@ setup      : |
         -Dupdate=OFF \
         -Dwarnings-as-errors=OFF
 build      : |
-    %ninja_build
+    %cmake_build
 install    : |
-    %ninja_install
+    %cmake_install
     %install_license LICENSE

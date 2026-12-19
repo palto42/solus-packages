@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : proton-vpn-gtk-app
-version    : 4.16.5
-release    : 37
+version    : 4.22.0
+release    : 42
 source     :
-    - https://github.com/ProtonVPN/proton-vpn-gtk-app/archive/refs/tags/v4.16.5.tar.gz : 6d106a38befd51e045cfb8abdf4c5c8d249021038092d6a9cb1d81ad555f9ee6
+    - https://github.com/ProtonVPN/proton-vpn-gtk-app/archive/refs/tags/v4.22.0.tar.gz : 4c6dac41b588b7fdac43178c30b087e573beac2e9e3dd063de53e774c004d78c
 homepage   : https://protonvpn.com/download-linux
 license    : GPL-3.0-or-later
 component  : network.clients
@@ -31,26 +31,23 @@ rundeps    :
     - python-proton-core
     - python-proton-keyring-linux
     - python-proton-vpn-core-api
-    - python-proton-vpn-local-agent
     - python-pynacl
     - python-requests
     - python-sentry-sdk
     - python3-dbus
 setup      : |
     %patch -p1 -i ${pkgfiles}/0001-fix-sni-and-dbusmenu-typing.patch
-    #patch -p1 -i ${pkgfiles}/0002-improve-tray-host-detection.patch
-    #patch -p1 -i ${pkgfiles}/0003-clean-up-tray-menu-state.patch
     %patch -p1 -i ${pkgfiles}/0004-re-register-tray-item-when-tray-host-restarts.patch
 build      : |
-    %python3_setup
+    %pyproject_build
 install    : |
-    %python3_install
+    %pyproject_install
 
     # Install desktop file, app icon and appstream metainfo
-    install -Dm00644 rpmbuild/SOURCES/proton.vpn.app.gtk.desktop -t $installdir/usr/share/applications
-    install -Dm00644 rpmbuild/SOURCES/proton-vpn-logo.svg -t $installdir/usr/share/icons/hicolor/36x36/apps
-    install -Dm00644 rpmbuild/SOURCES/proton-vpn-logo.svg -t $installdir/usr/share/icons/hicolor/scalable/apps
-    install -Dm00644 $pkgfiles/com.protonvpn.www.metainfo.xml -t $installdir/usr/share/metainfo
+    %install_file rpmbuild/SOURCES/proton.vpn.app.gtk.desktop -t ${installdir}/usr/share/applications
+    %install_file rpmbuild/SOURCES/proton-vpn-logo.svg -t ${installdir}/usr/share/icons/hicolor/36x36/apps
+    %install_file rpmbuild/SOURCES/proton-vpn-logo.svg -t ${installdir}/usr/share/icons/hicolor/scalable/apps
+    %install_file ${pkgfiles}/com.protonvpn.www.metainfo.xml -t ${installdir}/usr/share/metainfo
 
     %install_license COPYING.md LICENSE
 replaces   :

@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : dua-cli
-version    : 2.42.0
-release    : 11
+version    : 3.2.0
+release    : 21
 source     :
-    - https://github.com/Byron/dua-cli/archive/refs/tags/v2.42.0.tar.gz : 1be17656a08653ed75f9187a8909c2fbed0f03da0a5d1a11ab648ab2ee08e332
+    - https://github.com/Byron/dua-cli/archive/refs/tags/v3.2.0.tar.gz : d7ad7bb2c70ce81ec4758e1076c27a33fce0ceaf3cc03278f821572cd2763c34
 homepage   : https://github.com/Byron/dua-cli
 license    : MIT
 component  : system.utils

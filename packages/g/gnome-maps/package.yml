@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : gnome-maps
-version    : '50.3'
-release    : 75
+version    : '51.3'
+release    : 81
 source     :
-    - https://download.gnome.org/sources/gnome-maps/50/gnome-maps-50.3.tar.xz : 089ca8e15abd72ac83db386cef19cebde05eef8b76eaac81906a4b0535544e2c
+    - https://download.gnome.org/sources/gnome-maps/51/gnome-maps-51.3.tar.xz : dc5c2004219842972e01b1dc23b0863c865ddcbb95e396d932948c55d6fc7136
 homepage   : https://apps.gnome.org/Maps/
 license    : GPL-2.0-or-later
 component  : office

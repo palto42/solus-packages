@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : polkit-kde-agent
-version    : 6.7.4
-release    : 141
+version    : 6.8.4
+release    : 146
 source     :
-    - https://download.kde.org/stable/plasma/6.7.4/polkit-kde-agent-1-6.7.4.tar.xz : d80699575c08824af81fc0e2adc1c48c5e9aa466a9b80bc296e0394936736e0a
+    - https://download.kde.org/stable/plasma/6.8.4/polkit-kde-agent-1-6.8.4.tar.xz : c0a36d7864ce08d8e34f11c910c933afb1f0374e7add85dc6bf1852c1d9277a1
 homepage   : https://www.kde.org/workspaces/plasmadesktop/
 license    :
     - CC0-1.0
@@ -20,6 +20,8 @@ builddeps  :
     - kf6-kdbusaddons-devel
     - kf6-ki18n-devel
     - kf6-knotifications-devel
+rundeps    :
+    - kf6-kirigami
 clang      : true
 optimize   :
     - speed

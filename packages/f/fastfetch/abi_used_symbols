@@ -13,6 +13,7 @@ libc.so.6:__isoc23_strtoul
 libc.so.6:__isoc23_strtoull
 libc.so.6:__isoc23_vsscanf
 libc.so.6:__libc_start_main
+libc.so.6:__memcpy_chk
 libc.so.6:__printf_chk
 libc.so.6:__read_chk
 libc.so.6:__realpath_chk
@@ -46,6 +47,7 @@ libc.so.6:exit
 libc.so.6:faccessat
 libc.so.6:fclose
 libc.so.6:fdopendir
+libc.so.6:ferror
 libc.so.6:fflush
 libc.so.6:fnmatch
 libc.so.6:fopen64
@@ -65,6 +67,7 @@ libc.so.6:get_nprocs_conf
 libc.so.6:getaddrinfo
 libc.so.6:getcwd
 libc.so.6:getenv
+libc.so.6:getgid
 libc.so.6:getifaddrs
 libc.so.6:getmntent
 libc.so.6:getpid
@@ -117,12 +120,14 @@ libc.so.6:qsort
 libc.so.6:read
 libc.so.6:readdir64
 libc.so.6:readlink
+libc.so.6:readlinkat
 libc.so.6:realloc
 libc.so.6:realpath
 libc.so.6:recv
 libc.so.6:recvfrom
 libc.so.6:send
 libc.so.6:sendfile64
+libc.so.6:sendmsg
 libc.so.6:sendto
 libc.so.6:setlocale
 libc.so.6:setmntent
@@ -144,6 +149,7 @@ libc.so.6:strcasecmp
 libc.so.6:strcasestr
 libc.so.6:strchr
 libc.so.6:strcmp
+libc.so.6:strcspn
 libc.so.6:strftime
 libc.so.6:strlen
 libc.so.6:strncasecmp
@@ -167,5 +173,10 @@ libc.so.6:wordexp
 libc.so.6:wordfree
 libc.so.6:write
 libm.so.6:ceil
+libm.so.6:ceilf
+libm.so.6:floorf
+libm.so.6:fmaxf
+libm.so.6:fmodf
 libm.so.6:round
+libm.so.6:sincosf
 libm.so.6:sqrt

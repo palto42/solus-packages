@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : deno
-version    : 2.9.5
-release    : 60
+version    : 2.9.9
+release    : 64
 source     :
-    - https://github.com/denoland/deno/archive/refs/tags/v2.9.5.tar.gz : 9890ba7947c8db2f31a91a374471faf86d19c1682f623c170aeb2f86f58a2112
+    - https://github.com/denoland/deno/archive/refs/tags/v2.9.9.tar.gz : 99cfcf521591ebe4a208a89320bed64ff6f9d822cfb2ee73034991f49360609a
 homepage   : https://deno.com/
 license    : MIT
 component  : programming.tools

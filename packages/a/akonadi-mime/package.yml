@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : akonadi-mime
-version    : 26.04.3
-release    : 107
+version    : 26.08.3
+release    : 114
 source     :
-    - https://download.kde.org/stable/release-service/26.04.3/src/akonadi-mime-26.04.3.tar.xz : 7bad7bfc07672635ba0ead6ab66f031f2b3a800be021d5b0c069997cdc83f58b
+    - https://download.kde.org/stable/release-service/26.08.3/src/akonadi-mime-26.08.3.tar.xz : 983f0984574bfdb3181f015f0358fa204a44df02c4d3abfe0390eff888700c4b
 homepage   : https://kde.org/
 license    :
     - BSD-3-Clause
@@ -23,13 +23,13 @@ builddeps  :
     - akonadi-devel
     - kf6-kio-devel
     - kf6-kitemmodels-devel
+    - kf6-kmime-devel
     - kf6-kxmlgui-devel
-    - kmime-devel
     - qt6-base-private-devel
 rundeps    :
     - devel :
         - akonadi-devel
-        - kmime-devel
+        - kf6-kmime-devel
 clang      : true
 optimize   :
     - speed

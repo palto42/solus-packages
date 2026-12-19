@@ -148,6 +148,9 @@ buflist.so:buflist_mouse_move_buffer
 buflist.so:buflist_mouse_move_current_buffer
 buflist.so:buflist_script_loaded_cb
 buflist.so:buflist_sort_buffers
+buflist.so:buflist_theme_init
+buflist.so:buflist_theme_light
+buflist.so:buflist_theme_register
 buflist.so:old_line_number_current_buffer
 buflist.so:weechat_buflist_plugin
 buflist.so:weechat_plugin_api_version
@@ -233,6 +236,9 @@ exec.so:exec_print_log
 exec.so:exec_process_cb
 exec.so:exec_search_by_id
 exec.so:exec_search_color
+exec.so:exec_theme_init
+exec.so:exec_theme_light
+exec.so:exec_theme_register
 exec.so:exec_timer_delete_cb
 exec.so:last_exec_cmd
 exec.so:weechat_exec_plugin
@@ -460,6 +466,9 @@ fset.so:fset_option_unset_value
 fset.so:fset_option_valid
 fset.so:fset_option_value_is_changed
 fset.so:fset_options
+fset.so:fset_theme_init
+fset.so:fset_theme_light
+fset.so:fset_theme_register
 fset.so:weechat_fset_plugin
 fset.so:weechat_plugin_api_version
 fset.so:weechat_plugin_author
@@ -542,6 +551,7 @@ guile.so:plugin_script_api_printf_y
 guile.so:plugin_script_api_printf_y_date_tags
 guile.so:plugin_script_api_printf_y_datetime_tags
 guile.so:plugin_script_api_string_match_list
+guile.so:plugin_script_api_theme_register
 guile.so:plugin_script_api_upgrade_new
 guile.so:plugin_script_auto_load
 guile.so:plugin_script_build_function_and_data
@@ -549,6 +559,7 @@ guile.so:plugin_script_close_buffers
 guile.so:plugin_script_completion
 guile.so:plugin_script_config_init
 guile.so:plugin_script_create_dirs
+guile.so:plugin_script_delay_unload
 guile.so:plugin_script_display_interpreter
 guile.so:plugin_script_display_list
 guile.so:plugin_script_display_short_list
@@ -562,12 +573,14 @@ guile.so:plugin_script_info_version_cb
 guile.so:plugin_script_infolist_list_scripts
 guile.so:plugin_script_init
 guile.so:plugin_script_insert_sorted
+guile.so:plugin_script_is_running
 guile.so:plugin_script_print_log
 guile.so:plugin_script_ptr2str
 guile.so:plugin_script_remove
 guile.so:plugin_script_remove_bar_items
 guile.so:plugin_script_remove_configs
 guile.so:plugin_script_remove_file
+guile.so:plugin_script_remove_themes
 guile.so:plugin_script_search
 guile.so:plugin_script_search_by_full_name
 guile.so:plugin_script_search_path
@@ -820,6 +833,7 @@ guile.so:weechat_guile_api_string_match_list
 guile.so:weechat_guile_api_string_parse_size
 guile.so:weechat_guile_api_string_remove_color
 guile.so:weechat_guile_api_strlen_screen
+guile.so:weechat_guile_api_theme_register
 guile.so:weechat_guile_api_unhook
 guile.so:weechat_guile_api_unhook_all
 guile.so:weechat_guile_api_upgrade_close
@@ -1645,6 +1659,7 @@ irc.so:irc_raw_init
 irc.so:irc_raw_message_add_to_list
 irc.so:irc_raw_message_free
 irc.so:irc_raw_message_free_all
+irc.so:irc_raw_message_free_server
 irc.so:irc_raw_message_match_filter
 irc.so:irc_raw_message_print
 irc.so:irc_raw_message_remove_old
@@ -1687,6 +1702,7 @@ irc.so:irc_redirect_stop
 irc.so:irc_sasl_get_key_content
 irc.so:irc_sasl_mechanism_ecdsa_nist256p_challenge
 irc.so:irc_sasl_mechanism_external
+irc.so:irc_sasl_mechanism_is_scram
 irc.so:irc_sasl_mechanism_plain
 irc.so:irc_sasl_mechanism_scram
 irc.so:irc_sasl_mechanism_string
@@ -1726,6 +1742,8 @@ irc.so:irc_server_free
 irc.so:irc_server_free_all
 irc.so:irc_server_free_data
 irc.so:irc_server_free_sasl_data
+irc.so:irc_server_free_sasl_scram_data
+irc.so:irc_server_free_tls_cert
 irc.so:irc_server_get_alternate_nick
 irc.so:irc_server_get_chanmodes
 irc.so:irc_server_get_channel_count
@@ -1753,6 +1771,7 @@ irc.so:irc_server_msgq_add_buffer
 irc.so:irc_server_msgq_add_msg
 irc.so:irc_server_msgq_add_unterminated
 irc.so:irc_server_msgq_flush
+irc.so:irc_server_option_set_no_eval
 irc.so:irc_server_options
 irc.so:irc_server_outqueue_add
 irc.so:irc_server_outqueue_all_empty
@@ -1822,6 +1841,9 @@ irc.so:irc_tag_hashtable_to_string
 irc.so:irc_tag_modifier_cb
 irc.so:irc_tag_parse
 irc.so:irc_tag_unescape_value
+irc.so:irc_theme_init
+irc.so:irc_theme_light
+irc.so:irc_theme_register
 irc.so:irc_typing_channel_reset
 irc.so:irc_typing_channel_set_nick
 irc.so:irc_typing_send_to_targets
@@ -1953,6 +1975,9 @@ logger.so:logger_tail_file
 logger.so:logger_tail_last_eol
 logger.so:logger_tail_lines_cmp_cb
 logger.so:logger_tail_lines_free_cb
+logger.so:logger_theme_init
+logger.so:logger_theme_light
+logger.so:logger_theme_register
 logger.so:logger_timer_cb
 logger.so:weechat_logger_plugin
 logger.so:weechat_plugin_api_version
@@ -2034,6 +2059,7 @@ lua.so:plugin_script_api_printf_y
 lua.so:plugin_script_api_printf_y_date_tags
 lua.so:plugin_script_api_printf_y_datetime_tags
 lua.so:plugin_script_api_string_match_list
+lua.so:plugin_script_api_theme_register
 lua.so:plugin_script_api_upgrade_new
 lua.so:plugin_script_auto_load
 lua.so:plugin_script_build_function_and_data
@@ -2041,6 +2067,7 @@ lua.so:plugin_script_close_buffers
 lua.so:plugin_script_completion
 lua.so:plugin_script_config_init
 lua.so:plugin_script_create_dirs
+lua.so:plugin_script_delay_unload
 lua.so:plugin_script_display_interpreter
 lua.so:plugin_script_display_list
 lua.so:plugin_script_display_short_list
@@ -2054,12 +2081,14 @@ lua.so:plugin_script_info_version_cb
 lua.so:plugin_script_infolist_list_scripts
 lua.so:plugin_script_init
 lua.so:plugin_script_insert_sorted
+lua.so:plugin_script_is_running
 lua.so:plugin_script_print_log
 lua.so:plugin_script_ptr2str
 lua.so:plugin_script_remove
 lua.so:plugin_script_remove_bar_items
 lua.so:plugin_script_remove_configs
 lua.so:plugin_script_remove_file
+lua.so:plugin_script_remove_themes
 lua.so:plugin_script_search
 lua.so:plugin_script_search_by_full_name
 lua.so:plugin_script_search_path
@@ -2344,6 +2373,7 @@ perl.so:XS_weechat_api_string_match_list
 perl.so:XS_weechat_api_string_parse_size
 perl.so:XS_weechat_api_string_remove_color
 perl.so:XS_weechat_api_strlen_screen
+perl.so:XS_weechat_api_theme_register
 perl.so:XS_weechat_api_unhook
 perl.so:XS_weechat_api_unhook_all
 perl.so:XS_weechat_api_upgrade_close
@@ -2429,6 +2459,7 @@ perl.so:plugin_script_api_printf_y
 perl.so:plugin_script_api_printf_y_date_tags
 perl.so:plugin_script_api_printf_y_datetime_tags
 perl.so:plugin_script_api_string_match_list
+perl.so:plugin_script_api_theme_register
 perl.so:plugin_script_api_upgrade_new
 perl.so:plugin_script_auto_load
 perl.so:plugin_script_build_function_and_data
@@ -2436,6 +2467,7 @@ perl.so:plugin_script_close_buffers
 perl.so:plugin_script_completion
 perl.so:plugin_script_config_init
 perl.so:plugin_script_create_dirs
+perl.so:plugin_script_delay_unload
 perl.so:plugin_script_display_interpreter
 perl.so:plugin_script_display_list
 perl.so:plugin_script_display_short_list
@@ -2449,12 +2481,14 @@ perl.so:plugin_script_info_version_cb
 perl.so:plugin_script_infolist_list_scripts
 perl.so:plugin_script_init
 perl.so:plugin_script_insert_sorted
+perl.so:plugin_script_is_running
 perl.so:plugin_script_print_log
 perl.so:plugin_script_ptr2str
 perl.so:plugin_script_remove
 perl.so:plugin_script_remove_bar_items
 perl.so:plugin_script_remove_configs
 perl.so:plugin_script_remove_file
+perl.so:plugin_script_remove_themes
 perl.so:plugin_script_search
 perl.so:plugin_script_search_by_full_name
 perl.so:plugin_script_search_path
@@ -2579,6 +2613,7 @@ python.so:plugin_script_api_printf_y
 python.so:plugin_script_api_printf_y_date_tags
 python.so:plugin_script_api_printf_y_datetime_tags
 python.so:plugin_script_api_string_match_list
+python.so:plugin_script_api_theme_register
 python.so:plugin_script_api_upgrade_new
 python.so:plugin_script_auto_load
 python.so:plugin_script_build_function_and_data
@@ -2586,6 +2621,7 @@ python.so:plugin_script_close_buffers
 python.so:plugin_script_completion
 python.so:plugin_script_config_init
 python.so:plugin_script_create_dirs
+python.so:plugin_script_delay_unload
 python.so:plugin_script_display_interpreter
 python.so:plugin_script_display_list
 python.so:plugin_script_display_short_list
@@ -2599,12 +2635,14 @@ python.so:plugin_script_info_version_cb
 python.so:plugin_script_infolist_list_scripts
 python.so:plugin_script_init
 python.so:plugin_script_insert_sorted
+python.so:plugin_script_is_running
 python.so:plugin_script_print_log
 python.so:plugin_script_ptr2str
 python.so:plugin_script_remove
 python.so:plugin_script_remove_bar_items
 python.so:plugin_script_remove_configs
 python.so:plugin_script_remove_file
+python.so:plugin_script_remove_themes
 python.so:plugin_script_search
 python.so:plugin_script_search_by_full_name
 python.so:plugin_script_search_path
@@ -2724,6 +2762,7 @@ relay.so:relay_api_msg_line_data_to_json
 relay.so:relay_api_msg_lines_to_json
 relay.so:relay_api_msg_nick_group_to_json
 relay.so:relay_api_msg_nick_to_json
+relay.so:relay_api_msg_script_to_json
 relay.so:relay_api_msg_send_error_json
 relay.so:relay_api_msg_send_event
 relay.so:relay_api_msg_send_json
@@ -2736,6 +2775,7 @@ relay.so:relay_api_protocol_cb_hotlist
 relay.so:relay_api_protocol_cb_input
 relay.so:relay_api_protocol_cb_options
 relay.so:relay_api_protocol_cb_ping
+relay.so:relay_api_protocol_cb_scripts
 relay.so:relay_api_protocol_cb_sync
 relay.so:relay_api_protocol_cb_version
 relay.so:relay_api_protocol_command_delay
@@ -2755,6 +2795,7 @@ relay.so:relay_auth_check_hash_pbkdf2
 relay.so:relay_auth_check_hash_sha
 relay.so:relay_auth_check_password_plain
 relay.so:relay_auth_check_salt
+relay.so:relay_auth_check_totp_format
 relay.so:relay_auth_generate_nonce
 relay.so:relay_auth_parse_pbkdf2
 relay.so:relay_auth_parse_sha
@@ -2790,7 +2831,6 @@ relay.so:relay_client_read_websocket_frames
 relay.so:relay_client_recv_buffer
 relay.so:relay_client_recv_cb
 relay.so:relay_client_recv_text
-relay.so:relay_client_recv_text_buffer
 relay.so:relay_client_recv_text_multi_line
 relay.so:relay_client_recv_text_single_line
 relay.so:relay_client_search_by_id
@@ -2837,6 +2877,7 @@ relay.so:relay_config_change_port_cb
 relay.so:relay_config_check_irc_backlog_tags
 relay.so:relay_config_check_network_tls_priorities
 relay.so:relay_config_check_network_totp_secret
+relay.so:relay_config_check_network_unix_socket_permissions
 relay.so:relay_config_check_path_available
 relay.so:relay_config_check_path_cb
 relay.so:relay_config_check_path_length
@@ -2886,6 +2927,7 @@ relay.so:relay_config_network_tls_cert_key
 relay.so:relay_config_network_tls_priorities
 relay.so:relay_config_network_totp_secret
 relay.so:relay_config_network_totp_window
+relay.so:relay_config_network_unix_socket_permissions
 relay.so:relay_config_network_websocket_allowed_origins
 relay.so:relay_config_network_websocket_permessage_deflate
 relay.so:relay_config_read
@@ -3113,6 +3155,9 @@ relay.so:relay_signal_upgrade_cb
 relay.so:relay_status_name
 relay.so:relay_status_search
 relay.so:relay_status_string
+relay.so:relay_theme_init
+relay.so:relay_theme_light
+relay.so:relay_theme_register
 relay.so:relay_timer_cb
 relay.so:relay_upgrade_load
 relay.so:relay_upgrade_read_cb
@@ -3260,6 +3305,7 @@ ruby.so:plugin_script_api_printf_y
 ruby.so:plugin_script_api_printf_y_date_tags
 ruby.so:plugin_script_api_printf_y_datetime_tags
 ruby.so:plugin_script_api_string_match_list
+ruby.so:plugin_script_api_theme_register
 ruby.so:plugin_script_api_upgrade_new
 ruby.so:plugin_script_auto_load
 ruby.so:plugin_script_build_function_and_data
@@ -3267,6 +3313,7 @@ ruby.so:plugin_script_close_buffers
 ruby.so:plugin_script_completion
 ruby.so:plugin_script_config_init
 ruby.so:plugin_script_create_dirs
+ruby.so:plugin_script_delay_unload
 ruby.so:plugin_script_display_interpreter
 ruby.so:plugin_script_display_list
 ruby.so:plugin_script_display_short_list
@@ -3280,12 +3327,14 @@ ruby.so:plugin_script_info_version_cb
 ruby.so:plugin_script_infolist_list_scripts
 ruby.so:plugin_script_init
 ruby.so:plugin_script_insert_sorted
+ruby.so:plugin_script_is_running
 ruby.so:plugin_script_print_log
 ruby.so:plugin_script_ptr2str
 ruby.so:plugin_script_remove
 ruby.so:plugin_script_remove_bar_items
 ruby.so:plugin_script_remove_configs
 ruby.so:plugin_script_remove_file
+ruby.so:plugin_script_remove_themes
 ruby.so:plugin_script_search
 ruby.so:plugin_script_search_by_full_name
 ruby.so:plugin_script_search_path
@@ -3502,6 +3551,7 @@ script.so:script_download_enabled
 script.so:script_extension
 script.so:script_get_loaded_plugins
 script.so:script_get_scripts
+script.so:script_info_info_languages_cb
 script.so:script_info_info_script_info_cb
 script.so:script_info_info_script_loaded_cb
 script.so:script_info_infolist_script_script_cb
@@ -3539,6 +3589,7 @@ script.so:script_repo_print_log
 script.so:script_repo_remove
 script.so:script_repo_remove_all
 script.so:script_repo_script_is_held
+script.so:script_repo_script_name_valid
 script.so:script_repo_script_valid
 script.so:script_repo_search_by_name
 script.so:script_repo_search_by_name_ext
@@ -3550,6 +3601,9 @@ script.so:script_repo_update_status
 script.so:script_repo_update_status_all
 script.so:script_signal_plugin_cb
 script.so:script_signal_script_cb
+script.so:script_theme_init
+script.so:script_theme_light
+script.so:script_theme_register
 script.so:script_timer_refresh
 script.so:script_timer_refresh_cb
 script.so:scripts_repo
@@ -3653,6 +3707,9 @@ spell.so:spell_spellers
 spell.so:spell_string_is_nick
 spell.so:spell_string_is_simili_number
 spell.so:spell_string_is_url
+spell.so:spell_theme_init
+spell.so:spell_theme_light
+spell.so:spell_theme_register
 spell.so:spell_url_prefix
 spell.so:spell_warning_aspell_config
 spell.so:spell_window_switch_cb
@@ -3718,6 +3775,7 @@ tcl.so:plugin_script_api_printf_y
 tcl.so:plugin_script_api_printf_y_date_tags
 tcl.so:plugin_script_api_printf_y_datetime_tags
 tcl.so:plugin_script_api_string_match_list
+tcl.so:plugin_script_api_theme_register
 tcl.so:plugin_script_api_upgrade_new
 tcl.so:plugin_script_auto_load
 tcl.so:plugin_script_build_function_and_data
@@ -3725,6 +3783,7 @@ tcl.so:plugin_script_close_buffers
 tcl.so:plugin_script_completion
 tcl.so:plugin_script_config_init
 tcl.so:plugin_script_create_dirs
+tcl.so:plugin_script_delay_unload
 tcl.so:plugin_script_display_interpreter
 tcl.so:plugin_script_display_list
 tcl.so:plugin_script_display_short_list
@@ -3738,12 +3797,14 @@ tcl.so:plugin_script_info_version_cb
 tcl.so:plugin_script_infolist_list_scripts
 tcl.so:plugin_script_init
 tcl.so:plugin_script_insert_sorted
+tcl.so:plugin_script_is_running
 tcl.so:plugin_script_print_log
 tcl.so:plugin_script_ptr2str
 tcl.so:plugin_script_remove
 tcl.so:plugin_script_remove_bar_items
 tcl.so:plugin_script_remove_configs
 tcl.so:plugin_script_remove_file
+tcl.so:plugin_script_remove_themes
 tcl.so:plugin_script_search
 tcl.so:plugin_script_search_by_full_name
 tcl.so:plugin_script_search_path
@@ -3971,6 +4032,9 @@ trigger.so:trigger_search_regex_command
 trigger.so:trigger_search_return_code
 trigger.so:trigger_search_with_option
 trigger.so:trigger_split_command
+trigger.so:trigger_theme_init
+trigger.so:trigger_theme_light
+trigger.so:trigger_theme_register
 trigger.so:trigger_unhook
 trigger.so:triggers
 trigger.so:triggers_count
@@ -4122,6 +4186,7 @@ xfer.so:xfer_config_section_network
 xfer.so:xfer_config_write
 xfer.so:xfer_count
 xfer.so:xfer_create_directories
+xfer.so:xfer_dcc_ack_to_position
 xfer.so:xfer_dcc_recv_file_child
 xfer.so:xfer_dcc_recv_file_send_ack
 xfer.so:xfer_dcc_resume_hash
@@ -4141,6 +4206,8 @@ xfer.so:xfer_info_infolist_xfer_cb
 xfer.so:xfer_info_init
 xfer.so:xfer_list
 xfer.so:xfer_network_accept
+xfer.so:xfer_network_add_timer
+xfer.so:xfer_network_bind_socket
 xfer.so:xfer_network_child_kill
 xfer.so:xfer_network_child_read_cb
 xfer.so:xfer_network_connect
@@ -4163,6 +4230,7 @@ xfer.so:xfer_search
 xfer.so:xfer_search_by_buffer
 xfer.so:xfer_search_by_number
 xfer.so:xfer_search_protocol
+xfer.so:xfer_search_resume
 xfer.so:xfer_search_type
 xfer.so:xfer_send_signal
 xfer.so:xfer_set_local_address
@@ -4170,6 +4238,9 @@ xfer.so:xfer_set_remote_address
 xfer.so:xfer_signal_upgrade_cb
 xfer.so:xfer_start_resume_cb
 xfer.so:xfer_status_string
+xfer.so:xfer_theme_init
+xfer.so:xfer_theme_light
+xfer.so:xfer_theme_register
 xfer.so:xfer_type_string
 xfer.so:xfer_upgrade_load
 xfer.so:xfer_upgrade_read_cb

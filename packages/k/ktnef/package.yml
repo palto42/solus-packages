@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : ktnef
-version    : 26.04.3
-release    : 97
+version    : 26.08.3
+release    : 100
 source     :
-    - https://download.kde.org/stable/release-service/26.04.3/src/ktnef-26.04.3.tar.xz : 09d45fbd407ab9a9ecb1b45d203732a7460e25e93aa3b5f30b1df198f3f0ce28
+    - https://download.kde.org/stable/release-service/26.08.3/src/ktnef-26.08.3.tar.xz : badb933874840b1fc2566297be4182b00f1ea2ecf0385d800a8537f7cd209fa1
 homepage   : https://kde.org/
 license    :
     - BSD-3-Clause

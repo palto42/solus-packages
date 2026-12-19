@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : bitwarden-desktop
-version    : 2026.3.1
-release    : 35
+version    : 2026.11.1
+release    : 38
 source     :
-    - https://github.com/bitwarden/clients/archive/refs/tags/desktop-v2026.3.1.tar.gz : 08063da8e1c62bdb5ec09b5d3b2debf88492238549178fc3ff810a6714ec2c85
+    - https://github.com/bitwarden/clients/archive/refs/tags/desktop-v2026.11.1.tar.gz : 308b4720051ac5787fe2223afecb217c8b62055df39ea0b2fd9af5d6e45a9001
 homepage   : https://bitwarden.com/
 license    : GPL-3.0-only
 component  : security
@@ -25,12 +25,11 @@ builddeps  :
     - nodejs
     - rust
 setup      : |
-    %patch -p1 -i ${pkgfiles}/0001-Don-t-run-postinstall.patch
-    %patch -p1 -i ${pkgfiles}/messaging.patch
-    %patch -p1 -i ${pkgfiles}/native-messaging.patch
-    %patch -p1 -i ${pkgfiles}/nativelib.patch
-    %patch -p1 -i ${pkgfiles}/sourcemaps.patch
-    %patch -p1 -i ${pkgfiles}/unnecessary-deps.patch
+    %patch -p1 -i ${pkgfiles}/patches/0001-Don-t-run-postinstall.patch
+    %patch -p1 -i ${pkgfiles}/patches/messaging.patch
+    %patch -p1 -i ${pkgfiles}/patches/native-messaging.patch
+    %patch -p1 -i ${pkgfiles}/patches/sourcemaps.patch
+    %patch -p1 -i ${pkgfiles}/patches/unnecessary-deps.patch
 
     npm ci
 
@@ -38,39 +37,47 @@ setup      : |
     %cargo_fetch
 build      : |
     cd apps/desktop
+
     pushd desktop_native
-    cargo rustc --frozen --release --package desktop_napi --lib --crate-type cdylib
-    cargo rustc --frozen --release --package desktop_proxy --bin desktop_proxy
-    cargo rustc --frozen --release --package process_isolation --lib --crate-type cdylib
-    mv -v target/release/libdesktop_napi.so napi/desktop_napi.node
+    %cargo_build \
+        --package desktop_napi \
+        --package desktop_proxy \
+        --package process_isolation
+
+    mv -v target/release/libdesktop_napi.so napi/desktop_napi.linux-x64-gnu.node
     popd
 
     npm run build
     npm run clean:dist
+
+    # Shrink bundle by deleting unnecessary files
     pushd build
     find -name '*.map' -type f -print -delete
     find -name '*package-lock.json' -type f -print -delete
     popd
+
     npm exec -c "electron-builder --linux --x64 --dir"
 install    : |
-    export bwdir=/usr/share/bitwarden-desktop
-    install -dm00755 ${installdir}/usr/bin
-    install -dm00755 ${installdir}/${bwdir}
-
-    cp -R ${workdir}/apps/desktop/dist/linux-unpacked/* ${installdir}/${bwdir}/
-
-    mv ${installdir}/${bwdir}/bitwarden ${installdir}/${bwdir}/bitwarden-desktop
-    install -Dm00755 ${workdir}/apps/desktop/desktop_native/target/release/desktop_proxy ${installdir}/${bwdir}/desktop_proxy
-    install -Dm00755 ${workdir}/apps/desktop/desktop_native/target/release/libprocess_isolation.so ${installdir}/${bwdir}/libprocess_isolation.so
-    install -Dm00755 ${pkgfiles}/bitwarden.sh ${installdir}/usr/bin/bitwarden-desktop
-
-    install -Dm00644 ${pkgfiles}/com.bitwarden.desktop.desktop ${installdir}/usr/share/applications/com.bitwarden.desktop.desktop
-    install -Dm00644 ${pkgfiles}/com.bitwarden.desktop.metainfo.xml ${installdir}/usr/share/metainfo/com.bitwarden.desktop.metainfo.xml
-
-    for i in 16 32 64 128 256 512 1024; do
-        install -Dm00644 ${workdir}/apps/desktop/resources/icons/${i}x${i}.png ${installdir}/usr/share/icons/hicolor/${i}x${i}/apps/bitwarden.png
-    done
-
-    chmod -c u+s ${installdir}/${bwdir}/chrome-sandbox
+    bitwardendir=%libdir%/${package}
 
     %install_license LICENSE_GPL.txt
+
+    %install_dir ${installdir}/${bitwardendir}
+
+    cp -a --no-preserve=ownership ${workdir}/apps/desktop/dist/linux-unpacked/* ${installdir}/${bitwardendir}/
+
+    %install_exe ${pkgfiles}/bitwarden.sh ${installdir}/usr/bin/bitwarden-desktop
+
+    # desktop_proxy, libprocess_isolation
+    %install_exe -t ${installdir}/${bitwardendir} ${workdir}/apps/desktop/desktop_native/target/release/desktop_proxy
+    %install_exe -t ${installdir}/${bitwardendir} ${workdir}/apps/desktop/desktop_native/target/release/libprocess_isolation.so
+
+    %install_file -t ${installdir}/usr/share/applications ${pkgfiles}/com.bitwarden.desktop.desktop
+    %install_file -t ${installdir}/usr/share/metainfo ${pkgfiles}/com.bitwarden.desktop.metainfo.xml
+
+    for i in 16 32 64 128 256 512 1024; do
+        %install_file ${workdir}/apps/desktop/resources/icons/${i}x${i}.png ${installdir}/usr/share/icons/hicolor/${i}x${i}/apps/bitwarden.png
+    done
+
+    # chrome-sandbox needs to be setuid
+    chmod -c u+s ${installdir}/${bitwardendir}/chrome-sandbox

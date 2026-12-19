@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : libkscreen
-version    : 6.7.4
-release    : 142
+version    : 6.8.4
+release    : 150
 source     :
-    - https://download.kde.org/stable/plasma/6.7.4/libkscreen-6.7.4.tar.xz : f40bfbd83147a7c7ff387ffe5053cc2ea000bdb21555a0b3d06da3c59d7b4977
+    - https://download.kde.org/stable/plasma/6.8.4/libkscreen-6.8.4.tar.xz : e30322e2260f2d261aac6e52ed2178a6d252e193aa644f94d68819e3ba46e613
 homepage   : https://www.kde.org/workspaces/plasmadesktop/
 license    :
     - CC0-1.0

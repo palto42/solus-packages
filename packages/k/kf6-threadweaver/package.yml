@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kf6-threadweaver
-version    : 6.28.0
-release    : 34
+version    : 6.33.0
+release    : 39
 source     :
-    - https://download.kde.org/stable/frameworks/6.28/threadweaver-6.28.0.tar.xz : ab4a7e1a2ff4ee9e3ebb73097fb93beda6857f08d1c4ab7d15af17c383ffaf7e
+    - https://download.kde.org/stable/frameworks/6.33/threadweaver-6.33.0.tar.xz : 3989872f4297de833ef099c9b578e2e801996000aabd75cf10691b2ffcf60315
 homepage   : https://community.kde.org/Frameworks
 license    :
     - CC0-1.0

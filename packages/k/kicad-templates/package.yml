@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kicad-templates
-version    : 10.0.5
-release    : 23
+version    : 10.0.9
+release    : 27
 source     :
-    - https://gitlab.com/kicad/libraries/kicad-templates/-/archive/10.0.5/kicad-templates-10.0.5.tar.gz : bb42390db45f8a6b1539c6f83850ad2091506b6a63598049b4bc805900491145
+    - https://gitlab.com/kicad/libraries/kicad-templates/-/archive/10.0.9/kicad-templates-10.0.9.tar.gz : f10dc0ad30071491b9459f0868ec5a628a410489c29f991823d8c63d4a3874ff
 homepage   : https://www.kicad.org/
 license    : CC-BY-SA-4.0
 component  : office.scientific
@@ -13,5 +13,5 @@ description: |
 setup      : |
     %cmake
 install    : |
-    %make_install
+    %cmake_install
     %install_license LICENSE.md

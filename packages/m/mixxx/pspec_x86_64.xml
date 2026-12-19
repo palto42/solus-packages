@@ -3,8 +3,8 @@
         <Name>mixxx</Name>
         <Homepage>https://mixxx.org/</Homepage>
         <Packager>
-            <Name>Jared Cervantes</Name>
-            <Email>jared@jaredcervantes.com</Email>
+            <Name>Evan Maddock</Name>
+            <Email>evan@getsol.us</Email>
         </Packager>
         <License>GPL-2.0-or-later</License>
         <PartOf>multimedia.audio</PartOf>
@@ -2829,12 +2829,12 @@
         </Files>
     </Package>
     <History>
-        <Update release="58">
-            <Date>2026-08-11</Date>
+        <Update release="64">
+            <Date>2026-12-16</Date>
             <Version>2.5.6</Version>
             <Comment>Packaging update</Comment>
-            <Name>Jared Cervantes</Name>
-            <Email>jared@jaredcervantes.com</Email>
+            <Name>Evan Maddock</Name>
+            <Email>evan@getsol.us</Email>
         </Update>
     </History>
 </PISI>

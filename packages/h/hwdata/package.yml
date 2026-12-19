@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : hwdata
-version    : '0.410'
-release    : 55
+version    : '0.414'
+release    : 59
 source     :
-    - https://github.com/vcrhonek/hwdata/archive/refs/tags/v0.410.tar.gz : 2864b061b179b8ad8cb6a7339ca07678240a183d9cedce8677a4950acaf798e0
+    - https://github.com/vcrhonek/hwdata/archive/refs/tags/v0.414.tar.gz : 553944a95d4ffedab13745a16a9fa552394f05b273b4a8318b11b0d456b23159
 homepage   : https://github.com/vcrhonek/hwdata/
 license    : GPL-2.0-or-later
 component  : system.base
@@ -17,3 +17,4 @@ setup      : |
 install    : |
     %make_install
     %install_license COPYING
+    

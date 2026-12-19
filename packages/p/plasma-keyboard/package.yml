@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : plasma-keyboard
-version    : 6.7.4
-release    : 10
+version    : 6.8.4
+release    : 18
 source     :
-    - https://download.kde.org/stable/plasma/6.7.4/plasma-keyboard-6.7.4.tar.xz : 7bbcf6df3e4f3aa2f0c59e33fdc5cfc93377c04369283f1900be8f7b8fe194a1
+    - https://download.kde.org/stable/plasma/6.8.4/plasma-keyboard-6.8.4.tar.xz : 8f18f37ea125fc27e0bf5db7f7c8cc05f936a50de184b5297eabbe52a5bd966e
 homepage   : https://kde.org/plasma-desktop/
 license    :
     - BSD-2-Clause

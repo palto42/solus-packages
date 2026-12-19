@@ -1,22 +1,22 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : appstream-catalog
-version    : '20260814'
-release    : 74
+version    : '20261218'
+release    : 96
 source     :
     - https://appstream.getsol.us/data/unstable/main/Components-x86_64.xml.gz: 
-        6320b4f2b847a558d5f4ed7a8f717a05841d28621b9c0179128a2348a91f90da
+        f1a4f95f401f8bed849bf51fa8edc21e98ba1172d8f56542c592fc4ee2a109d9
     - https://appstream.getsol.us/data/unstable/main/icons-128x128.tar.gz: 
-        f00099e4ba0563b2bec85b00d597f80e7a40bd8996e8a767819ef80458bdca37
+        8ede4605e1a44c8f113f9acc5a613a8b1af5c3f9fa3733d7f3422f034da765ed
     - https://appstream.getsol.us/data/unstable/main/icons-128x128@2.tar.gz: 
-        e8b1504b90d49b1e22669d54b5b15db58c78ee0a43440e5356944f7dff91eab0
+        adcb4cbb58a1af55abdebd3a0cfdb6b255cc595b2d8b48a7b054d455a8b135a9
     - https://appstream.getsol.us/data/unstable/main/icons-48x48.tar.gz: 
-        4d530d42761778935011d26ea569d139c0b10772724aab31a3c950340347a22c
+        e5769c0df74c901df76c15c10e4622a6f718b3b673fe8e58a341f8e287760706
     - https://appstream.getsol.us/data/unstable/main/icons-48x48@2.tar.gz: 
-        3deba4af66ac2a1560c487bba45f67e92d458cffb1159ecd64ecbfd3758c02ff
+        007c28ed87e56e65c69f0518659fb418968847b987b7f7474b4b59fd36a379fa
     - https://appstream.getsol.us/data/unstable/main/icons-64x64.tar.gz: 
-        e1d4d7147c3e40f1ea69a934bf6d2e340d29f7f6724a905a07ed262c5fab96cc
+        bc66ca1813fc1d8f22455927045152f8bc3f0700b32b7837d90ffb6c96904c41
     - https://appstream.getsol.us/data/unstable/main/icons-64x64@2.tar.gz: 
-        8816ab0fd3598384810a2eea34d49ad26d9333bf6a6b5f823241f994b62387bd
+        36c3020f2763946f73f66f3d772a1c68ab0b191f054c75402088ab80c5d11292
 homepage   : https://www.freedesktop.org/wiki/Distributions/AppStream/
 license    :
     - CC-BY-SA-3.0
@@ -29,21 +29,22 @@ description: |
     AppStream data for Solus
 extract    : false
 install    : |
-    install -Dm00644 $sources/Components-x86_64.xml.gz $installdir/usr/share/swcatalog/xml/solus-unstable-main.xml.gz
+    %install_file ${sources}/Components-x86_64.xml.gz ${installdir}/usr/share/swcatalog/xml/solus-unstable-main.xml.gz
 
-    install -dm00644 $installdir/usr/share/swcatalog/icons/solus-unstable-main/48x48
-    install -dm00644 $installdir/usr/share/swcatalog/icons/solus-unstable-main/48x48@2
-    install -dm00644 $installdir/usr/share/swcatalog/icons/solus-unstable-main/64x64
-    install -dm00644 $installdir/usr/share/swcatalog/icons/solus-unstable-main/64x64@2
-    install -dm00644 $installdir/usr/share/swcatalog/icons/solus-unstable-main/128x128
-    install -dm00644 $installdir/usr/share/swcatalog/icons/solus-unstable-main/128x128@2
+    %install_dir ${installdir}/usr/share/swcatalog/icons/solus-unstable-main/48x48
+    %install_dir ${installdir}/usr/share/swcatalog/icons/solus-unstable-main/48x48@2
+    %install_dir ${installdir}/usr/share/swcatalog/icons/solus-unstable-main/64x64
+    %install_dir ${installdir}/usr/share/swcatalog/icons/solus-unstable-main/64x64@2
+    %install_dir ${installdir}/usr/share/swcatalog/icons/solus-unstable-main/128x128
+    %install_dir ${installdir}/usr/share/swcatalog/icons/solus-unstable-main/128x128@2
 
-    tar xf $sources/icons-48x48.tar.gz -C $installdir/usr/share/swcatalog/icons/solus-unstable-main/48x48
-    tar xf $sources/icons-48x48@2.tar.gz -C $installdir/usr/share/swcatalog/icons/solus-unstable-main/48x48@2
-    tar xf $sources/icons-64x64.tar.gz -C $installdir/usr/share/swcatalog/icons/solus-unstable-main/64x64
-    tar xf $sources/icons-64x64@2.tar.gz -C $installdir/usr/share/swcatalog/icons/solus-unstable-main/64x64@2
-    tar xf $sources/icons-128x128.tar.gz -C $installdir/usr/share/swcatalog/icons/solus-unstable-main/128x128
-    tar xf $sources/icons-128x128@2.tar.gz -C $installdir/usr/share/swcatalog/icons/solus-unstable-main/128x128@2
+    tar xf ${sources}/icons-48x48.tar.gz -C ${installdir}/usr/share/swcatalog/icons/solus-unstable-main/48x48
+    tar xf ${sources}/icons-48x48@2.tar.gz -C ${installdir}/usr/share/swcatalog/icons/solus-unstable-main/48x48@2
+    tar xf ${sources}/icons-64x64.tar.gz -C ${installdir}/usr/share/swcatalog/icons/solus-unstable-main/64x64
+    tar xf ${sources}/icons-64x64@2.tar.gz -C ${installdir}/usr/share/swcatalog/icons/solus-unstable-main/64x64@2
+    tar xf ${sources}/icons-128x128.tar.gz -C ${installdir}/usr/share/swcatalog/icons/solus-unstable-main/128x128
+    tar xf ${sources}/icons-128x128@2.tar.gz -C ${installdir}/usr/share/swcatalog/icons/solus-unstable-main/128x128@2
 
     %install_license ${pkgfiles}/*
-replaces   : appstream-data
+replaces   :
+    - appstream-data

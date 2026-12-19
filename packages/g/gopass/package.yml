@@ -1,13 +1,13 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : gopass
-version    : 1.16.1
-release    : 43
+version    : 1.17.7
+release    : 48
 source     :
-    - https://github.com/gopasspw/gopass/archive/refs/tags/v1.16.1.tar.gz#gopass.tar.gz : 33451a782b66266c59560a5ec7f4e34c104c501a36b445fc574fad71e3b3d884
-    - https://github.com/gopasspw/git-credential-gopass/archive/refs/tags/v1.16.1.tar.gz#git-credential-gopass.tar.gz : 8382b98e56b4547232cc5ea8967eb2a7497a9821a50499d215dafc2f530ba32e
-    - https://github.com/gopasspw/gopass-hibp/archive/refs/tags/v1.16.1.tar.gz#gopass-hibp.tar.gz : c1f2d990126257031d0e1397de87bf1879597d643aa5a00c011332479a576788
-    - https://github.com/gopasspw/gopass-jsonapi/archive/refs/tags/v1.16.1.tar.gz#gopass-jsonapi.tar.gz : 73449a7c359836a995946e54d91e32afe5a54e1519b5a01f78c9923c13c0894f
-    - https://github.com/gopasspw/gopass-summon-provider/archive/refs/tags/v1.16.1.tar.gz#gopass-summon-provider.tar.gz : 5e8acaccb020ac6691157c793937af940444bac77391d5f491b874d30e305da0
+    - https://github.com/gopasspw/gopass/archive/refs/tags/v1.17.7.tar.gz#gopass.tar.gz : df8a9ac7a6b38f72ff872e128f64010f14c3e2e04d7eaa462a3a1e7160407d89
+    - https://github.com/gopasspw/git-credential-gopass/archive/refs/tags/v1.17.7.tar.gz#git-credential-gopass.tar.gz : 14ba202043096c1233f22bdaa2e1ffa20d5ab5ff12b120132bb84a10d48ef82f
+    - https://github.com/gopasspw/gopass-hibp/archive/refs/tags/v1.17.7.tar.gz#gopass-hibp.tar.gz : faa89a4cfd2aab45273478f041ea28fd36bcf36cb93d11075f6f949946a3e5ca
+    - https://github.com/gopasspw/gopass-jsonapi/archive/refs/tags/v1.17.7.tar.gz#gopass-jsonapi.tar.gz : 8e11f00d90ef1b08227a5fc519b1cdc005051b74f3c66d9631c11e03235eb616
+    - https://github.com/gopasspw/gopass-summon-provider/archive/refs/tags/v1.17.7.tar.gz#gopass-summon-provider.tar.gz : ccb844f244b3e3a1e53452328d17c94cf675d294e6cfe68f479ef0b1027eb194
 homepage   : https://www.gopass.pw
 license    : MIT
 component  : security
@@ -43,3 +43,5 @@ install    : |
     chmod 644 $installdir/usr/share/zsh/site-functions/_gopass
     chmod 644 $installdir/usr/share/bash-completion/completions/gopass
     chmod 644 $installdir/usr/share/fish/vendor_completions.d/gopass.fish
+
+    %install_license LICENSE

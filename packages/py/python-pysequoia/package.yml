@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : python-pysequoia
-version    : 0.1.34
-release    : 1
+version    : 0.1.37
+release    : 3
 source     :
-    - https://files.pythonhosted.org/packages/source/p/pysequoia/pysequoia-0.1.34.tar.gz : a5427e7cc695d4d95ca4ecdc06a09d79809efd761dd58f5777029ad6105b53c9
+    - https://files.pythonhosted.org/packages/source/p/pysequoia/pysequoia-0.1.37.tar.gz : dd03efec9ab0b035f5d3d899f02e159150bdee17049ee0185658c593e89dee2c
 homepage   : https://github.com/wiktor-k/pysequoia
 license    : Apache-2.0
 component  : programming.python
@@ -17,6 +17,6 @@ builddeps  :
     - python-maturin
     - python-setuptools
 build      : |
-    %python3_setup
+    %pyproject_build
 install    : |
-    %python3_install
+    %pyproject_install

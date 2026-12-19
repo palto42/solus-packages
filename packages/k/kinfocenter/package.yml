@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kinfocenter
-version    : 6.7.4
-release    : 151
+version    : 6.8.4
+release    : 160
 source     :
-    - https://download.kde.org/stable/plasma/6.7.4/kinfocenter-6.7.4.tar.xz : b82f7fae6941ab9e0327a0579ada51b12ad3c5a4fa5fcd8272c70aea09a1ff23
+    - https://download.kde.org/stable/plasma/6.8.4/kinfocenter-6.8.4.tar.xz : 42a806cf7c70a0c8c205d9a77664596f554c4003027a2718d2939057b51198a0
 homepage   : https://www.kde.org/workspaces/plasmadesktop/
 license    :
     - BSD-2-Clause
@@ -20,6 +20,7 @@ summary    : KDE Info Center
 description: |
     KInfoCenter is a utility that provides information about a computer system.
 builddeps  :
+    - pkgconfig(Qt6Graphs)
     - pkgconfig(libdisplay-info)
     - pkgconfig(libpipewire-0.3)
     - pkgconfig(libusb-1.0)
@@ -32,6 +33,7 @@ builddeps  :
     - kf6-kdoctools-devel
     - kf6-kio-devel
     - kf6-kirigami-devel
+    - libva-utils
     - mesa-demos
     - pciutils
     - qt6-base-private-devel
@@ -45,9 +47,11 @@ rundeps    :
     - fwupd
     - kf6-kirigami
     - libdisplay-info
+    - libva-utils
     - mesa-demos
     - pciutils
     - plasma-disks
+    - qt6-graphs
     - vulkan-tools
     - wayland-utils
     - xdpyinfo

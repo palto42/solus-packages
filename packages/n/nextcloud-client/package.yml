@@ -1,11 +1,26 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : nextcloud-client
-version    : 33.0.7
-release    : 88
+version    : 35.0.6
+release    : 101
 source     :
-    - https://github.com/nextcloud/desktop/archive/refs/tags/v33.0.7.tar.gz : e20f8680a0a5910e67d036554bcb8a5f94fa900f079b212ff679e33459f5a30b
-homepage   : https://docs.nextcloud.com/desktop
-license    : GPL-2.0-or-later
+    - https://github.com/nextcloud/desktop/archive/refs/tags/v35.0.6.tar.gz : 09a89e5aa3b3513fe07d985c4b5e9c13f6038f0fd6c5a7f159fb07c4d739439d
+homepage   : https://nextcloud.com/files/
+license    :
+    - AGPL-3.0-or-later
+    - Apache-2.0
+    - BSD-2-Clause
+    - BSD-3-Clause
+    - BSL-1.0
+    - CC-BY-3.0
+    - CC0-1.0
+    - CPOL-1.02
+    - GPL-2.0-or-later
+    - GPL-3.0-or-later
+    - LGPL-2.0-or-later
+    - LGPL-2.1-or-later
+    - LGPL-3.0-or-later
+    - MIT
+    - Zlib
 component  :
     - network.download
     - dolphin-integration : network.download
@@ -48,6 +63,8 @@ patterns   :
         - /usr/lib64/*/plugins/*/overlayicon/nextclouddolphinoverlayplugin.so
         - /usr/lib64/*/plugins/*/kfileitemaction/nextclouddolphinactionplugin.so
 setup      : |
+    %patch -p1 -i ${pkgfiles}/Qt-6.12.patch
+
     %cmake_ninja \
         -DCMAKE_BUILD_TYPE=Release \
         -DUNIT_TESTING=false \
@@ -55,11 +72,11 @@ setup      : |
         -DBUILD_UPDATER=false \
         -DPLUGINDIR=lib64/qt6/plugins
 build      : |
-    %ninja_build
+    %cmake_build
 install    : |
-    %ninja_install
+    %cmake_install
 
     # Install AppStream metainfo
-    install -Dm00644 $pkgfiles/com.nextcloud.desktopclient.nextcloud.metainfo.xml $installdir/usr/share/metainfo/com.nextcloud.desktopclient.nextcloud.metainfo.xml
+    %install_file ${pkgfiles}/com.nextcloud.desktopclient.nextcloud.metainfo.xml ${installdir}/usr/share/metainfo/com.nextcloud.desktopclient.nextcloud.metainfo.xml
 
     %install_license COPYING* LICENSES/*

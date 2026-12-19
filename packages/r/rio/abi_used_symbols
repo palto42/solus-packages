@@ -66,6 +66,7 @@ libc.so.6:_exit
 libc.so.6:abort
 libc.so.6:bcmp
 libc.so.6:calloc
+libc.so.6:cfsetspeed
 libc.so.6:chdir
 libc.so.6:chroot
 libc.so.6:clock_gettime
@@ -108,6 +109,8 @@ libc.so.6:getenv
 libc.so.6:geteuid
 libc.so.6:gethostname
 libc.so.6:getpeername
+libc.so.6:getpgid
+libc.so.6:getpgrp
 libc.so.6:getpid
 libc.so.6:getpwuid_r
 libc.so.6:getsockname
@@ -121,6 +124,7 @@ libc.so.6:ioctl
 libc.so.6:isalpha
 libc.so.6:isatty
 libc.so.6:kill
+libc.so.6:killpg
 libc.so.6:lseek64
 libc.so.6:lstat64
 libc.so.6:malloc
@@ -216,6 +220,7 @@ libc.so.6:tcgetpgrp
 libc.so.6:tolower
 libc.so.6:toupper
 libc.so.6:unlink
+libc.so.6:unlinkat
 libc.so.6:unsetenv
 libc.so.6:vsnprintf
 libc.so.6:waitid
@@ -318,6 +323,7 @@ libonig.so.5:onig_new_match_param
 libonig.so.5:onig_region_clear
 libonig.so.5:onig_region_free
 libonig.so.5:onig_search_with_param
+libonig.so.5:onig_set_retry_limit_in_search_of_match_param
 libstdc++.so.6:_ZNKSt10filesystem7__cxx114path5_List13_Impl_deleterclEPNS2_5_ImplE
 libstdc++.so.6:_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE12find_last_ofEPKcmm
 libstdc++.so.6:_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE4findEPKcmm

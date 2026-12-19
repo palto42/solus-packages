@@ -1,11 +1,11 @@
 UNKNOWN
 ld-linux-x86-64.so.2
 libEGL.so.1
-libFLAC.so.12
+libFLAC.so.14
 libGLX.so.0
-libIex-3_4.so.33
+libIex-3_5.so.34
 libImath-3_1.so.29
-libOpenEXR-3_4.so.33
+libOpenEXR-3_5.so.34
 libQt5Core.so.5
 libQt5Gui.so.5
 libQt5Qml.so.5
@@ -141,10 +141,10 @@ libwayland-egl.so.1
 libwebp.so.7
 libwebpmux.so.3
 libwebrtc-audio-processing-2.so.1
-libx264.so.164
+libx264.so.165
 libxcb.so.1
 libxkbcommon-x11.so.0
 libxkbcommon.so.0
-libxml2.so.2
+libxml2.so.16
 libz.so.1
 libzbar.so.0

@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kf6-kparts
-version    : 6.28.0
-release    : 34
+version    : 6.33.0
+release    : 39
 source     :
-    - https://download.kde.org/stable/frameworks/6.28/kparts-6.28.0.tar.xz : fbdbab6dfdc16be97440a6e8032f30d1571eb72489c3d36801df6fb419dd4563
+    - https://download.kde.org/stable/frameworks/6.33/kparts-6.33.0.tar.xz : f274113cda71d16c598b53e8d0a0ab5cb0d88c6497719bb32b4182c4ceca9864
 homepage   : https://community.kde.org/Frameworks
 license    :
     - CC0-1.0

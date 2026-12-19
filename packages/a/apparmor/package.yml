@@ -1,13 +1,15 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : apparmor
 version    : 4.1.7
-release    : 37
+release    : 39
 source     :
     - https://gitlab.com/apparmor/apparmor/-/archive/v4.1.7/apparmor-v4.1.7.tar.gz : ded4cd419b8a05002a108a0912208e2098695752664c6a59464d2dda418e0452
 license    :
     - GPL-2.0-only
     - LGPL-2.1-or-later
-component  : security.library
+component  :
+    - security
+    - ^libapparmor : system.base
 homepage   : https://gitlab.com/apparmor/apparmor
 summary    : AppArmor LSM user-space component
 description: |
@@ -91,3 +93,6 @@ install    : |
     rmdir $installdir/lib
 
     %install_license LICENSE
+patterns   :
+    - ^libapparmor :
+        - /usr/lib64/libapparmor.so.1*

@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : systemsettings
-version    : 6.7.4
-release    : 147
+version    : 6.8.4
+release    : 155
 source     :
-    - https://download.kde.org/stable/plasma/6.7.4/systemsettings-6.7.4.tar.xz : 5a254bcf7cbeed04ee3f407b5e86609992f978d8734e76fa24b4afafbd66383c
+    - https://download.kde.org/stable/plasma/6.8.4/systemsettings-6.8.4.tar.xz : 08e5995f07aa7cf534f68816b98eea6ee2d2dafcc8dcef2bc0556c9079a3b404
 homepage   : https://www.kde.org/workspaces/plasmadesktop/
 license    :
     - BSD-2-Clause
@@ -34,7 +34,6 @@ builddeps  :
 rundeps    :
     - flatpak-kcm
     - kf6-kirigami
-    - wacomtablet
 clang      : true
 optimize   :
     - speed

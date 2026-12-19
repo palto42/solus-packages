@@ -1,10 +1,10 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : nghttp3
-version    : 1.17.0
-release    : 6
+version    : 1.19.0
+release    : 8
 source     :
-    - https://github.com/ngtcp2/nghttp3/releases/download/v1.17.0/nghttp3-1.17.0.tar.xz : 
-        e8b798272b9282045cb83577dcf7bd7fcd22bb3a43aec0eb1a24f675b4cef0b8
+    - https://github.com/ngtcp2/nghttp3/releases/download/v1.19.0/nghttp3-1.19.0.tar.xz : 
+        228e17f5cc3d4de7bfced9912bd09de30e7f45741cc47503cf88d3fa9209e155
 license    : MIT
 component  : system.base
 homepage   : https://nghttp2.org/nghttp3/
@@ -26,10 +26,10 @@ build      : |
 install    : |
     %ninja_install
 
-    rm $installdir/usr/lib64/*.a
+    rm ${installdir}/usr/lib64/*.a
 
-    mv $installdir/usr/lib/cmake $installdir/usr/lib64
-    rmdir $installdir/usr/lib
+    mv ${installdir}/usr/lib/cmake ${installdir}/usr/lib64
+    rmdir ${installdir}/usr/lib
 
     %install_license COPYING
 # Tests don't work

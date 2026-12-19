@@ -30,35 +30,33 @@
         <PartOf>desktop.kde</PartOf>
         <Files>
             <Path fileType="library">/usr/lib64/libKirigami.so.6</Path>
-            <Path fileType="library">/usr/lib64/libKirigami.so.6.28.0</Path>
+            <Path fileType="library">/usr/lib64/libKirigami.so.6.33.0</Path>
             <Path fileType="library">/usr/lib64/libKirigamiControls.so.6</Path>
-            <Path fileType="library">/usr/lib64/libKirigamiControls.so.6.28.0</Path>
+            <Path fileType="library">/usr/lib64/libKirigamiControls.so.6.33.0</Path>
             <Path fileType="library">/usr/lib64/libKirigamiDelegates.so.6</Path>
-            <Path fileType="library">/usr/lib64/libKirigamiDelegates.so.6.28.0</Path>
+            <Path fileType="library">/usr/lib64/libKirigamiDelegates.so.6.33.0</Path>
             <Path fileType="library">/usr/lib64/libKirigamiDialogs.so.6</Path>
-            <Path fileType="library">/usr/lib64/libKirigamiDialogs.so.6.28.0</Path>
+            <Path fileType="library">/usr/lib64/libKirigamiDialogs.so.6.33.0</Path>
             <Path fileType="library">/usr/lib64/libKirigamiForms.so.6</Path>
-            <Path fileType="library">/usr/lib64/libKirigamiForms.so.6.28.0</Path>
+            <Path fileType="library">/usr/lib64/libKirigamiForms.so.6.33.0</Path>
             <Path fileType="library">/usr/lib64/libKirigamiFormsPrivateCards.so.6</Path>
-            <Path fileType="library">/usr/lib64/libKirigamiFormsPrivateCards.so.6.28.0</Path>
+            <Path fileType="library">/usr/lib64/libKirigamiFormsPrivateCards.so.6.33.0</Path>
             <Path fileType="library">/usr/lib64/libKirigamiFormsPrivateFlat.so.6</Path>
-            <Path fileType="library">/usr/lib64/libKirigamiFormsPrivateFlat.so.6.28.0</Path>
+            <Path fileType="library">/usr/lib64/libKirigamiFormsPrivateFlat.so.6.33.0</Path>
             <Path fileType="library">/usr/lib64/libKirigamiFormsPrivateTemplates.so.6</Path>
-            <Path fileType="library">/usr/lib64/libKirigamiFormsPrivateTemplates.so.6.28.0</Path>
+            <Path fileType="library">/usr/lib64/libKirigamiFormsPrivateTemplates.so.6.33.0</Path>
             <Path fileType="library">/usr/lib64/libKirigamiLayouts.so.6</Path>
-            <Path fileType="library">/usr/lib64/libKirigamiLayouts.so.6.28.0</Path>
+            <Path fileType="library">/usr/lib64/libKirigamiLayouts.so.6.33.0</Path>
             <Path fileType="library">/usr/lib64/libKirigamiLayoutsPrivate.so.6</Path>
-            <Path fileType="library">/usr/lib64/libKirigamiLayoutsPrivate.so.6.28.0</Path>
+            <Path fileType="library">/usr/lib64/libKirigamiLayoutsPrivate.so.6.33.0</Path>
             <Path fileType="library">/usr/lib64/libKirigamiPlatform.so.6</Path>
-            <Path fileType="library">/usr/lib64/libKirigamiPlatform.so.6.28.0</Path>
-            <Path fileType="library">/usr/lib64/libKirigamiPolyfill.so.6</Path>
-            <Path fileType="library">/usr/lib64/libKirigamiPolyfill.so.6.28.0</Path>
+            <Path fileType="library">/usr/lib64/libKirigamiPlatform.so.6.33.0</Path>
             <Path fileType="library">/usr/lib64/libKirigamiPrimitives.so.6</Path>
-            <Path fileType="library">/usr/lib64/libKirigamiPrimitives.so.6.28.0</Path>
+            <Path fileType="library">/usr/lib64/libKirigamiPrimitives.so.6.33.0</Path>
             <Path fileType="library">/usr/lib64/libKirigamiPrivate.so.6</Path>
-            <Path fileType="library">/usr/lib64/libKirigamiPrivate.so.6.28.0</Path>
+            <Path fileType="library">/usr/lib64/libKirigamiPrivate.so.6.33.0</Path>
             <Path fileType="library">/usr/lib64/libKirigamiTemplates.so.6</Path>
-            <Path fileType="library">/usr/lib64/libKirigamiTemplates.so.6.28.0</Path>
+            <Path fileType="library">/usr/lib64/libKirigamiTemplates.so.6.33.0</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/AboutItem.qml</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/AboutPage.qml</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/Kirigami.qmltypes</Path>
@@ -73,6 +71,7 @@
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/controls/ActionToolBar.qml</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/controls/ApplicationItem.qml</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/controls/ApplicationWindow.qml</Path>
+            <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/controls/Avatar.qml</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/controls/Badge.qml</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/controls/Card.qml</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/controls/CardsLayout.qml</Path>
@@ -130,6 +129,7 @@
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/controls/qmldir</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/delegates/CheckSubtitleDelegate.qml</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/delegates/IconTitleSubtitle.qml</Path>
+            <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/delegates/IconTitleSubtitleWithActions.qml</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/delegates/KirigamiDelegates.qmltypes</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/delegates/RadioSubtitleDelegate.qml</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/delegates/SubtitleDelegate.qml</Path>
@@ -157,6 +157,7 @@
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/forms/private/cards/FormEntry.qml</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/forms/private/cards/FormGroup.qml</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/forms/private/cards/FormSeparator.qml</Path>
+            <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/forms/private/cards/GridFormGroup.qml</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/forms/private/cards/KirigamiFormsPrivateCards.qmltypes</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/forms/private/cards/kde-qmlmodule.version</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/forms/private/cards/libKirigamiFormsPrivateCardsplugin.so</Path>
@@ -166,6 +167,7 @@
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/forms/private/flat/FormEntry.qml</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/forms/private/flat/FormGroup.qml</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/forms/private/flat/FormSeparator.qml</Path>
+            <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/forms/private/flat/GridFormGroup.qml</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/forms/private/flat/KirigamiFormsPrivateFlat.qmltypes</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/forms/private/flat/kde-qmlmodule.version</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/forms/private/flat/libKirigamiFormsPrivateFlatplugin.so</Path>
@@ -175,6 +177,7 @@
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/forms/private/templates/FormEntry.qml</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/forms/private/templates/FormGroup.qml</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/forms/private/templates/FormSeparator.qml</Path>
+            <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/forms/private/templates/GridFormGroup.qml</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/forms/private/templates/KirigamiFormsPrivateTemplates.qmltypes</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/forms/private/templates/kde-qmlmodule.version</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/forms/private/templates/libKirigamiFormsPrivateTemplatesplugin.so</Path>
@@ -206,19 +209,21 @@
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/private/KirigamiPrivate.qmltypes</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/private/kde-qmlmodule.version</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/private/libKirigamiPrivateplugin.so</Path>
-            <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/private/polyfill/KirigamiPolyfill.qmltypes</Path>
-            <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/private/polyfill/kde-qmlmodule.version</Path>
-            <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/private/polyfill/libKirigamiPolyfillplugin.so</Path>
-            <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/private/polyfill/qmldir</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/private/qmldir</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/qmldir</Path>
+            <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/styles/Material/AbstractApplicationHeader.qml</Path>
+            <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/styles/Material/Badge.qml</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/styles/Material/InlineMessage.qml</Path>
+            <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/styles/Material/NavigationTabBar.qml</Path>
+            <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/styles/Material/NavigationTabButton.qml</Path>
+            <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/styles/Material/OverlayDrawer.qml</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/styles/Material/Theme.qml</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/styles/org.kde.desktop/AbstractApplicationHeader.qml</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/styles/org.kde.desktop/Theme.qml</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/templates/AbstractApplicationHeader.qml</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/templates/AbstractCard.qml</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/templates/AppHeaderSizeGroup.qml</Path>
+            <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/templates/Avatar.qml</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/templates/Badge.qml</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/templates/Chip.qml</Path>
             <Path fileType="library">/usr/lib64/qt6/qml/org/kde/kirigami/templates/Heading.qml</Path>
@@ -312,7 +317,7 @@
 </Description>
         <PartOf>programming.devel</PartOf>
         <RuntimeDependencies>
-            <Dependency release="43">kf6-kirigami</Dependency>
+            <Dependency release="51">kf6-kirigami</Dependency>
         </RuntimeDependencies>
         <Files>
             <Path fileType="header">/usr/include/KF6/Kirigami/Platform/PlatformPluginFactory</Path>
@@ -353,7 +358,6 @@
             <Path fileType="library">/usr/lib64/libKirigamiLayouts.so</Path>
             <Path fileType="library">/usr/lib64/libKirigamiLayoutsPrivate.so</Path>
             <Path fileType="library">/usr/lib64/libKirigamiPlatform.so</Path>
-            <Path fileType="library">/usr/lib64/libKirigamiPolyfill.so</Path>
             <Path fileType="library">/usr/lib64/libKirigamiPrimitives.so</Path>
             <Path fileType="library">/usr/lib64/libKirigamiPrivate.so</Path>
             <Path fileType="library">/usr/lib64/libKirigamiTemplates.so</Path>
@@ -362,9 +366,9 @@
         </Files>
     </Package>
     <History>
-        <Update release="43">
-            <Date>2026-07-10</Date>
-            <Version>6.28.0</Version>
+        <Update release="51">
+            <Date>2026-12-11</Date>
+            <Version>6.33.0</Version>
             <Comment>Packaging update</Comment>
             <Name>Troy Harvey</Name>
             <Email>harvey@getsol.us</Email>

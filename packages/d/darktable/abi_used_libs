@@ -1,9 +1,9 @@
 UNKNOWN
 ld-linux-x86-64.so.2
 libGraphicsMagick.so.3
-libIex-3_4.so.33
+libIex-3_5.so.34
 libImath-3_1.so.29
-libOpenEXR-3_4.so.33
+libOpenEXR-3_5.so.34
 libSDL2-2.0.so.0
 libX11.so.6
 libXrandr.so.2
@@ -32,8 +32,8 @@ libicui18n.so.78
 libicuuc.so.78
 libjpeg.so.8
 libjson-glib-1.0.so.0
-libjxl.so.0.12
-libjxl_threads.so.0.12
+libjxl.so.0.13
+libjxl_threads.so.0.13
 liblcms2.so.2
 liblensfun.so.1
 liblua.so.5.4
@@ -55,5 +55,5 @@ libtiff.so.6
 libwayland-client.so.0
 libwebp.so.7
 libwebpmux.so.3
-libxml2.so.2
+libxml2.so.16
 libz.so.1

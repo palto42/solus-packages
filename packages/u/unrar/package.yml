@@ -1,19 +1,20 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : unrar
-version    : 7.2.7
-release    : 54
+version    : 7.3.3
+release    : 57
 source     :
-    - https://www.rarlab.com/rar/unrarsrc-7.2.7.tar.gz : 01d903a7dcf413cb2925696d7796e48e38d471f79bfe7ef3ad2aebf6c12dbefd
+    - https://www.rarlab.com/rar/unrarsrc-7.3.3.tar.gz : d4221a218c58be33154e0aba4249b6f5eb022e9f72fa7ba3d61906f63be8c970
 homepage   : https://www.rarlab.com
 license    : Distributable
 component  : system.utils
-summary    : RAR decompression program
+summary    : A program to extract, test, and view RAR archives
 description: |
-    RAR decompression program
-setup      : |
-    %patch -p1 -i $pkgfiles/0001-Fix-amateur-hour-shit.patch
+    The UnRAR utility is a freeware program distributed with source code and developed for extracting, testing, and viewing the contents of archives created with the RAR archiver.
 build      : |
-    %make -f makefile
+    %make -f makefile \
+        CXX="${CXX}" \
+        CXXFLAGS="${CXXFLAGS}" \
+        LDFLAGS="${LDFLAGS}"
 install    : |
-    install -Dm00755 unrar $installdir/usr/bin/unrar
+    %make_install DESTDIR=${installdir}/usr
     %install_license license.txt

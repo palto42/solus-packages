@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : gvfs
-version    : 1.60.2
-release    : 114
+version    : 1.62.0
+release    : 120
 source     :
-    - https://download.gnome.org/sources/gvfs/1.60/gvfs-1.60.2.tar.xz : a8d7744615a488a559302fe0cc8f418d5b44aba3c2ba2163e5a9e6f607c1be9a
+    - https://download.gnome.org/sources/gvfs/1.62/gvfs-1.62.0.tar.xz : dd8e6c255fd3bed5eeb190b59027c88b38e63c1be0932ddce9cfeb48f3c43d0f
 homepage   : https://gitlab.gnome.org/GNOME/gvfs
 license    : GPL-2.0-only
 component  :
@@ -14,14 +14,6 @@ summary    :
     - Userspace virtual filesystem
 description: |
     The Gvfs package is a userspace virtual filesystem designed to work with the I/O abstractions of GLib's GIO library.
-patterns   :
-    - goa :
-        - /usr/lib64/gvfs/gvfsd-google
-        - /usr/lib/systemd/user/gvfs-goa-volume-monitor.service
-        - /usr/lib64/gvfs/gvfs-goa-volume-monitor
-        - /usr/share/dbus-1/services/org.gtk.vfs.GoaVolumeMonitor.service
-        - /usr/share/gvfs/remote-volume-monitors/goa.monitor
-        - /usr/share/gvfs/mounts/google.mount
 builddeps  :
     - pkgconfig(avahi-glib)
     - pkgconfig(fuse3)
@@ -51,9 +43,19 @@ rundeps    :
     - goa : gvfs
     - lsof
 setup      : |
-    %meson_configure -Dprivileged_group=wheel -Dgoogle=true
+    %meson_configure \
+        -Dprivileged_group=wheel \
+        -Dgoogle=true
 build      : |
-    %ninja_build
+    %meson_build
 install    : |
-    %ninja_install
+    %meson_install
     %install_license COPYING
+patterns   :
+    - goa :
+        - /usr/lib64/gvfs/gvfsd-google
+        - /usr/lib/systemd/user/gvfs-goa-volume-monitor.service
+        - /usr/lib64/gvfs/gvfs-goa-volume-monitor
+        - /usr/share/dbus-1/services/org.gtk.vfs.GoaVolumeMonitor.service
+        - /usr/share/gvfs/remote-volume-monitors/goa.monitor
+        - /usr/share/gvfs/mounts/google.mount

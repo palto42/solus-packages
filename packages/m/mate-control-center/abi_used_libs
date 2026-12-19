@@ -2,7 +2,7 @@ libX11.so.6
 libXcursor.so.1
 libXi.so.6
 libXss.so.1
-libaccountsservice.so.0
+libaccountsservice.so.1
 libatk-1.0.so.0
 libayatana-appindicator3.so.1
 libc.so.6
@@ -32,4 +32,4 @@ libpangocairo-1.0.so.0
 libpolkit-gobject-1.so.0
 libudisks2.so.0
 libxklavier.so.16
-libxml2.so.2
+libxml2.so.16

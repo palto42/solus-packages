@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : lokalize
-version    : 26.04.3
-release    : 79
+version    : 26.08.3
+release    : 82
 source     :
-    - https://download.kde.org/stable/release-service/26.04.3/src/lokalize-26.04.3.tar.xz : c23ac4bf5ec63100823855f72f9c6e473050282361b1460072bb15d193ece5dd
+    - https://download.kde.org/stable/release-service/26.08.3/src/lokalize-26.08.3.tar.xz : 1fdcf516ce4b664faa29d1b676bdbee8b7fd45df156a733d40c1071c10228a2b
 homepage   : https://apps.kde.org/lokalize/
 license    :
     - BSD-3-Clause

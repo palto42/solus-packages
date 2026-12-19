@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : brave
-version    : 1.93.136
-release    : 289
+version    : 1.101.66
+release    : 313
 source     :
-    - https://github.com/brave/brave-browser/releases/download/v1.93.136/brave-browser_1.93.136_amd64.deb : 9739e5aaee4303eb4199c038b04a75d7bc7ac08314af9f763011e211dea62999
+    - https://github.com/brave/brave-browser/releases/download/v1.101.66/brave-browser_1.101.66_amd64.deb : 3b0c6aceb730f6dc9345a5b26d13fb68759dc687ca42dda3af52fe27f7675b04
 homepage   : https://brave.com
 license    :
     - GPL-2.0-or-later # Privacy Badger

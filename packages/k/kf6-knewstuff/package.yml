@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kf6-knewstuff
-version    : 6.28.0
-release    : 40
+version    : 6.33.0
+release    : 48
 source     :
-    - https://download.kde.org/stable/frameworks/6.28/knewstuff-6.28.0.tar.xz : dc479d74def4e2d3e96f320f19285dcf88ec3ec6d39229f14ecb362983e305bd
+    - https://download.kde.org/stable/frameworks/6.33/knewstuff-6.33.0.tar.xz : 299bd3acf6df557dc4616763f45a34c03f44e4b756eeeed1ea4e23401f110094
 homepage   : https://community.kde.org/Frameworks
 license    :
     - BSD-2-Clause

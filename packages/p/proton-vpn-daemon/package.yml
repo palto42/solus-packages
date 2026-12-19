@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : proton-vpn-daemon
-version    : 0.13.7
-release    : 3
+version    : 0.14.4
+release    : 7
 source     :
-    - https://github.com/ProtonVPN/proton-vpn-daemon/archive/refs/tags/v0.13.7.tar.gz : c079288c9df17b63caef2039a6d3cbf2e1804cc1d7dacc1d405dead1098b7152
+    - https://github.com/ProtonVPN/proton-vpn-daemon/archive/refs/tags/v0.14.4.tar.gz : ac38758816f97fc294a53522122fa02cdeff9251536150f48f9e2b2d8650bb1d
 homepage   : https://github.com/ProtonVPN/proton-vpn-daemon
 license    : GPL-3.0-or-later
 component  : programming.python
@@ -17,6 +17,6 @@ builddeps  :
 rundeps    :
     - bcc
 build      : |
-    %python3_setup
+    %pyproject_build
 install    : |
-    %python3_install
+    %pyproject_install

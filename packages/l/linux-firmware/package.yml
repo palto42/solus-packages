@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : linux-firmware
-version    : '20260810'
-release    : 107
+version    : '20261124'
+release    : 114
 source     :
-    - git|https://gitlab.com/kernel-firmware/linux-firmware.git : 2135b2f7714a3a514c989b9728f51f36144cab6f
+    - git|https://gitlab.com/kernel-firmware/linux-firmware.git : c46910a4cbd8332ac45205424c5383dfbcb99ac5
 license    :
     - GPL-2.0-or-later
     - Distributable
@@ -30,7 +30,15 @@ rundeps    :
     - linux-firmware-libertas
     - linux-firmware-mlxsw-spectrum
     - linux-firmware-qcom
-# setup      : |
+setup      : |
+    _reverts=(
+    )
+
+    for c in "${_reverts[@]}"; do
+        echo Reverting $(git log --oneline -1 "${c}")
+        git revert -n "${c}"
+    done
+
 #     git config --global user.email "solus@getsol.us"
 #     git config --global user.name "Solus"
 

@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : lrzip
-version    : 0.7.1
-release    : 10
+version    : 0.7.4
+release    : 12
 source     :
-    - https://github.com/ckolivas/lrzip/archive/refs/tags/v0.7.1.tar.gz : 782d16ecf78766aea422f3e288009c4c3f83e7b0898d90f7a46b68d2c693dcff
+    - https://github.com/ckolivas/lrzip/archive/refs/tags/v0.7.4.tar.gz : b0f670df08dace08773a4b9506dd92fb215f3d923652870d6c9e5d6e3f7fd8bf
 homepage   : https://github.com/ckolivas/lrzip
 license    : GPL-2.0-or-later
 component  : system.utils

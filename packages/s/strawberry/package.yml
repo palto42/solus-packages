@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : strawberry
-version    : 1.2.27
-release    : 103
+version    : 1.2.31
+release    : 112
 source     :
-    - https://github.com/strawberrymusicplayer/strawberry/releases/download/1.2.27/strawberry-1.2.27.tar.xz : 85e9990b9bd4641e620ebd55d2c9383d3c19359b0a4c647baab65c7cb7c5772c
+    - https://github.com/strawberrymusicplayer/strawberry/releases/download/1.2.31/strawberry-1.2.31.tar.xz : cffc0cd453f3126a930b9e67f547e54d9fde0c8754fdead8185d2b2f5c68c037
 license    : GPL-3.0-or-later
 homepage   : https://www.strawberrymusicplayer.org
 component  : multimedia.audio
@@ -21,21 +21,22 @@ builddeps  :
     - pkgconfig(libebur128)
     - pkgconfig(libmtp)
     - pkgconfig(libpulse)
+    - pkgconfig(libsecret-1)
     - pkgconfig(libsparsehash)
     - pkgconfig(sqlite3)
     - pkgconfig(taglib)
+    - pkgconfig(uchardet)
     - gstreamer-plugins-good
     - gstreamer-plugins-ugly
     - kdsingleapplication-devel
     - libboost-devel
-    - liblastfm-devel
     - qt6-base-private-devel
 setup      : |
     %cmake_ninja \
         -DINSTALL_TRANSLATIONS=ON \
         -DENABLE_GPOD=OFF
 build      : |
-    %ninja_build
+    %cmake_build
 install    : |
-    %ninja_install
+    %cmake_install
     %install_license COPYING

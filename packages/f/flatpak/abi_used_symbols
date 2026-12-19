@@ -63,6 +63,7 @@ libc.so.6:__snprintf_chk
 libc.so.6:__sprintf_chk
 libc.so.6:__stack_chk_fail
 libc.so.6:_exit
+libc.so.6:abort
 libc.so.6:access
 libc.so.6:bind
 libc.so.6:bind_textdomain_codeset
@@ -581,7 +582,6 @@ libglib-2.0.so.0:g_hash_table_lookup
 libglib-2.0.so.0:g_hash_table_lookup_extended
 libglib-2.0.so.0:g_hash_table_new
 libglib-2.0.so.0:g_hash_table_new_full
-libglib-2.0.so.0:g_hash_table_new_similar
 libglib-2.0.so.0:g_hash_table_ref
 libglib-2.0.so.0:g_hash_table_remove
 libglib-2.0.so.0:g_hash_table_remove_all
@@ -809,6 +809,7 @@ libglib-2.0.so.0:g_string_set_size
 libglib-2.0.so.0:g_string_sized_new
 libglib-2.0.so.0:g_strjoinv
 libglib-2.0.so.0:g_strndup
+libglib-2.0.so.0:g_strrstr
 libglib-2.0.so.0:g_strsplit
 libglib-2.0.so.0:g_strsplit_set
 libglib-2.0.so.0:g_strv_contains
@@ -827,8 +828,10 @@ libglib-2.0.so.0:g_timer_start
 libglib-2.0.so.0:g_timer_stop
 libglib-2.0.so.0:g_try_malloc
 libglib-2.0.so.0:g_unichar_isgraph
+libglib-2.0.so.0:g_unichar_isprint
 libglib-2.0.so.0:g_unichar_iswide
 libglib-2.0.so.0:g_unichar_iszerowidth
+libglib-2.0.so.0:g_unichar_to_utf8
 libglib-2.0.so.0:g_unsetenv
 libglib-2.0.so.0:g_uri_build
 libglib-2.0.so.0:g_uri_get_flags
@@ -886,6 +889,7 @@ libglib-2.0.so.0:g_variant_get_strv
 libglib-2.0.so.0:g_variant_get_type
 libglib-2.0.so.0:g_variant_get_uint32
 libglib-2.0.so.0:g_variant_get_variant
+libglib-2.0.so.0:g_variant_is_normal_form
 libglib-2.0.so.0:g_variant_is_of_type
 libglib-2.0.so.0:g_variant_iter_free
 libglib-2.0.so.0:g_variant_iter_init
@@ -1235,14 +1239,14 @@ libwayland-client.so.0:wl_proxy_destroy
 libwayland-client.so.0:wl_proxy_get_version
 libwayland-client.so.0:wl_proxy_marshal_flags
 libwayland-client.so.0:wl_registry_interface
-libxml2.so.2:xmlDocDumpFormatMemory
-libxml2.so.2:xmlDocGetRootElement
-libxml2.so.2:xmlFree
-libxml2.so.2:xmlFreeDoc
-libxml2.so.2:xmlFreeNode
-libxml2.so.2:xmlReadMemory
-libxml2.so.2:xmlSetProp
-libxml2.so.2:xmlUnlinkNode
+libxml2.so.16:xmlDocDumpFormatMemory
+libxml2.so.16:xmlDocGetRootElement
+libxml2.so.16:xmlFree
+libxml2.so.16:xmlFreeDoc
+libxml2.so.16:xmlFreeNode
+libxml2.so.16:xmlReadMemory
+libxml2.so.16:xmlSetProp
+libxml2.so.16:xmlUnlinkNode
 libzstd.so.1:ZSTD_compressStream2
 libzstd.so.1:ZSTD_createCStream
 libzstd.so.1:ZSTD_createDStream

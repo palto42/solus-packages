@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : zig
-version    : 0.16.0
-release    : 19
+version    : 0.17.1
+release    : 21
 source     :
-    - https://ziglang.org/download/0.16.0/zig-0.16.0.tar.xz : 43186959edc87d5c7a1be7b7d2a25efffd22ce5807c7af99067f86f99641bfdf
+    - https://ziglang.org/download/0.17.1/zig-0.17.1.tar.xz : 1e89bf06610b769a8c77676c6c8d54b093a0db60f4891f2f91014829012f0e24
 homepage   : https://ziglang.org
 license    : MIT
 component  : programming
@@ -38,7 +38,7 @@ install    : |
     cp -va --no-preserve=ownership bin ${_ZIG_LIBDIR}
     cp -va --no-preserve=ownership lib/zig/* ${_ZIG_LIBDIR}
     popd
-    
+
     %install_license LICENSE
 
     # Add versioned command

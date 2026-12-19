@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : mir
-version    : 2.28.0
-release    : 15
+version    : 2.32.0
+release    : 20
 source     :
-    - https://github.com/canonical/mir/releases/download/v2.28.0/mir-2.28.0.tar.xz : 6b457b133f98cc4f56da45dc7716a8a4d4841288e670db57e743e6a3d4187b31
+    - https://github.com/canonical/mir/releases/download/v2.32.0/mir-2.32.0.tar.xz : 72e19393db5cf5835b6838b93ee23f68f7f24939c2f505f4152334b2be788ed8
 homepage   : https://mir-server.io/
 license    :
     - GPL-2.0-only
@@ -47,6 +47,10 @@ rundeps    :
     - demos :
         - mir
 clang      : true
+optimize   :
+    - speed
+    # error: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled
+    # - lto
 networking : true
 environment: |
     export CFLAGS="${CFLAGS} -Wno-c23-extensions"
@@ -57,9 +61,9 @@ setup      : |
         -DMIR_USE_PRECOMPILED_HEADERS=OFF \
         -DMIR_PLATFORM="gbm-kms;x11;wayland;eglstream-kms"
 build      : |
-    %ninja_build
+    %cmake_build
 install    : |
-    %ninja_install
+    %cmake_install
     %install_license COPYING.*
 patterns   :
     - demos :

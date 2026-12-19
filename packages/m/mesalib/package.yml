@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : mesalib
-version    : 26.1.7
-release    : 310
+version    : 26.3.2
+release    : 317
 source     :
-    - https://archive.mesa3d.org/mesa-26.1.7.tar.xz : 25e0a669e6638c3563e7be32a0a09f1888317e6eed0d047dc41d49dc8de26c7d
+    - https://archive.mesa3d.org/mesa-26.3.2.tar.xz : a517285df253e605b5f5cb3ed600c2b2d44540e32ce46aa118d244bec89b103d
 homepage   : https://mesa3d.org/
 license    :
     - BSL-1.0
@@ -43,6 +43,7 @@ builddeps  :
     - pkgconfig(libclc)
     - pkgconfig(libdisplay-info)
     - pkgconfig(sysprof-capture-4)
+    - pkgconfig(venus-protocol)
     - pkgconfig(wayland-protocols)
     - pkgconfig(xproto)
     - cbindgen
@@ -79,8 +80,6 @@ environment: |
           _IS_64BIT_BOOL="false"
           _IS_64BIT_FEAT="disabled"
           export LLVM_CONFIG="llvm-config32"
-          export RUSTC="rustc --target=%(target_triple)"
-          export BINDGEN_EXTRA_CLANG_ARGS="--target=%(target_triple)"
     else
           _IS_64BIT_BOOL="true"
           _IS_64BIT_FEAT="enabled"
@@ -88,7 +87,11 @@ environment: |
           export EXTRA_ARGS=""
     fi
 setup      : |
-    %patch -p1 -i $pkgfiles/0001-Install-opencl-ICD-to-datadir.patch
+    %patch -p1 -i ${pkgfiles}/0001-Install-opencl-ICD-to-datadir.patch
+
+    # No available configurations for the given pixel format in virt-manager
+    # https://gitlab.freedesktop.org/mesa/mesa/-/work_items/16934
+    %patch -p1 -i ${pkgfiles}/0001-Revert-mesa-don-t-advertise-APIs-that-are-not-built.patch
 
     %meson_configure \
         $EXTRA_ARGS \
@@ -107,8 +110,9 @@ setup      : |
         -Dplatforms=x11,wayland \
         -Dsysprof=${_IS_64BIT_BOOL} \
         -Dvulkan-drivers=amd,intel,intel_hasvk,swrast,virtio$EXTRA_VK_DRIVERS \
-        -Dvulkan-layers=anti-lag,device-select,overlay,screenshot \
-        -Dzstd=enabled
+        -Dvulkan-layers=device-select,overlay,screenshot \
+        -Dzstd=enabled \
+        --wrap-mode=default
 build      : |
     %ninja_build
 install    : |

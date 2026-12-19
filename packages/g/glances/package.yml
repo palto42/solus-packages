@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : glances
-version    : 4.5.6
-release    : 64
+version    : 4.5.10
+release    : 68
 source     :
-    - https://github.com/nicolargo/glances/archive/refs/tags/v4.5.6.tar.gz : 1ef1700bfac5bf491e42df5840448de3f699752eeebba5bc9402ce847213a888
+    - https://github.com/nicolargo/glances/archive/refs/tags/v4.5.10.tar.gz : cd1518bbe92a53aa0b74efd81ad446bb2bc3100e657b9f156b42159b638eb3a5
 homepage   : https://nicolargo.github.io/glances/
 license    : LGPL-3.0-or-later
 component  : system.utils
@@ -22,13 +22,14 @@ rundeps    :
     - python-orjson
     - python-packaging
     - python-psutil
-    - python-pydantic  # optional
+    - python-pydantic
+    - python-pyjwt
     - python-shtab
 setup      : |
     %patch -p1 -i $pkgfiles/no-check-update.patch
 build      : |
-    %python3_setup
+    %pyproject_build
 install    : |
-    %python3_install
+    %pyproject_install
     %install_license COPYING
     rm -rf $installdir/usr/share/doc/glances/{AUTHORS,CONTRIBUTING.md,COPYING,NEWS.rst,README.rst}

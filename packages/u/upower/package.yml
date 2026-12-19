@@ -1,12 +1,11 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : upower
-version    : 1.91.3
-release    : 32
+version    : 1.91.6
+release    : 35
 source     :
-    - https://gitlab.freedesktop.org/upower/upower/-/archive/v1.91.3/upower-v1.91.3.tar.gz : 6cef641ce39f13efc09e12afbb889128d4e9b3596a1faeaaa1b619fdf72403a9
+    - https://gitlab.freedesktop.org/upower/upower/-/archive/v1.91.6/upower-v1.91.6.tar.gz : a8c255b28c0995606d3a72f9602305691a5c2e6c0b33a2c59ed7d3972318a08c
 homepage   : https://upower.freedesktop.org/
-license    :
-    - GPL-2.0-or-later
+license    : GPL-2.0-or-later
 component  : desktop.core
 summary    : UPower is an abstraction for enumerating power devices, listening to device events and querying history and statistics.
 description: |
@@ -20,21 +19,23 @@ builddeps  :
     - python3-dbus # Check
 setup      : |
     %apply_patches
-    %meson_configure -Didevice=enabled \
-                     -Dgtk-doc=false \
-                     -Dman=false \
-                     -Dinstalled_tests=false
+
+    %meson_configure \
+        -Didevice=enabled \
+        -Dgtk-doc=false \
+        -Dman=false \
+        -Dinstalled_tests=false
 build      : |
-    %ninja_build
+    %meson_build
 install    : |
-    %ninja_install
+    %meson_install
     %install_license COPYING
 
-    install -Dm00644 -t ${installdir}/%libdir%/systemd/system-preset/ ${pkgfiles}/20-upower.preset
+    %install_file -t ${installdir}/%libdir%/systemd/system-preset/ ${pkgfiles}/20-upower.preset
 
     # Stateless (this data directory is created by the systemd service unit)
-    rmdir -v $installdir/var/lib/upower \
-             $installdir/var/lib \
-             $installdir/var/
+    rmdir -v ${installdir}/var/lib/upower \
+             ${installdir}/var/lib \
+             ${installdir}/var/
 check      : |
-    %ninja_check
+    %meson_test

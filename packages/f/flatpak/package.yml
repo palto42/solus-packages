@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : flatpak
-version    : 1.18.1
-release    : 89
+version    : 1.18.6
+release    : 93
 source     :
-    - https://github.com/flatpak/flatpak/releases/download/1.18.1/flatpak-1.18.1.tar.xz : bc683fc916ed21c0524bb064f358c2ac18586b8ec88c76f2f7f289877521631c
+    - https://github.com/flatpak/flatpak/releases/download/1.18.6/flatpak-1.18.6.tar.xz : a822afacfc3a36196dbf7fa567f8d366114779564146903fceef0805b5147a14
 homepage   : https://flatpak.org/
 license    : LGPL-2.1-or-later
 component  : desktop
@@ -36,29 +36,29 @@ rundeps    :
     - bubblewrap
     - xdg-dbus-proxy
 setup      : |
-    %patch -p1 -i $pkgfiles/0001-Solus-Tmpfiles-additions-for-statelessness.patch
+    %patch -p1 -i ${pkgfiles}/0001-Solus-Tmpfiles-additions-for-statelessness.patch
 
     %meson_configure \
-                     -Ddbus_config_dir=/usr/share/dbus-1/system.d \
-                     -Dprivileged_group=wheel \
-                     -Dprofile_dir=/usr/share/defaults/etc/profile.d \
-                     -Dsystem_bubblewrap=bwrap \
-                     -Dsystem_dbus_proxy=xdg-dbus-proxy
+        -Ddbus_config_dir=/usr/share/dbus-1/system.d \
+        -Dprivileged_group=wheel \
+        -Dprofile_dir=/usr/share/defaults/etc/profile.d \
+        -Dsystem_bubblewrap=bwrap \
+        -Dsystem_dbus_proxy=xdg-dbus-proxy
 build      : |
-    %ninja_build
+    %meson_build
 install    : |
-    %ninja_install
+    %meson_install
     %install_license COPYING
 
     # Make sure that flatpak profile script is loaded after 10-xdg.sh
-    mv $installdir/usr/share/defaults/etc/profile.d/flatpak.sh $installdir/usr/share/defaults/etc/profile.d/70-flatpak.sh
+    mv ${installdir}/usr/share/defaults/etc/profile.d/flatpak.sh ${installdir}/usr/share/defaults/etc/profile.d/70-flatpak.sh
 
     # We don't have the csh shell
-    rm -v $installdir/usr/share/defaults/etc/profile.d/flatpak.csh
+    rm -v ${installdir}/usr/share/defaults/etc/profile.d/flatpak.csh
 
     # Add auto-update systemd services
-    %install_file -t $installdir/%libdir%/systemd/system $pkgfiles/system/flatpak-update.{service,timer}
-    %install_file -t $installdir/%libdir%/systemd/user $pkgfiles/user/flatpak-update.{service,timer}
+    %install_file -t ${installdir}/%libdir%/systemd/system ${pkgfiles}/system/flatpak-update.{service,timer}
+    %install_file -t ${installdir}/%libdir%/systemd/user ${pkgfiles}/user/flatpak-update.{service,timer}
 
     # Enable flathub
-    %install_file $pkgfiles/flathub.flatpakrepo -t $installdir/usr/share/flatpak/remotes.d/
+    %install_file ${pkgfiles}/flathub.flatpakrepo -t ${installdir}/usr/share/flatpak/remotes.d/

@@ -6,10 +6,12 @@ algoltek-usbcr-self-test
 ata-self-test
 bcm57xx-self-test
 bnr-dp-self-test
+bootupd-self-test
 ccgx-dmc-self-test
 ccgx-self-test
 dbxtool
 elantp-self-test
+focal-moc-self-test
 fu-amd-gpu-uma-test
 fu-dfu-self-test
 fwupd
@@ -22,6 +24,7 @@ fwupdplugin-cbor-test
 fwupdplugin-chunk-array-test
 fwupdplugin-common-test
 fwupdplugin-composite-input-stream-test
+fwupdplugin-compressor-stream-test
 fwupdplugin-config-test
 fwupdplugin-context-test
 fwupdplugin-device-event-test
@@ -50,9 +53,11 @@ fwupdplugin-progress-test
 fwupdplugin-protobuf-test
 fwupdplugin-ptr-array-test
 fwupdplugin-quirks-test
+fwupdplugin-secure-bytes-test
 fwupdplugin-security-attrs-test
 fwupdplugin-smbios-test
 fwupdplugin-srec-firmware-test
+fwupdplugin-stream-input-stream-test
 fwupdplugin-string-test
 fwupdplugin-struct-test
 fwupdplugin-temporary-directory-test
@@ -83,9 +88,11 @@ snap-self-test
 synaptics-mst-self-test
 synaptics-prometheus-self-test
 synaptics-rmi-self-test
+systemd-pcrlock-self-test
 tpm-self-test
 uefi-db-self-test
 uefi-dbx-self-test
+uefi-kek-self-test
 uefi-mok-self-test
 uefi-sbat-self-test
 uf2-self-test

@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kpmcore
-version    : 26.04.3
-release    : 69
+version    : 26.08.3
+release    : 72
 source     :
-    - https://download.kde.org/stable/release-service/26.04.3/src/kpmcore-26.04.3.tar.xz : 08018d9465fccaf9f56ee8178f2aa3419d6bcfef667308bb558e387516216e6d
+    - https://download.kde.org/stable/release-service/26.08.3/src/kpmcore-26.08.3.tar.xz : de84307a2233e761a9d37ac1ab411363613312a5abc2ce348b366ae081da644b
 homepage   : https://invent.kde.org/system/kpmcore
 license    :
     - CC-BY-4.0

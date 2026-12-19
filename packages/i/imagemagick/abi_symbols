@@ -510,6 +510,8 @@ libMagick++-7.Q16HDRI.so.5:_ZN6Magick14ResourceLimits4diskEv
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick14ResourceLimits4diskEy
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick14ResourceLimits4fileEv
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick14ResourceLimits4fileEy
+libMagick++-7.Q16HDRI.so.5:_ZN6Magick14ResourceLimits5time_Ev
+libMagick++-7.Q16HDRI.so.5:_ZN6Magick14ResourceLimits5time_Ey
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick14ResourceLimits5widthEv
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick14ResourceLimits5widthEy
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick14ResourceLimits6heightEv
@@ -527,7 +529,7 @@ libMagick++-7.Q16HDRI.so.5:_ZN6Magick14SecurityPolicy16maxMemoryRequestEy
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick14SecurityPolicy23anonymousCacheMemoryMapEv
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick14SecurityPolicy24anonymousSystemMemoryMapEv
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick14SecurityPolicy5shredEi
-libMagick++-7.Q16HDRI.so.5:_ZN6Magick14SecurityPolicy8setValueEN10MagickCore12PolicyDomainENSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES8_
+libMagick++-7.Q16HDRI.so.5:_ZN6Magick14SecurityPolicy8setValueEN10MagickCore12PolicyDomainERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEESA_
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick14SecurityPolicy9precisionEi
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick14SecurityPolicyC1Ev
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick14SecurityPolicyC2Ev
@@ -684,6 +686,8 @@ libMagick++-7.Q16HDRI.so.5:_ZN6Magick16borderColorImageC1ERKNS_5ColorE
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick16borderColorImageC2ERKNS_5ColorE
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick16colorMatrixImageC1EmPKd
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick16colorMatrixImageC2EmPKd
+libMagick++-7.Q16HDRI.so.5:_ZN6Magick16mergeLayersImageC1EN10MagickCore11LayerMethodE
+libMagick++-7.Q16HDRI.so.5:_ZN6Magick16mergeLayersImageC2EN10MagickCore11LayerMethodE
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick16reduceNoiseImageC1Em
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick16reduceNoiseImageC1Ev
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick16reduceNoiseImageC2Em
@@ -733,6 +737,10 @@ libMagick++-7.Q16HDRI.so.5:_ZN6Magick17compressTypeImageC1EN10MagickCore15Compre
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick17compressTypeImageC2EN10MagickCore15CompressionTypeE
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick17gaussianBlurImageC1Edd
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick17gaussianBlurImageC2Edd
+libMagick++-7.Q16HDRI.so.5:_ZN6Magick17guidedFilterImageC1ERKNS_5ImageEddm
+libMagick++-7.Q16HDRI.so.5:_ZN6Magick17guidedFilterImageC1Eddm
+libMagick++-7.Q16HDRI.so.5:_ZN6Magick17guidedFilterImageC2ERKNS_5ImageEddm
+libMagick++-7.Q16HDRI.so.5:_ZN6Magick17guidedFilterImageC2Eddm
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick18DrawableMiterLimitD0Ev
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick18DrawableMiterLimitD1Ev
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick18DrawableMiterLimitD2Ev
@@ -794,7 +802,6 @@ libMagick++-7.Q16HDRI.so.5:_ZN6Magick19DrawableTextKerningD2Ev
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick19DrawableTranslationD0Ev
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick19DrawableTranslationD1Ev
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick19DrawableTranslationD2Ev
-libMagick++-7.Q16HDRI.so.5:_ZN6Magick19ImagePerceptualHash21sumSquaredDifferencesERKS0_
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick19ImagePerceptualHashC1ERKNS_5ImageE
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick19ImagePerceptualHashC1ERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick19ImagePerceptualHashC1ERKS0_
@@ -879,7 +886,6 @@ libMagick++-7.Q16HDRI.so.5:_ZN6Magick20renderingIntentImageC1EN10MagickCore15Ren
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick20renderingIntentImageC2EN10MagickCore15RenderingIntentE
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick20resolutionUnitsImageC1EN10MagickCore14ResolutionTypeE
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick20resolutionUnitsImageC2EN10MagickCore14ResolutionTypeE
-libMagick++-7.Q16HDRI.so.5:_ZN6Magick21ChannelPerceptualHash21sumSquaredDifferencesERKS0_
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick21ChannelPerceptualHashC1EN10MagickCore12PixelChannelEPKNS1_22_ChannelPerceptualHashE
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick21ChannelPerceptualHashC1EN10MagickCore12PixelChannelERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick21ChannelPerceptualHashC1ERKS0_
@@ -1004,6 +1010,8 @@ libMagick++-7.Q16HDRI.so.5:_ZN6Magick22chromaBluePrimaryImageC2Eddd
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick22formatExceptionMessageB5cxx11EPKN10MagickCore14_ExceptionInfoE
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick22quantizeTreeDepthImageC1Em
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick22quantizeTreeDepthImageC2Em
+libMagick++-7.Q16HDRI.so.5:_ZN6Magick22sigmoidalContrastImageC1Emdd
+libMagick++-7.Q16HDRI.so.5:_ZN6Magick22sigmoidalContrastImageC2Emdd
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick22throwExceptionExplicitEN10MagickCore13ExceptionTypeEPKcS3_
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick23DrawableStrokeAntialiasD0Ev
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick23DrawableStrokeAntialiasD1Ev
@@ -1211,6 +1219,8 @@ libMagick++-7.Q16HDRI.so.5:_ZN6Magick5Image12clampChannelEN10MagickCore11Channel
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick5Image12colorMapSizeEm
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick5Image12compressTypeEN10MagickCore15CompressionTypeE
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick5Image12gaussianBlurEdd
+libMagick++-7.Q16HDRI.so.5:_ZN6Magick5Image12guidedFilterERKS0_ddm
+libMagick++-7.Q16HDRI.so.5:_ZN6Magick5Image12guidedFilterEddm
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick5Image12levelChannelEN10MagickCore11ChannelTypeEddd
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick5Image12medianFilterEd
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick5Image12modulusDepthEm
@@ -1310,6 +1320,8 @@ libMagick++-7.Q16HDRI.so.5:_ZN6Magick5Image18virtualPixelMethodEN10MagickCore18V
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick5Image19animationIterationsEm
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick5Image19connectedComponentsEm
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick5Image19gaussianBlurChannelEN10MagickCore11ChannelTypeEdd
+libMagick++-7.Q16HDRI.so.5:_ZN6Magick5Image19guidedFilterChannelEN10MagickCore11ChannelTypeERKS0_ddm
+libMagick++-7.Q16HDRI.so.5:_ZN6Magick5Image19guidedFilterChannelEN10MagickCore11ChannelTypeEddm
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick5Image20localContrastChannelEN10MagickCore11ChannelTypeEdd
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick5Image20orderedDitherChannelEN10MagickCore11ChannelTypeENSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick5Image20quantizeDitherMethodEN10MagickCore12DitherMethodE
@@ -1889,11 +1901,11 @@ libMagick++-7.Q16HDRI.so.5:_ZN6Magick9MutexLockC2Ev
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick9MutexLockD1Ev
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick9MutexLockD2Ev
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick9PixelData10relinquishEv
-libMagick++-7.Q16HDRI.so.5:_ZN6Magick9PixelData4initERNS_5ImageEllmmNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEN10MagickCore11StorageTypeE
-libMagick++-7.Q16HDRI.so.5:_ZN6Magick9PixelDataC1ERNS_5ImageENSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEN10MagickCore11StorageTypeE
-libMagick++-7.Q16HDRI.so.5:_ZN6Magick9PixelDataC1ERNS_5ImageEllmmNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEN10MagickCore11StorageTypeE
-libMagick++-7.Q16HDRI.so.5:_ZN6Magick9PixelDataC2ERNS_5ImageENSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEN10MagickCore11StorageTypeE
-libMagick++-7.Q16HDRI.so.5:_ZN6Magick9PixelDataC2ERNS_5ImageEllmmNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEN10MagickCore11StorageTypeE
+libMagick++-7.Q16HDRI.so.5:_ZN6Magick9PixelData4initERNS_5ImageEllmmRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEN10MagickCore11StorageTypeE
+libMagick++-7.Q16HDRI.so.5:_ZN6Magick9PixelDataC1ERNS_5ImageERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEN10MagickCore11StorageTypeE
+libMagick++-7.Q16HDRI.so.5:_ZN6Magick9PixelDataC1ERNS_5ImageEllmmRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEN10MagickCore11StorageTypeE
+libMagick++-7.Q16HDRI.so.5:_ZN6Magick9PixelDataC2ERNS_5ImageERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEN10MagickCore11StorageTypeE
+libMagick++-7.Q16HDRI.so.5:_ZN6Magick9PixelDataC2ERNS_5ImageEllmmRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEN10MagickCore11StorageTypeE
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick9PixelDataD1Ev
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick9PixelDataD2Ev
 libMagick++-7.Q16HDRI.so.5:_ZN6Magick9VPathBaseD0Ev
@@ -2155,6 +2167,7 @@ libMagick++-7.Q16HDRI.so.5:_ZNK6Magick16DrawableRotation4copyEv
 libMagick++-7.Q16HDRI.so.5:_ZNK6Magick16DrawableRotationclEPN10MagickCore12_DrawingWandE
 libMagick++-7.Q16HDRI.so.5:_ZNK6Magick16borderColorImageclERNS_5ImageE
 libMagick++-7.Q16HDRI.so.5:_ZNK6Magick16colorMatrixImageclERNS_5ImageE
+libMagick++-7.Q16HDRI.so.5:_ZNK6Magick16mergeLayersImageclERNS_5ImageE
 libMagick++-7.Q16HDRI.so.5:_ZNK6Magick16reduceNoiseImageclERNS_5ImageE
 libMagick++-7.Q16HDRI.so.5:_ZNK6Magick16strokeColorImageclERNS_5ImageE
 libMagick++-7.Q16HDRI.so.5:_ZNK6Magick16transparentImageclERNS_5ImageE
@@ -2186,6 +2199,7 @@ libMagick++-7.Q16HDRI.so.5:_ZNK6Magick17DrawableRectangleclEPN10MagickCore12_Dra
 libMagick++-7.Q16HDRI.so.5:_ZNK6Magick17adaptiveBlurImageclERNS_5ImageE
 libMagick++-7.Q16HDRI.so.5:_ZNK6Magick17compressTypeImageclERNS_5ImageE
 libMagick++-7.Q16HDRI.so.5:_ZNK6Magick17gaussianBlurImageclERNS_5ImageE
+libMagick++-7.Q16HDRI.so.5:_ZNK6Magick17guidedFilterImageclERNS_5ImageE
 libMagick++-7.Q16HDRI.so.5:_ZNK6Magick18DrawableMiterLimit4copyEv
 libMagick++-7.Q16HDRI.so.5:_ZNK6Magick18DrawableMiterLimitclEPN10MagickCore12_DrawingWandE
 libMagick++-7.Q16HDRI.so.5:_ZNK6Magick18DrawablePopPattern4copyEv
@@ -2212,6 +2226,7 @@ libMagick++-7.Q16HDRI.so.5:_ZNK6Magick19DrawableTextKerning7kerningEv
 libMagick++-7.Q16HDRI.so.5:_ZNK6Magick19DrawableTextKerningclEPN10MagickCore12_DrawingWandE
 libMagick++-7.Q16HDRI.so.5:_ZNK6Magick19DrawableTranslation4copyEv
 libMagick++-7.Q16HDRI.so.5:_ZNK6Magick19DrawableTranslationclEPN10MagickCore12_DrawingWandE
+libMagick++-7.Q16HDRI.so.5:_ZNK6Magick19ImagePerceptualHash21sumSquaredDifferencesERKS0_
 libMagick++-7.Q16HDRI.so.5:_ZNK6Magick19ImagePerceptualHash7channelEN10MagickCore12PixelChannelE
 libMagick++-7.Q16HDRI.so.5:_ZNK6Magick19ImagePerceptualHash7isValidEv
 libMagick++-7.Q16HDRI.so.5:_ZNK6Magick19ImagePerceptualHashcvNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEEv
@@ -2233,6 +2248,7 @@ libMagick++-7.Q16HDRI.so.5:_ZNK6Magick20renderingIntentImageclERNS_5ImageE
 libMagick++-7.Q16HDRI.so.5:_ZNK6Magick20resolutionUnitsImageclERNS_5ImageE
 libMagick++-7.Q16HDRI.so.5:_ZNK6Magick21ChannelPerceptualHash11hclpHuPhashEm
 libMagick++-7.Q16HDRI.so.5:_ZNK6Magick21ChannelPerceptualHash11srgbHuPhashEm
+libMagick++-7.Q16HDRI.so.5:_ZNK6Magick21ChannelPerceptualHash21sumSquaredDifferencesERKS0_
 libMagick++-7.Q16HDRI.so.5:_ZNK6Magick21ChannelPerceptualHash7channelEv
 libMagick++-7.Q16HDRI.so.5:_ZNK6Magick21ChannelPerceptualHash7isValidEv
 libMagick++-7.Q16HDRI.so.5:_ZNK6Magick21ChannelPerceptualHashcvNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEEv
@@ -2275,6 +2291,7 @@ libMagick++-7.Q16HDRI.so.5:_ZNK6Magick22adaptiveThresholdImageclERNS_5ImageE
 libMagick++-7.Q16HDRI.so.5:_ZNK6Magick22backgroundTextureImageclERNS_5ImageE
 libMagick++-7.Q16HDRI.so.5:_ZNK6Magick22chromaBluePrimaryImageclERNS_5ImageE
 libMagick++-7.Q16HDRI.so.5:_ZNK6Magick22quantizeTreeDepthImageclERNS_5ImageE
+libMagick++-7.Q16HDRI.so.5:_ZNK6Magick22sigmoidalContrastImageclERNS_5ImageE
 libMagick++-7.Q16HDRI.so.5:_ZNK6Magick23DrawableStrokeAntialias4copyEv
 libMagick++-7.Q16HDRI.so.5:_ZNK6Magick23DrawableStrokeAntialiasclEPN10MagickCore12_DrawingWandE
 libMagick++-7.Q16HDRI.so.5:_ZNK6Magick23DrawableStrokeDashArray4copyEv
@@ -2602,15 +2619,13 @@ libMagick++-7.Q16HDRI.so.5:_ZNK6Magick9typeImageclERNS_5ImageE
 libMagick++-7.Q16HDRI.so.5:_ZNK6Magick9waveImageclERNS_5ImageE
 libMagick++-7.Q16HDRI.so.5:_ZNK6Magick9zoomImageclERNS_5ImageE
 libMagickCore-7.Q16HDRI.so.10:.gomp_critical_user_DDS_CompressClusterFit
+libMagickCore-7.Q16HDRI.so.10:.gomp_critical_user_MagickCore_AcquireResizeFilter
 libMagickCore-7.Q16HDRI.so.10:.gomp_critical_user_MagickCore_CannyEdgeImage
-libMagickCore-7.Q16HDRI.so.10:.gomp_critical_user_MagickCore_ExecuteRPN
-libMagickCore-7.Q16HDRI.so.10:.gomp_critical_user_MagickCore_ForwardFourierTransform
 libMagickCore-7.Q16HDRI.so.10:.gomp_critical_user_MagickCore_GetAESimilarity
 libMagickCore-7.Q16HDRI.so.10:.gomp_critical_user_MagickCore_GetDPCSimilarity
 libMagickCore-7.Q16HDRI.so.10:.gomp_critical_user_MagickCore_GetFUZZSimilarity
 libMagickCore-7.Q16HDRI.so.10:.gomp_critical_user_MagickCore_GetImageBoundingBox
 libMagickCore-7.Q16HDRI.so.10:.gomp_critical_user_MagickCore_GetImageRange
-libMagickCore-7.Q16HDRI.so.10:.gomp_critical_user_MagickCore_GetImageTotalInkDensity
 libMagickCore-7.Q16HDRI.so.10:.gomp_critical_user_MagickCore_GetMAESimilarity
 libMagickCore-7.Q16HDRI.so.10:.gomp_critical_user_MagickCore_GetMEPPSimilarity
 libMagickCore-7.Q16HDRI.so.10:.gomp_critical_user_MagickCore_GetMSESimilarity
@@ -2618,13 +2633,13 @@ libMagickCore-7.Q16HDRI.so.10:.gomp_critical_user_MagickCore_GetNCCSimilarity
 libMagickCore-7.Q16HDRI.so.10:.gomp_critical_user_MagickCore_GetPASimilarity
 libMagickCore-7.Q16HDRI.so.10:.gomp_critical_user_MagickCore_GetPDCSimilarity
 libMagickCore-7.Q16HDRI.so.10:.gomp_critical_user_MagickCore_GetPHASESimilarity
-libMagickCore-7.Q16HDRI.so.10:.gomp_critical_user_MagickCore_GetSSIMSimularity
+libMagickCore-7.Q16HDRI.so.10:.gomp_critical_user_MagickCore_GetSSIMSimilarity
 libMagickCore-7.Q16HDRI.so.10:.gomp_critical_user_MagickCore_GetSimilarityMetric
 libMagickCore-7.Q16HDRI.so.10:.gomp_critical_user_MagickCore_IntegralRotateImage
-libMagickCore-7.Q16HDRI.so.10:.gomp_critical_user_MagickCore_InverseFourierTransform
 libMagickCore-7.Q16HDRI.so.10:.gomp_critical_user_MagickCore_SIMMaximaImage
 libMagickCore-7.Q16HDRI.so.10:.gomp_critical_user_MagickCore_SIMMinimaImage
 libMagickCore-7.Q16HDRI.so.10:.gomp_critical_user_MagickCore_SetGrayscaleImage
+libMagickCore-7.Q16HDRI.so.10:.gomp_critical_user_MagickCore_SetResampleFilter
 libMagickCore-7.Q16HDRI.so.10:.gomp_critical_user_analyzeImage
 libMagickCore-7.Q16HDRI.so.10:AcquireAlignedMemory
 libMagickCore-7.Q16HDRI.so.10:AcquireAuthenticCacheView
@@ -2679,6 +2694,7 @@ libMagickCore-7.Q16HDRI.so.10:AppendImageToList
 libMagickCore-7.Q16HDRI.so.10:AppendImages
 libMagickCore-7.Q16HDRI.so.10:AppendValueToLinkedList
 libMagickCore-7.Q16HDRI.so.10:Ascii85Encode
+libMagickCore-7.Q16HDRI.so.10:Ascii85EncodeImage
 libMagickCore-7.Q16HDRI.so.10:Ascii85Flush
 libMagickCore-7.Q16HDRI.so.10:Ascii85Initialize
 libMagickCore-7.Q16HDRI.so.10:AsynchronousResourceComponentTerminus
@@ -3048,6 +3064,7 @@ libMagickCore-7.Q16HDRI.so.10:GetMatrixColumns
 libMagickCore-7.Q16HDRI.so.10:GetMatrixElement
 libMagickCore-7.Q16HDRI.so.10:GetMatrixRows
 libMagickCore-7.Q16HDRI.so.10:GetMaxMemoryRequest
+libMagickCore-7.Q16HDRI.so.10:GetMaxProfileCount
 libMagickCore-7.Q16HDRI.so.10:GetMaxProfileSize
 libMagickCore-7.Q16HDRI.so.10:GetMimeDescription
 libMagickCore-7.Q16HDRI.so.10:GetMimeInfo
@@ -3081,6 +3098,7 @@ libMagickCore-7.Q16HDRI.so.10:GetOpenCLDeviceBenchmarkScore
 libMagickCore-7.Q16HDRI.so.10:GetOpenCLDeviceEnabled
 libMagickCore-7.Q16HDRI.so.10:GetOpenCLDeviceName
 libMagickCore-7.Q16HDRI.so.10:GetOpenCLDeviceType
+libMagickCore-7.Q16HDRI.so.10:GetOpenCLDeviceVendorName
 libMagickCore-7.Q16HDRI.so.10:GetOpenCLDeviceVersion
 libMagickCore-7.Q16HDRI.so.10:GetOpenCLDevices
 libMagickCore-7.Q16HDRI.so.10:GetOpenCLEnabled
@@ -3137,6 +3155,7 @@ libMagickCore-7.Q16HDRI.so.10:GlobExpression
 libMagickCore-7.Q16HDRI.so.10:GradientImage
 libMagickCore-7.Q16HDRI.so.10:GravityAdjustGeometry
 libMagickCore-7.Q16HDRI.so.10:GrayscaleImage
+libMagickCore-7.Q16HDRI.so.10:GuidedFilterImage
 libMagickCore-7.Q16HDRI.so.10:HaldClutImage
 libMagickCore-7.Q16HDRI.so.10:HoughLineImage
 libMagickCore-7.Q16HDRI.so.10:HuffmanDecodeImage
@@ -3342,6 +3361,7 @@ libMagickCore-7.Q16HDRI.so.10:ReadBlobSignedShort
 libMagickCore-7.Q16HDRI.so.10:ReadBlobStream
 libMagickCore-7.Q16HDRI.so.10:ReadBlobString
 libMagickCore-7.Q16HDRI.so.10:ReadImage
+libMagickCore-7.Q16HDRI.so.10:ReadImageWithoutPostProcessing
 libMagickCore-7.Q16HDRI.so.10:ReadImages
 libMagickCore-7.Q16HDRI.so.10:ReadInlineImage
 libMagickCore-7.Q16HDRI.so.10:ReadPSDLayers
@@ -3350,12 +3370,14 @@ libMagickCore-7.Q16HDRI.so.10:ReferenceBlob
 libMagickCore-7.Q16HDRI.so.10:ReferenceImage
 libMagickCore-7.Q16HDRI.so.10:RegisterAAIImage
 libMagickCore-7.Q16HDRI.so.10:RegisterARTImage
+libMagickCore-7.Q16HDRI.so.10:RegisterASEImage
 libMagickCore-7.Q16HDRI.so.10:RegisterASHLARImage
 libMagickCore-7.Q16HDRI.so.10:RegisterAVSImage
 libMagickCore-7.Q16HDRI.so.10:RegisterBAYERImage
 libMagickCore-7.Q16HDRI.so.10:RegisterBGRImage
 libMagickCore-7.Q16HDRI.so.10:RegisterBMPImage
 libMagickCore-7.Q16HDRI.so.10:RegisterBRAILLEImage
+libMagickCore-7.Q16HDRI.so.10:RegisterC2PAImage
 libMagickCore-7.Q16HDRI.so.10:RegisterCALSImage
 libMagickCore-7.Q16HDRI.so.10:RegisterCAPTIONImage
 libMagickCore-7.Q16HDRI.so.10:RegisterCINImage
@@ -3473,6 +3495,7 @@ libMagickCore-7.Q16HDRI.so.10:RegisterVIDEOImage
 libMagickCore-7.Q16HDRI.so.10:RegisterVIDImage
 libMagickCore-7.Q16HDRI.so.10:RegisterVIFFImage
 libMagickCore-7.Q16HDRI.so.10:RegisterVIPSImage
+libMagickCore-7.Q16HDRI.so.10:RegisterWBINFOImage
 libMagickCore-7.Q16HDRI.so.10:RegisterWBMPImage
 libMagickCore-7.Q16HDRI.so.10:RegisterWEBPImage
 libMagickCore-7.Q16HDRI.so.10:RegisterWPGImage
@@ -3539,6 +3562,7 @@ libMagickCore-7.Q16HDRI.so.10:RotateImage
 libMagickCore-7.Q16HDRI.so.10:RotationalBlurImage
 libMagickCore-7.Q16HDRI.so.10:SampleImage
 libMagickCore-7.Q16HDRI.so.10:SanitizeString
+libMagickCore-7.Q16HDRI.so.10:SanitizeStringForIdentifier
 libMagickCore-7.Q16HDRI.so.10:ScaleGeometryKernelInfo
 libMagickCore-7.Q16HDRI.so.10:ScaleImage
 libMagickCore-7.Q16HDRI.so.10:ScaleKernelInfo
@@ -3645,6 +3669,7 @@ libMagickCore-7.Q16HDRI.so.10:SharpenImage
 libMagickCore-7.Q16HDRI.so.10:ShaveImage
 libMagickCore-7.Q16HDRI.so.10:ShearImage
 libMagickCore-7.Q16HDRI.so.10:ShearRotateImage
+libMagickCore-7.Q16HDRI.so.10:ShuffleImages
 libMagickCore-7.Q16HDRI.so.10:SigmoidalContrastImage
 libMagickCore-7.Q16HDRI.so.10:SignatureImage
 libMagickCore-7.Q16HDRI.so.10:SimilarityImage
@@ -3678,6 +3703,7 @@ libMagickCore-7.Q16HDRI.so.10:StripImage
 libMagickCore-7.Q16HDRI.so.10:StripMagickString
 libMagickCore-7.Q16HDRI.so.10:StripString
 libMagickCore-7.Q16HDRI.so.10:SubstituteString
+libMagickCore-7.Q16HDRI.so.10:SubstituteXMLEntities
 libMagickCore-7.Q16HDRI.so.10:SwirlImage
 libMagickCore-7.Q16HDRI.so.10:SyncAuthenticPixels
 libMagickCore-7.Q16HDRI.so.10:SyncCacheViewAuthenticPixels
@@ -3708,12 +3734,14 @@ libMagickCore-7.Q16HDRI.so.10:UnlockSemaphoreInfo
 libMagickCore-7.Q16HDRI.so.10:UnmapBlob
 libMagickCore-7.Q16HDRI.so.10:UnregisterAAIImage
 libMagickCore-7.Q16HDRI.so.10:UnregisterARTImage
+libMagickCore-7.Q16HDRI.so.10:UnregisterASEImage
 libMagickCore-7.Q16HDRI.so.10:UnregisterASHLARImage
 libMagickCore-7.Q16HDRI.so.10:UnregisterAVSImage
 libMagickCore-7.Q16HDRI.so.10:UnregisterBAYERImage
 libMagickCore-7.Q16HDRI.so.10:UnregisterBGRImage
 libMagickCore-7.Q16HDRI.so.10:UnregisterBMPImage
 libMagickCore-7.Q16HDRI.so.10:UnregisterBRAILLEImage
+libMagickCore-7.Q16HDRI.so.10:UnregisterC2PAImage
 libMagickCore-7.Q16HDRI.so.10:UnregisterCALSImage
 libMagickCore-7.Q16HDRI.so.10:UnregisterCAPTIONImage
 libMagickCore-7.Q16HDRI.so.10:UnregisterCINImage
@@ -3831,6 +3859,7 @@ libMagickCore-7.Q16HDRI.so.10:UnregisterVIDEOImage
 libMagickCore-7.Q16HDRI.so.10:UnregisterVIDImage
 libMagickCore-7.Q16HDRI.so.10:UnregisterVIFFImage
 libMagickCore-7.Q16HDRI.so.10:UnregisterVIPSImage
+libMagickCore-7.Q16HDRI.so.10:UnregisterWBINFOImage
 libMagickCore-7.Q16HDRI.so.10:UnregisterWBMPImage
 libMagickCore-7.Q16HDRI.so.10:UnregisterWEBPImage
 libMagickCore-7.Q16HDRI.so.10:UnregisterWPGImage
@@ -3863,6 +3892,7 @@ libMagickCore-7.Q16HDRI.so.10:WriteBlobLongLong
 libMagickCore-7.Q16HDRI.so.10:WriteBlobMSBLong
 libMagickCore-7.Q16HDRI.so.10:WriteBlobMSBShort
 libMagickCore-7.Q16HDRI.so.10:WriteBlobMSBSignedShort
+libMagickCore-7.Q16HDRI.so.10:WriteBlobPadding
 libMagickCore-7.Q16HDRI.so.10:WriteBlobShort
 libMagickCore-7.Q16HDRI.so.10:WriteBlobSignedLong
 libMagickCore-7.Q16HDRI.so.10:WriteBlobString
@@ -3889,7 +3919,6 @@ libMagickCore-7.Q16HDRI.so.10:XRetainWindowColors
 libMagickCore-7.Q16HDRI.so.10:ZLIBEncodeImage
 libMagickCore-7.Q16HDRI.so.10:analyzeImage
 libMagickCore-7.Q16HDRI.so.10:process_message
-libMagickCore-7.Q16HDRI.so.10:sRGB_info
 libMagickWand-7.Q16HDRI.so.10:.gomp_critical_user_MagickCore_MagickCommandGenesis
 libMagickWand-7.Q16HDRI.so.10:AcquireDrawingWand
 libMagickWand-7.Q16HDRI.so.10:AcquireMagickCLI
@@ -4249,6 +4278,7 @@ libMagickWand-7.Q16HDRI.so.10:MagickGetSize
 libMagickWand-7.Q16HDRI.so.10:MagickGetSizeOffset
 libMagickWand-7.Q16HDRI.so.10:MagickGetType
 libMagickWand-7.Q16HDRI.so.10:MagickGetVersion
+libMagickWand-7.Q16HDRI.so.10:MagickGuidedFilterImage
 libMagickWand-7.Q16HDRI.so.10:MagickHaldClutImage
 libMagickWand-7.Q16HDRI.so.10:MagickHasNextImage
 libMagickWand-7.Q16HDRI.so.10:MagickHasPreviousImage

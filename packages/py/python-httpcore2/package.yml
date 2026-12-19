@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
+name       : python-httpcore2
+version    : 2.18.1
+release    : 4
+source     :
+    - https://files.pythonhosted.org/packages/source/h/httpcore2/httpcore2-2.18.1.tar.gz : 102fedc5041ea203b7776445c5a3a41566d8225b030a4bb33cd9c7486645cd5e
+homepage   : https://github.com/pydantic/httpx2
+license    : BSD-3-Clause
+component  : programming.python
+summary    : A minimal low-level HTTP client
+description: |
+    The HTTPCore 2 package provides a minimal low-level HTTP client, which does one thing only. Sending HTTP requests.
+builddeps  :
+    - python-build
+    - python-hatch-fancy-pypi-readme
+    - python-hatchling
+    - python-installer
+    - python-setuptools
+    - python-uv-dynamic-versioning
+rundeps    :
+    - python-anyio
+    - python-idna
+build      : |
+    %pyproject_build
+install    : |
+    %pyproject_install

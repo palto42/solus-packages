@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kf6-kitemviews
-version    : 6.28.0
-release    : 35
+version    : 6.33.0
+release    : 40
 source     :
-    - https://download.kde.org/stable/frameworks/6.28/kitemviews-6.28.0.tar.xz : 2b474a0a0ca1d59111ab864d4f05100e0056b5204d52dfbab6776ca0fbfdd402
+    - https://download.kde.org/stable/frameworks/6.33/kitemviews-6.33.0.tar.xz : 92acbe7ce1e264bfc9061ad4dbf81736392da3c57ff7635d2bcafd221cbe8314
 homepage   : https://community.kde.org/Frameworks
 license    :
     - CC0-1.0

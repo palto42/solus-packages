@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : droidcam
-version    : 2.1.4
-release    : 8
+version    : 2.2.0
+release    : 10
 source     :
-    - https://github.com/dev47apps/droidcam-linux-client/archive/refs/tags/v2.1.4.tar.gz : 785c2d760b410b90b78a4f9604656e462a5c2eb9c1a351c61237dd57c36c0a4a
+    - https://github.com/dev47apps/droidcam-linux-client/archive/refs/tags/v2.2.0.tar.gz : d185e3c1eb4997b8fd71336f0769bd7c7ac2c5fa99044ee9a7290226ebf4e91d
 homepage   : https://www.dev47apps.com/
 license    : GPL-2.0-or-later
 component  : multimedia.video

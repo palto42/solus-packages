@@ -1,15 +1,16 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kicad
-version    : 10.0.5
-release    : 55
+version    : 10.0.9
+release    : 61
 source     :
-    - https://github.com/KiCad/kicad-source-mirror/archive/refs/tags/10.0.5.tar.gz : 6fc98124e93585ed34ce29a58afe63e67356982b0860b1306ac3e825a8972362
+    - https://github.com/KiCad/kicad-source-mirror/archive/refs/tags/10.0.9.tar.gz : 8ef04c835609a1f54e1f863780b5ed072edc68960c1755fc327c303ee4bff977
 homepage   : https://www.kicad.org/
 license    : GPL-3.0-or-later
 component  : office.scientific
 summary    : KiCad is an open source software suite for Electronic Design Automation
 description: |
     KiCad is an open source software suite for Electronic Design Automation (EDA).
+clang      : true
 libsplit   : false
 builddeps  :
     - pkgconfig(cairo)
@@ -40,17 +41,16 @@ rundeps    :
     - kicad-symbols
     - kicad-templates
     - ngspice-devel
-clang      : true
 setup      : |
-    %cmake -B build \
+    %cmake \
         -DKICAD_USE_EGL=TRUE \
         -DKICAD_SCRIPTING_WXPYTHON=OFF \
         -DKICAD_USE_OCE=OFF \
         -DKICAD_USE_OCC=ON \
         -DKICAD_I18N_UNIX_STRICT_PATH=ON
 build      : |
-    %make -C build
+    %cmake_build
 install    : |
-    %make_install -C build
+    %cmake_install
     %install_license LICENSE*
-    rm -rf $installdir/usr/share/mimelnk
+    rm -rf ${installdir}/usr/share/mimelnk

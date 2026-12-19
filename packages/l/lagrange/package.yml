@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : lagrange
-version    : 1.20.9
-release    : 35
+version    : 1.21.2
+release    : 38
 source     :
-    - https://github.com/skyjake/lagrange/releases/download/v1.20.9/lagrange-1.20.9.tar.gz : 97dba8f6785257b270aa5054df610c64a66867346b43a93749a0ec1ad95a0a3b
+    - https://github.com/skyjake/lagrange/releases/download/v1.21.2/lagrange-1.21.2.tar.gz : ae9439b26d569d1d3efa682f591cc0e34eb5314f13ef18840c18a2d57e8cd677
 homepage   : https://gmi.skyjake.fi/lagrange/
 license    : BSD-2-Clause
 component  : network.clients

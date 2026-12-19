@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : scx-scheds
-version    : 1.1.2
-release    : 6
+version    : 1.1.5
+release    : 9
 source     :
-    - https://github.com/sched-ext/scx/archive/refs/tags/v1.1.2.tar.gz : aef3c575dfceb272c7169eb4d7aa2d9c4710298a8f2facf400c3fefa9120bc46
+    - https://github.com/sched-ext/scx/archive/refs/tags/v1.1.5.tar.gz : 9672727d186629cb5b291a1c48a5f2f16fae9ae127031cc0e7d7658a2b56434a
 homepage   : https://github.com/sched-ext/scx
 license    : MIT
 component  : system.utils

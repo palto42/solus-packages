@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : k3b
-version    : 26.04.3
-release    : 110
+version    : 26.08.3
+release    : 114
 source     :
-    - https://download.kde.org/stable/release-service/26.04.3/src/k3b-26.04.3.tar.xz : d5caeecca1b62a72d6cd9c09526294b1c5cde4a25bbb147da7721a8fccf2317e
+    - https://download.kde.org/stable/release-service/26.08.3/src/k3b-26.08.3.tar.xz : a726c99221f1da02ea47bbe63a282fb510ca996eb449461d4b9ecdfbe69ed8f5
 homepage   : https://kde.org/applications/multimedia/org.kde.k3b
 license    :
     - GFDL-1.2-or-later

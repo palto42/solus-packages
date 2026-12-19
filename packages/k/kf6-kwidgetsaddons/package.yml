@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kf6-kwidgetsaddons
-version    : 6.28.0
-release    : 38
+version    : 6.33.0
+release    : 43
 source     :
-    - https://download.kde.org/stable/frameworks/6.28/kwidgetsaddons-6.28.0.tar.xz : 6bb6a22e40bc8cfaeda08276b771488294ad417e7802b27bdc455202afdabd7d
+    - https://download.kde.org/stable/frameworks/6.33/kwidgetsaddons-6.33.0.tar.xz : 3d4dcdf574b6437683754e4b19ab82d40e73e0c910473a1822c592b16e1bab31
 homepage   : https://community.kde.org/Frameworks
 license    :
     - BSD-3-Clause

@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : elisa
-version    : 26.04.3
-release    : 78
+version    : 26.08.3
+release    : 84
 source     :
-    - https://download.kde.org/stable/release-service/26.04.3/src/elisa-26.04.3.tar.xz : 361e4f5bfe373f340e18e80fe35b8d7c1b6c8f65970b867a2e27e81103ce25d5
+    - https://download.kde.org/stable/release-service/26.08.3/src/elisa-26.08.3.tar.xz : 1f1ad0cffcf3a11643b9f07d6ec4f1faa0067045252a75a544116b74eb8d5804
 license    :
     - BSD-2-Clause
     - BSD-3-Clause

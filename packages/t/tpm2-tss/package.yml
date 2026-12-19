@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : tpm2-tss
-version    : 4.2.0
-release    : 8
+version    : 4.2.3
+release    : 10
 source     :
-    - https://github.com/tpm2-software/tpm2-tss/releases/download/4.2.0/tpm2-tss-4.2.0.tar.gz : b53f0c5c8c4ce17f05701a410ca9688f725ca380c9bc4640eacd0eadb1fea124
+    - https://github.com/tpm2-software/tpm2-tss/releases/download/4.2.3/tpm2-tss-4.2.3.tar.gz : 8c383fca3ccc1c37c4103ecc7b10e8bfad5663bd4968237d02e9fd8367c8dae5
 homepage   : https://tpm2-software.github.io/
 license    : BSD-2-Clause
 component  : system.base
@@ -21,16 +21,17 @@ builddeps  :
     - swtpm
     - valgrind
 setup      : |
-    %configure --disable-static \
-               --sysconfdir=/usr/share/defaults/etc \
-               --with-runstatedir=/run \
-               --with-tmpfilesdir=%libdir%/tmpfiles.d \
-               --with-sysusersdir=%libdir%/sysusers.d \
-               --with-udevrulesprefix=60- \
-               --enable-unit \
-               --enable-integration \
-               --enable-valgrind \
-               --enable-self-generated-certificate
+    %configure \
+        --disable-static \
+        --sysconfdir=/usr/share/defaults/etc \
+        --with-runstatedir=/run \
+        --with-tmpfilesdir=%libdir%/tmpfiles.d \
+        --with-sysusersdir=%libdir%/sysusers.d \
+        --with-udevrulesprefix=60- \
+        --enable-unit \
+        --enable-integration \
+        --enable-valgrind \
+        --enable-self-generated-certificate
 build      : |
     %make
 install    : |
@@ -38,14 +39,14 @@ install    : |
     %install_license LICENSE
 
     # Created by tmpfiles
-    rmdir $installdir/var/lib/tpm2-tss/system/keystore
-    rmdir $installdir/var/lib/tpm2-tss/system/
-    rmdir $installdir/var/lib/tpm2-tss/
-    rmdir $installdir/var/lib/
-    rmdir $installdir/var
-    rmdir $installdir/run/tpm2-tss/eventlog
-    rmdir $installdir/run/tpm2-tss/
-    rmdir $installdir/run/
+    rmdir ${installdir}/var/lib/tpm2-tss/system/keystore
+    rmdir ${installdir}/var/lib/tpm2-tss/system/
+    rmdir ${installdir}/var/lib/tpm2-tss/
+    rmdir ${installdir}/var/lib/
+    rmdir ${installdir}/var
+    rmdir ${installdir}/run/tpm2-tss/eventlog
+    rmdir ${installdir}/run/tpm2-tss/
+    rmdir ${installdir}/run/
 check      : |
     unset LD_PRELOAD
     make prepare-check

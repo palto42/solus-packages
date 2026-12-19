@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kf6-kjobwidgets
-version    : 6.28.0
-release    : 39
+version    : 6.33.0
+release    : 47
 source     :
-    - https://download.kde.org/stable/frameworks/6.28/kjobwidgets-6.28.0.tar.xz : a13fcc9c861a90a540e5f93028fa7fae48f4c8643dadd287f3d54f5f24fab3da
+    - https://download.kde.org/stable/frameworks/6.33/kjobwidgets-6.33.0.tar.xz : b53d1b10e6731f7f590442c12247cffea001d1f1b6941ca54d076b184e7eb49c
 homepage   : https://community.kde.org/Frameworks
 license    :
     - CC0-1.0

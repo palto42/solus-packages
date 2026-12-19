@@ -179,6 +179,7 @@ libc.so.6:__memmove_chk
 libc.so.6:__memset_chk
 libc.so.6:__open_2
 libc.so.6:__printf_chk
+libc.so.6:__read_chk
 libc.so.6:__realpath_chk
 libc.so.6:__sched_cpualloc
 libc.so.6:__sched_cpucount
@@ -239,7 +240,6 @@ libc.so.6:fgetpos
 libc.so.6:fgets
 libc.so.6:fileno
 libc.so.6:fopen
-libc.so.6:fopen64
 libc.so.6:fork
 libc.so.6:fputc
 libc.so.6:fputs

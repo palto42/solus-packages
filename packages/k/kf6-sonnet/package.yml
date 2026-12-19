@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kf6-sonnet
-version    : 6.28.0
-release    : 38
+version    : 6.33.0
+release    : 46
 source     :
-    - https://download.kde.org/stable/frameworks/6.28/sonnet-6.28.0.tar.xz : 66c6b439950bec7f67b730e6e49d6d30cba21dad115e4a47c4fe46014cc19c3b
+    - https://download.kde.org/stable/frameworks/6.33/sonnet-6.33.0.tar.xz : d854349eda3b4197406f6c3619ba5d2dc5140eb56bc3ff0b40ab957d6ec0f015
 homepage   : https://community.kde.org/Frameworks
 license    :
     - BSD-3-Clause

@@ -443,6 +443,7 @@ libQt5Gui.so.5:_ZNK11QFocusEvent6reasonEv
 libQt5Gui.so.5:_ZNK11QMouseEvent6sourceEv
 libQt5Gui.so.5:_ZNK12QFontMetrics10elidedTextERK7QStringN2Qt13TextElideModeEii
 libQt5Gui.so.5:_ZNK12QFontMetrics12boundingRectERK5QRectiRK7QStringiPi
+libQt5Gui.so.5:_ZNK12QFontMetrics17horizontalAdvanceERK7QStringi
 libQt5Gui.so.5:_ZNK12QFontMetrics4sizeEiRK7QStringiPi
 libQt5Gui.so.5:_ZNK12QFontMetrics6heightEv
 libQt5Gui.so.5:_ZNK12QPainterPath13toFillPolygonERK10QTransform
@@ -822,7 +823,6 @@ libQt6Core.so.6:_ZN10QArrayData10deallocateEPS_xx
 libQt6Core.so.6:_ZN10QArrayData19reallocateUnalignedEPS_PvxxNS_16AllocationOptionE
 libQt6Core.so.6:_ZN10QArrayData8allocateEPPS_xxxNS_16AllocationOptionE
 libQt6Core.so.6:_ZN10QByteArray11reallocDataExN10QArrayData16AllocationOptionE
-libQt6Core.so.6:_ZN10QByteArray6appendEc
 libQt6Core.so.6:_ZN10QByteArray6insertEx14QByteArrayView
 libQt6Core.so.6:_ZN10QByteArrayC1EPKcx
 libQt6Core.so.6:_ZN10QJsonArrayD1Ev
@@ -990,6 +990,7 @@ libQt6Core.so.6:_ZN8QVariantC1E13QLatin1String
 libQt6Core.so.6:_ZN8QVariantC1E5QRect
 libQt6Core.so.6:_ZN8QVariantC1E6QRectF
 libQt6Core.so.6:_ZN8QVariantC1E9QMetaTypePKv
+libQt6Core.so.6:_ZN8QVariantC1EO7QString
 libQt6Core.so.6:_ZN8QVariantC1ERK7QString
 libQt6Core.so.6:_ZN8QVariantC1ERKS_
 libQt6Core.so.6:_ZN8QVariantC1Eb
@@ -1291,6 +1292,7 @@ libQt6Gui.so.6:_ZNK11QFocusEvent6reasonEv
 libQt6Gui.so.6:_ZNK11QMouseEvent6sourceEv
 libQt6Gui.so.6:_ZNK12QFontMetrics10elidedTextERK7QStringN2Qt13TextElideModeEii
 libQt6Gui.so.6:_ZNK12QFontMetrics12boundingRectERK5QRectiRK7QStringiPi
+libQt6Gui.so.6:_ZNK12QFontMetrics17horizontalAdvanceERK7QStringi
 libQt6Gui.so.6:_ZNK12QFontMetrics4sizeEiRK7QStringiPi
 libQt6Gui.so.6:_ZNK12QFontMetrics6heightEv
 libQt6Gui.so.6:_ZNK12QPaintDevice16devicePixelRatioEv
@@ -1884,6 +1886,7 @@ libkdecorations3.so.6:_ZNK12KDecoration310Decoration11borderRightEv
 libkdecorations3.so.6:_ZNK12KDecoration310Decoration13borderOutlineEv
 libkdecorations3.so.6:_ZNK12KDecoration310Decoration4rectEv
 libkdecorations3.so.6:_ZNK12KDecoration310Decoration4sizeEv
+libkdecorations3.so.6:_ZNK12KDecoration310Decoration5styleEv
 libkdecorations3.so.6:_ZNK12KDecoration310Decoration6windowEv
 libkdecorations3.so.6:_ZNK12KDecoration310Decoration8settingsEv
 libkdecorations3.so.6:_ZNK12KDecoration310Decoration8titleBarEv

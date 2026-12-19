@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : gjs
-version    : 1.88.1
-release    : 69
+version    : 1.90.2
+release    : 72
 source     :
-    - https://download.gnome.org/sources/gjs/1.88/gjs-1.88.1.tar.xz : 767bab80e665d672cb00563c25f0b392a9ec8c2996ed1d4454c698b4c2f0a3d9
+    - https://download.gnome.org/sources/gjs/1.90/gjs-1.90.2.tar.xz : f52c8e3d4185a6436dde44f9f2311684c9afa7eb68a5b2a98e3355343ba6f261
 component  : desktop.gnome.core
 homepage   : https://gjs.guide/
 license    :
@@ -26,3 +26,4 @@ build      : |
     %ninja_build
 install    : |
     %ninja_install
+    %install_license COPYING LICENSES/*

@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : postgresql
-version    : '18.4'
-release    : 66
+version    : '19.0'
+release    : 70
 source     :
-    - https://ftp.postgresql.org/pub/source/v18.4/postgresql-18.4.tar.bz2 : 81a81ec695fb0c7901407defaa1d2f7973617154cf27ba74e3a7ab8e64436094
+    - https://ftp.postgresql.org/pub/source/v19.0/postgresql-19.0.tar.bz2 : a89fd70efbad6a08c7dbed8d4872e3af30170d9e5ca9dc7906523be95b4e692d
 homepage   : https://www.postgresql.org/
 license    :
     - PostgreSQL

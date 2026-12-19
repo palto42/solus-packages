@@ -1,25 +1,22 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : runc
-version    : 1.5.1
-release    : 43
+version    : 1.6.1
+release    : 47
 source     :
-    - https://github.com/opencontainers/runc/archive/refs/tags/v1.5.1.tar.gz : 32286f18899a644ec7c1589688a9600ba54cc65264f23f1f5877ba214ca76e75
+    - https://github.com/opencontainers/runc/archive/refs/tags/v1.6.1.tar.gz : 16e797f1f03e17847156f897a5818aed80a68d567480e96350ab7e696af84ad8
 homepage   : https://runc.io/
 license    : Apache-2.0
 component  : virt
 summary    : CLI tool for managing OCI compliant containers
 description: |
     CLI tool for managing OCI compliant containers
+networking : true
 builddeps  :
     - pkgconfig(libseccomp)
     - pkgconfig(pathrs)
     - git
     - go-md2man
     - golang
-networking : true
-setup      : |
-    mkdir -p src/github.com/opencontainers/runc
-    find ./* -prune ! -name src -exec mv {} src/github.com/opencontainers/runc/ \;
 environment: |
     export GOPATH="`pwd`"
     export RUNC_BUILDTAGS='seccomp apparmor'
@@ -28,16 +25,19 @@ environment: |
     export CGO_CXXFLAGS="${CXXFLAGS}"
     export CGO_LDFLAGS="${LDFLAGS}"
     export GOFLAGS="-buildmode=pie -trimpath -mod=readonly -modcacherw -ldflags=-linkmode=external"
+setup      : |
+    mkdir -p src/github.com/opencontainers/runc
+    find ./* -prune ! -name src -exec mv {} src/github.com/opencontainers/runc/ \;
 build      : |
     export COMMIT="$(git ls-remote https://github.com/opencontainers/runc.git refs/tags/v$version^{} | awk '{print $1}')"
     cd src/github.com/opencontainers/runc
     %make runc man
 install    : |
     cd src/github.com/opencontainers/runc/
-    install -Dm00755 runc ${installdir}/usr/bin/runc
+    %install_bin runc
     %install_license LICENSE
 
-    install -Dm00644 contrib/completions/bash/runc ${installdir}/usr/share/bash-completion/completions/runc
+    %install_file contrib/completions/bash/runc ${installdir}/usr/share/bash-completion/completions/runc
 
     install -d ${installdir}/usr/share/man/man8
     install -m644 man/man8/*.8 ${installdir}/usr/share/man/man8

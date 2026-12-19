@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : certbot
-version    : 5.7.0
-release    : 32
+version    : 5.12.0
+release    : 36
 source     :
-    - https://pypi.python.org/packages/source/c/certbot/certbot-5.7.0.tar.gz : c896a0aa3fe1fa1e344002d4a24a5934889a88b8759f41a22b4dcfe5a8e27b94
+    - https://pypi.python.org/packages/source/c/certbot/certbot-5.12.0.tar.gz : e97419410ef125091882fbd8b14229d3a743c563724a354d682ad639a45fee96
 homepage   : https://github.com/certbot/certbot
 license    : Apache-2.0
 component  : security.crypto

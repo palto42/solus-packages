@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : ffmpegthumbnailer
-version    : 2.3.0
-release    : 14
+version    : 2.4.2
+release    : 16
 source     :
-    - https://github.com/dirkvdb/ffmpegthumbnailer/archive/refs/tags/v2.3.0.tar.gz : ddf561e294385f07d0bd5a28d0aab9de79b8dbaed29b576f206d58f3df79b508
+    - https://github.com/dirkvdb/ffmpegthumbnailer/archive/refs/tags/v2.4.2.tar.gz : 56816a9e3f9fc2a86d37cbc970933f826937ddc4e48733748085ca72ffa776d6
 homepage   : https://github.com/dirkvdb/ffmpegthumbnailer
 license    : GPL-2.0-or-later
 component  : multimedia.library

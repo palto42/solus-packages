@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : dolphin-plugins
-version    : 26.04.3
-release    : 96
+version    : 26.08.3
+release    : 99
 source     :
-    - https://download.kde.org/stable/release-service/26.04.3/src/dolphin-plugins-26.04.3.tar.xz : 35fe9e822c6a61608ea194ec9b949b49c44b2b3b77a877454847a305d7963252
+    - https://download.kde.org/stable/release-service/26.08.3/src/dolphin-plugins-26.08.3.tar.xz : 30e881b81afc75c1f8314fda7ebfd3b1c7a7cdc725453a2a715ed79074b2028a
 homepage   : https://apps.kde.org/dolphin_plugins/
 license    : GPL-2.0-or-later
 component  : desktop.kde

@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : vivaldi-stable
-version    : 8.1.4087.66
-release    : 364
+version    : 8.3.4191.64
+release    : 393
 source     :
-    - https://downloads.vivaldi.com/stable/vivaldi-stable_8.1.4087.66-1_amd64.deb : 7f0c09d3b2663d3fbab2df1a620be6910b67e8f73c68fe067127f58c09d10408
+    - https://downloads.vivaldi.com/stable/vivaldi-stable_8.3.4191.64-1_amd64.deb : 850289c2fa3c353207f3ff4effcb88de7cde4e3134c329d2adcd1c2546d9b1a3
 license    : Distributable
 homepage   : https://vivaldi.com
 component  : network.web.browser
@@ -38,7 +38,7 @@ setup      : |
 install    : |
     # This only excludes /usr/bin link which will be invalid
     install -D -d -m 00755 $installdir/usr/bin
-    install -D -d -m 00644 $installdir/usr/share
+    install -D -d -m 00755 $installdir/usr/share
     cp -R root/usr/share/applications $installdir/usr/share/
 
     # Fix metainfo

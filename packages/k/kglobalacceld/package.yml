@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kglobalacceld
-version    : 6.7.4
-release    : 54
+version    : 6.8.4
+release    : 60
 source     :
-    - https://download.kde.org/stable/plasma/6.7.4/kglobalacceld-6.7.4.tar.xz : 538f883e7b04397d0c5b1756e750117022fe6a03a43ba890f65d62e2cf45e783
+    - https://download.kde.org/stable/plasma/6.8.4/kglobalacceld-6.8.4.tar.xz : da2fe2a661c4e113ccdb9bdd322a9097f1827909f8fc79d8e879dea817846e57
 homepage   : https://kde.org/plasma-desktop/
 license    :
     - CC0-1.0
@@ -15,19 +15,13 @@ summary    : Daemon providing Global Keyboard Shortcut (Accelerator) functionali
 description: |
     Daemon providing Global Keyboard Shortcut (Accelerator) functionality
 builddeps  :
-    - pkgconfig(KF6WindowSystem)
     - pkgconfig(Qt6Core)
-    - pkgconfig(xcb-keysyms)
-    - pkgconfig(xcb-record)
     - kf6-kconfig-devel
     - kf6-kcoreaddons-devel
-    - kf6-kcrash-devel
-    - kf6-kdbusaddons-devel
     - kf6-kglobalaccel-devel
     - kf6-kio-devel
     - kf6-kjobwidgets-devel
     - kf6-kservice-devel
-    - qt6-base-private-devel
 clang      : true
 optimize   :
     - speed

@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : aurorae
-version    : 6.7.4
-release    : 18
+version    : 6.8.4
+release    : 23
 source     :
-    - https://download.kde.org/stable/plasma/6.7.4/aurorae-6.7.4.tar.xz : b1ceea196fc95adb141917e230fb2609920d420a9db2451eb8a69039b4c96623
+    - https://download.kde.org/stable/plasma/6.8.4/aurorae-6.8.4.tar.xz : 6d91de8d57fdbbc52848aeda4338a5f7b1cd08b674e586dd42b28cf4952fd526
 homepage   : https://kde.org/plasma-desktop/
 license    :
     - CC0-1.0

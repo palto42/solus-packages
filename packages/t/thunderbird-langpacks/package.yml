@@ -3,80 +3,80 @@ name       : thunderbird-langpacks
 #### Don't modify the version manually, use the update.py script
 #### This package MUST have the same major version as the Thunderbird package, and should be updated in sync
 ##@@BEGIN_VERSION
-version    : 153.0.3
+version     : "162.0"
 ##@@END_VERSION
-release    : 27
+release    : 40
 homepage   : https://www.mozilla.org/
 upstreams  :
 #### DO NOT MANUALLY MODIFY ANYTHING BETWEEN THE BEGIN_UPSTREAMS AND END_UPSTREAMS COMMENTS
 source     :
 ##@@BEGIN_UPSTREAMS
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/af.xpi#langpack-af@thunderbird.mozilla.org.xpi : 9cb02ee535fcb740bdcfa61e780688df53bbb1324c8491eaca9353e2ecb3be36
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/ar.xpi#langpack-ar@thunderbird.mozilla.org.xpi : d478033e6870883b2a5bce7c409cc9c68fc01cac732d8efb42b79e82b45030d7
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/ast.xpi#langpack-ast@thunderbird.mozilla.org.xpi : 4ec493fa36e5f11062ec127eadb6b15d881321cafde61330bd5fdaeb15a7de7d
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/be.xpi#langpack-be@thunderbird.mozilla.org.xpi : 489b4cd5f882e826801985faaf49f59b08f81c0af19fe924c15bf366d18c6f9b
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/bg.xpi#langpack-bg@thunderbird.mozilla.org.xpi : c1fb9492f6d135c802dcfe04b0d471287b48dc15665be8a28d429af5329ae1ea
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/br.xpi#langpack-br@thunderbird.mozilla.org.xpi : b3feefa5ffe33043980cb8e68d7f0b811e1dabbb1259da35bf348edc63aa8056
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/ca.xpi#langpack-ca@thunderbird.mozilla.org.xpi : 6ae00db67ecfc017a16f84ec469c89e1da3d732bfb2d0c804bba9f66a57f39ec
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/cak.xpi#langpack-cak@thunderbird.mozilla.org.xpi : 7628e067aa9550611058610d427c500690947a49672bc8be5a57ee7ea58e5142
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/cs.xpi#langpack-cs@thunderbird.mozilla.org.xpi : da966ba5105294490f8af49c646e9a80ebe5784294116144ace3acccafb18658
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/cy.xpi#langpack-cy@thunderbird.mozilla.org.xpi : 994e069be274135db204668804f33bde29bfecef885de4a86e96e2d88f47f73e
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/da.xpi#langpack-da@thunderbird.mozilla.org.xpi : 6e87459c0cc8b310f7533aa9f9af6d729fa76b5e457e0e3dad88dfbfa32709a5
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/de.xpi#langpack-de@thunderbird.mozilla.org.xpi : 43e872bc690ebdbe9fe6ab551077066a80aa47766cf96c1a6931a46f05e977c2
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/dsb.xpi#langpack-dsb@thunderbird.mozilla.org.xpi : 32eb09988dc7c24537a1ab79e07eb21e11e1ae6e555f972526472babad266d62
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/el.xpi#langpack-el@thunderbird.mozilla.org.xpi : abb166c5bc897df842936896ec5d31dca4a1394c379326031e2726470aa6f487
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/en-CA.xpi#langpack-en-CA@thunderbird.mozilla.org.xpi : f1e04c83d0f83e8241b36aced4753e33e2413a3a3ca9817153bef8a7ecc4528b
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/en-GB.xpi#langpack-en-GB@thunderbird.mozilla.org.xpi : 0c66d5f91b0d1ea7e37ec1850ef3f0edcde536fa1fe47a730f49d60a44fbb963
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/en-US.xpi#langpack-en-US@thunderbird.mozilla.org.xpi : 37c18cebc01e15ce2c1cf54a650330b13fc16497e299e1ff50997fb495252e40
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/es-AR.xpi#langpack-es-AR@thunderbird.mozilla.org.xpi : 36c2efb309e252135d22c5ae7a3b8d7b889389b5e343f43d84bdf4153fd674f7
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/es-ES.xpi#langpack-es-ES@thunderbird.mozilla.org.xpi : bf63eda68951d130ae6bf1e3899c54b0519bae543eaf03b33161735d801124f1
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/es-MX.xpi#langpack-es-MX@thunderbird.mozilla.org.xpi : 842985cd207b40976322a073e4a71342e0be81a2ecf4565bfef99ad6abfadb08
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/et.xpi#langpack-et@thunderbird.mozilla.org.xpi : f5c27cf7a20814b606251977c9154861263faa346c3c7559a536aa7db97590f8
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/eu.xpi#langpack-eu@thunderbird.mozilla.org.xpi : 1b1668cd5c2d133663456d00a38dbb382ea1a02a7c2fb49b8a35df2a77b23d22
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/fi.xpi#langpack-fi@thunderbird.mozilla.org.xpi : c1ecfd11e9e4f6a51c860df54c80300b4af52eedfee808972cc7d9b327416d78
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/fr.xpi#langpack-fr@thunderbird.mozilla.org.xpi : e709095f17d5a790e09fc38e6661c87b002caab46f3b63a10a7b19f0343c3417
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/fy-NL.xpi#langpack-fy-NL@thunderbird.mozilla.org.xpi : 03db513717efc8a5fdbf12b7d3ce71665ed7db1b6b5fbe6e26334e65efb99d25
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/ga-IE.xpi#langpack-ga-IE@thunderbird.mozilla.org.xpi : d201c56c208ea035e1b3fa9b32677fa5fbfdc26255eb895a4e5023c0b61ebd80
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/gd.xpi#langpack-gd@thunderbird.mozilla.org.xpi : ff8c7d76eb108d279f3fe4f302ae2288fdacf3f92c8343101c30f2ddcdc9a531
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/gl.xpi#langpack-gl@thunderbird.mozilla.org.xpi : b881085d41bcdcc1e180a26369f4cdd8c232662e9b3935b359b8ff2e61ea8b79
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/he.xpi#langpack-he@thunderbird.mozilla.org.xpi : 81533f4ae32578ed611ebd406ea2955472fffaf1cc21e3f4ce207befe2cc9cd9
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/hr.xpi#langpack-hr@thunderbird.mozilla.org.xpi : c0b702910bb70c4ecc8f1c163830702c6b6eed57f3540297628caee76850d18c
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/hsb.xpi#langpack-hsb@thunderbird.mozilla.org.xpi : a1adf7a4a56cf4743c99e97a25444ddbe09444d913e0bd65c1296e2001055dc6
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/hu.xpi#langpack-hu@thunderbird.mozilla.org.xpi : e6204fdba10c8c42c0f6235981e310d26b33ee1258ce4852151d0803fb8fadb7
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/hy-AM.xpi#langpack-hy-AM@thunderbird.mozilla.org.xpi : 6d9736027f55acce2963159887071e84ce48e2bd789b8a99e11030a363458fa2
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/id.xpi#langpack-id@thunderbird.mozilla.org.xpi : 66854aa0a7a3f3d09cb01da25d3806fa5464defd7ecfc9f76acdc5379de71562
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/is.xpi#langpack-is@thunderbird.mozilla.org.xpi : 4229224227f2d78d6359661efd8fcf9ab75a21d52c74da65d4a7d09fb9ffc2ed
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/it.xpi#langpack-it@thunderbird.mozilla.org.xpi : c2cf01149ffa7a8252d348109dbcf269776a653d8f1da984e7d6d3831b483c6f
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/ja.xpi#langpack-ja@thunderbird.mozilla.org.xpi : 57e2572760794d2a07f7fd5f11db193667488c7d1679c24c3cee5c9e3ce3cd5b
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/ka.xpi#langpack-ka@thunderbird.mozilla.org.xpi : f595514452f04d1a9c63318ccc7a8dcdc8e22e88d1a037a9a8248fd835612ac7
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/kab.xpi#langpack-kab@thunderbird.mozilla.org.xpi : fa8b8fc1ff04bc71da4728928064124254fb3b1ae5a353b76dacc009ea27895a
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/kk.xpi#langpack-kk@thunderbird.mozilla.org.xpi : 37b0f12fb0c57b6eeee03c6743048f83d0bf097bcddb93794f75b3ed64bd5119
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/ko.xpi#langpack-ko@thunderbird.mozilla.org.xpi : f1a1edd8931ff231d9250e8965cd6f94edbd687c2d23716954a9f44a939a9d94
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/lt.xpi#langpack-lt@thunderbird.mozilla.org.xpi : fe8a4fae021bf2bfd80e92ddf93710386fa43d15c734721f5aaf2a3ad1c856f4
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/lv.xpi#langpack-lv@thunderbird.mozilla.org.xpi : 67e5aa87e042c9f786d4ba18f9c7f56c3ac025e297ffe7a388bf0e806c0cb456
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/ms.xpi#langpack-ms@thunderbird.mozilla.org.xpi : 1ee2e7c0f931084f7c7b88cdb4494d0ee0a2d6897c04ec70be6380c81b333109
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/nb-NO.xpi#langpack-nb-NO@thunderbird.mozilla.org.xpi : afe7c2283f0dea40948a4aea61c03842ad87db69add08039b3c78a176338edc2
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/nl.xpi#langpack-nl@thunderbird.mozilla.org.xpi : c79062b5ff094448a9ec8a08cc910cb61bda5dce4e45fb6113500b942af9fa96
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/nn-NO.xpi#langpack-nn-NO@thunderbird.mozilla.org.xpi : 91e670bf8a2d15737f2d174a77888a1736e4a1061bb744dd21f2ce0105849d39
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/pa-IN.xpi#langpack-pa-IN@thunderbird.mozilla.org.xpi : 08a14984380a439a597486d65dd285fa54bb374081252ac679b752f70ffcfdf7
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/pl.xpi#langpack-pl@thunderbird.mozilla.org.xpi : babb11860198202ab12fb57d57555b94794f4c38524bd2b500cbe3aba65873fa
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/pt-BR.xpi#langpack-pt-BR@thunderbird.mozilla.org.xpi : 56fe716a371cff1b693d23a566aa33524e0fa803863e91604514f7cb74d51cb3
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/pt-PT.xpi#langpack-pt-PT@thunderbird.mozilla.org.xpi : 2b00a60691cc56c4919e2fadd4220ce0c5d7efdd8c604d06c42dd7bffb806d00
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/rm.xpi#langpack-rm@thunderbird.mozilla.org.xpi : 9cde92ed28a709580ea1e11bf568ebe45c15f4dcdff9ac689be3de7d6a413292
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/ro.xpi#langpack-ro@thunderbird.mozilla.org.xpi : 01fc99248c61ae46ac7a47427fdd6ee06d11b265e81b836711155fc6958675a7
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/ru.xpi#langpack-ru@thunderbird.mozilla.org.xpi : 02788efa2b46b611da46d55b0592cce06b0fdf329e28aee901ce052778648265
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/sk.xpi#langpack-sk@thunderbird.mozilla.org.xpi : 1ef1825a6584b884b6e812c97f6819c5ad021cefc417ca9a0cce7c083e23f7e3
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/sl.xpi#langpack-sl@thunderbird.mozilla.org.xpi : 372d5f431e5086109a7c7c54a99ee7b0f067df7182139294f3da44ebebd2d3f0
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/sq.xpi#langpack-sq@thunderbird.mozilla.org.xpi : 8f2781e1ac140952af87194972200341db9e646e1c4f50812e19b170f5644c22
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/sr.xpi#langpack-sr@thunderbird.mozilla.org.xpi : 325dedfa3ad04a310c1872e4ac55c447002cb71b2ac362a042482708386e1c47
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/sv-SE.xpi#langpack-sv-SE@thunderbird.mozilla.org.xpi : 37b51790347a08f0d6027db51e0376c2bb3e179895b27f00e4312a1adb6efcc8
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/th.xpi#langpack-th@thunderbird.mozilla.org.xpi : f97095bfc9a56d18e2191f2948b37f45ab186355d5ebcca09559a70855769a14
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/tr.xpi#langpack-tr@thunderbird.mozilla.org.xpi : a06f0d686129cb877d9548e9d4d52bd3f85370dfcaa4824347ce32e92bf385b8
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/uk.xpi#langpack-uk@thunderbird.mozilla.org.xpi : e0f82ad5fa9ad74e779d077306c718e633ca6994306818dd5340a90cfef0302a
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/uz.xpi#langpack-uz@thunderbird.mozilla.org.xpi : 680606e798e0c2e12c0657f10a7fd16d135bb776a9ac8cc331012383847b9cb0
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/vi.xpi#langpack-vi@thunderbird.mozilla.org.xpi : 043fb3241030cab30823720899fe3df2ccab00580c78d27c0b8be6bc2aa58853
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/zh-CN.xpi#langpack-zh-CN@thunderbird.mozilla.org.xpi : 64ec65f6cdf312626362a25920b4ea415a60484b17229316b64ec596fa96b434
-    - https://ftp.mozilla.org/pub/thunderbird/releases/153.0.3/linux-x86_64/xpi/zh-TW.xpi#langpack-zh-TW@thunderbird.mozilla.org.xpi : 2133ce85e3d281d01b250153565b42c0ecd6cba1028f4b17e24d1f786d9a3da6
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/af.xpi#langpack-af@thunderbird.mozilla.org.xpi : 9804fa9c9a972480a14d922c8ed59aea856ef2e99644794046315960b471d167
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/ar.xpi#langpack-ar@thunderbird.mozilla.org.xpi : 8dddfddb094c91046cec87d8775c064ee8f78579318d4ef48c16264a287d8ea1
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/ast.xpi#langpack-ast@thunderbird.mozilla.org.xpi : dd035b61b835dcf5867d1cf6afac874faf31509e547e415352b59004a8f2348e
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/be.xpi#langpack-be@thunderbird.mozilla.org.xpi : 63bfae476fa002c9c09421ab103ecdb730c36b19c46fd37c55a4763af4ab07db
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/bg.xpi#langpack-bg@thunderbird.mozilla.org.xpi : 3b9e3d577813671214ca3a2d629f14cb2ec03784476c236dd747cee253b2f5d7
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/br.xpi#langpack-br@thunderbird.mozilla.org.xpi : 457675e5f4de6451974e0614c1cfc91a4ee6ce0ae563e5cd01be2e41a2dc9926
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/ca.xpi#langpack-ca@thunderbird.mozilla.org.xpi : b1857a5a8aa1525fdc64a43e6e8f6345b52e02efad40160020e4df98644db2e7
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/cak.xpi#langpack-cak@thunderbird.mozilla.org.xpi : 91ea536a485958eb23fd53ebd473d8370fe6c580e4eaa019053fb0b7f8f272fb
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/cs.xpi#langpack-cs@thunderbird.mozilla.org.xpi : 7ca54565833558389881d7ad47edaf2b45e09e077f120da7e57c91ae006b8c83
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/cy.xpi#langpack-cy@thunderbird.mozilla.org.xpi : a1d357b24bc2752f59b8ef3d9f2251b70fd1325cda4c74c79fae7b8abc35997e
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/da.xpi#langpack-da@thunderbird.mozilla.org.xpi : fec67435cc232c56d21cd7fb82f2beda3fdb4c6af9023737e77063742ca9fb1b
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/de.xpi#langpack-de@thunderbird.mozilla.org.xpi : 1828044edd14a4ae7b39e42e0d26e7c7eedb6fc57146a83cba2895eb359a0bef
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/dsb.xpi#langpack-dsb@thunderbird.mozilla.org.xpi : 9885b1d1630b090564d3c804b2d3d512ede72464e99cc4d01f9227893e4dc7d0
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/el.xpi#langpack-el@thunderbird.mozilla.org.xpi : 57a57eaf186e5b686487f0230da053dda3561da560408812fb9c0af966aefdef
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/en-CA.xpi#langpack-en-CA@thunderbird.mozilla.org.xpi : 416ba93007d34732cacef625709ac8b316216cae0911949510ace44e7e716f49
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/en-GB.xpi#langpack-en-GB@thunderbird.mozilla.org.xpi : e05944c8986051268b3d06af265bcc6a98613180ca7c734c361570429aee7f7e
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/en-US.xpi#langpack-en-US@thunderbird.mozilla.org.xpi : 06565bf940198bb26da176f70fcf3eefca0589f6836c2df4130bc98c3597aa0c
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/es-AR.xpi#langpack-es-AR@thunderbird.mozilla.org.xpi : 0be551df82938f4b49f742ecb6817c7296b5699abd1858a0650ee5d71efbee02
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/es-ES.xpi#langpack-es-ES@thunderbird.mozilla.org.xpi : ca5c70a1bb5ce81506c04a2cb14319afdd7a7e60ad81d815d7bb451983bc8f13
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/es-MX.xpi#langpack-es-MX@thunderbird.mozilla.org.xpi : 09a278aa72320e202dc028d8741ecb40ed7179463b2304712245718a02e95e59
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/et.xpi#langpack-et@thunderbird.mozilla.org.xpi : e735635755aed9b2c36909be49c7c8e859637c7c6427773d1ef24c700429d23f
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/eu.xpi#langpack-eu@thunderbird.mozilla.org.xpi : c1c41df164b219f7ebe42768f61c9456697fdf3ac1eb704b3c40bcacac1817de
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/fi.xpi#langpack-fi@thunderbird.mozilla.org.xpi : c902e110201e3c582aaca52c3affb30080236b1a24c3c2c002b142996cecfb64
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/fr.xpi#langpack-fr@thunderbird.mozilla.org.xpi : 543abe9b97554df13ecfac2d82bee95df6d7a857710710d820d3f30dda2a9acf
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/fy-NL.xpi#langpack-fy-NL@thunderbird.mozilla.org.xpi : bc038304a844ade98dfd317880556497fb32d5b6aca9cbdee6e1c3b74a8154c4
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/ga-IE.xpi#langpack-ga-IE@thunderbird.mozilla.org.xpi : 5aac794f0129432c63521b8fae461228ee4763d00d6de6905fa9f632ecceefc6
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/gd.xpi#langpack-gd@thunderbird.mozilla.org.xpi : 69a4a9cbfc4c3b3d081f0b3745454d88fb2b953f3ebd177d41a5a87f3466a4bf
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/gl.xpi#langpack-gl@thunderbird.mozilla.org.xpi : 4c4228b907f549e294346992238ebdc38856ac8734e6bc3f008c2aad3451bebd
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/he.xpi#langpack-he@thunderbird.mozilla.org.xpi : 2eafb99541cfd163ba1cae8b84651339f2cb329ca4be72e7ed1b4ac631735e9c
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/hr.xpi#langpack-hr@thunderbird.mozilla.org.xpi : 25d55555b6d8e6a852506bafdd41a15fce47d66de101d8f2c2a0f1d78a1a0488
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/hsb.xpi#langpack-hsb@thunderbird.mozilla.org.xpi : e29ea5fee9eb82f80c31e1dc12afe7e9041d6cfd844a487507b8d8e94b813ea9
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/hu.xpi#langpack-hu@thunderbird.mozilla.org.xpi : 566ec1bd0be862b4bfe7e3dbf8546310d907a0a392cdd73da86efd4b7b22736e
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/hy-AM.xpi#langpack-hy-AM@thunderbird.mozilla.org.xpi : d0bc35ee0cddfd214754b602efd1264f66264efb426b77991aed8b2fe99c2652
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/id.xpi#langpack-id@thunderbird.mozilla.org.xpi : 867470ad47671e98c28f0da5ef3be306d0e3e785598c97b0912df1e2dfadbe4f
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/is.xpi#langpack-is@thunderbird.mozilla.org.xpi : 46aa9b18836d98bfe6833bcc45d9b75cc65ebfff428d915d4538147ac3c2a40a
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/it.xpi#langpack-it@thunderbird.mozilla.org.xpi : ef694f755fb98352abb417c01d5e6e6ad9a16dcee99b2afd7c4862a2e475366e
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/ja.xpi#langpack-ja@thunderbird.mozilla.org.xpi : e3c7a92543783d10aab1d03fe4fc08684eadc230eb4701d1d76f71524bf680eb
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/ka.xpi#langpack-ka@thunderbird.mozilla.org.xpi : da54f271e3b91acd7c080d6da64a2b899a41044351df9d00680ff5683df1b4ec
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/kab.xpi#langpack-kab@thunderbird.mozilla.org.xpi : 8bf29c17b51f65848c994a738a78d6884126b3526e2ff0b4862b1d3b3a28617b
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/kk.xpi#langpack-kk@thunderbird.mozilla.org.xpi : 00f7f39509e79dc7094e683c4e3281cba2c39b7024faffba0e67535616687eb4
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/ko.xpi#langpack-ko@thunderbird.mozilla.org.xpi : 8eb75e79cb7986562340325f340a5f0e3dcca53be1bc9c214def381006042cc4
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/lt.xpi#langpack-lt@thunderbird.mozilla.org.xpi : 3c9d623c3125b6fde5a47306147f59bc90d4caf0d8dbf14bd979afded04efb1e
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/lv.xpi#langpack-lv@thunderbird.mozilla.org.xpi : 3d4b67c6be010f7448c398da283c49eff4726ae92293673cfe0048d4f05d947f
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/ms.xpi#langpack-ms@thunderbird.mozilla.org.xpi : b3e1b3ba9deca0006abbb84ec19eed11d4cffe46528147071af309d655e1089d
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/nb-NO.xpi#langpack-nb-NO@thunderbird.mozilla.org.xpi : e59172cdf3a2cd0d9bba74cc8d551ee74d9f21757695a0a8215232cd46a3bcd7
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/nl.xpi#langpack-nl@thunderbird.mozilla.org.xpi : f824356c6815be8f21d929a7281f0740810a1a80462a79a4b9e6fe8465a382fd
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/nn-NO.xpi#langpack-nn-NO@thunderbird.mozilla.org.xpi : 15dd260d82bc01099cbf05a956acd3951173551f4922de295274e859a32ea8a5
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/pa-IN.xpi#langpack-pa-IN@thunderbird.mozilla.org.xpi : 6d5d63115dbbadc2418e8ebd4dfddb4889fa89120abfb2a37e157af43009131e
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/pl.xpi#langpack-pl@thunderbird.mozilla.org.xpi : ff1429ea3c0e10dbcf1faf0bb437c4cdab1d709ec6452b77c4129a72e6a28453
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/pt-BR.xpi#langpack-pt-BR@thunderbird.mozilla.org.xpi : 25e33d2226187d17a47d5dc282ce1b65c2b120fcc82acbbf5b6cddb74dc6aebe
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/pt-PT.xpi#langpack-pt-PT@thunderbird.mozilla.org.xpi : fefaae20706bbb1ec1aa3eef057353bb4d2a9c048102ff758b562a64a8e6e203
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/rm.xpi#langpack-rm@thunderbird.mozilla.org.xpi : 267904cc558369cec0bcd58a07136ab535a6d08b93553f02e57825e7853602e7
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/ro.xpi#langpack-ro@thunderbird.mozilla.org.xpi : d64060be7bf2ceb0cead8709d0a864b79f2aa3a2bc4caed92ee19a4ce5252644
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/ru.xpi#langpack-ru@thunderbird.mozilla.org.xpi : 6aded3c680998629e1a8f2422e8665b64e23afa38533a7bda2fba84e985061c1
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/sk.xpi#langpack-sk@thunderbird.mozilla.org.xpi : 8776d40ad5a66d762e3e89f3e8c0ac8b42b2ffd626245e5d38dbc26c3b8df08b
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/sl.xpi#langpack-sl@thunderbird.mozilla.org.xpi : 1ddd1aad5ee2f6a08c1f0673c07c57893155e8c668ff1b2a1d2e50b50e56d340
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/sq.xpi#langpack-sq@thunderbird.mozilla.org.xpi : 64961a1fe8c6867656c3bce69e843513234b1af5731b39278dd1ec647738cf7f
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/sr.xpi#langpack-sr@thunderbird.mozilla.org.xpi : dbf14bccf234c7d66771bf89c0000b0faefb1defe4d777c8ed668fbc79cd6aa5
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/sv-SE.xpi#langpack-sv-SE@thunderbird.mozilla.org.xpi : f429a8f69de0fe6198b1f0f26344876461cf1efb03b54553808569ce0ee54637
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/th.xpi#langpack-th@thunderbird.mozilla.org.xpi : ea8433e393b21594076a8f2c1e00641149622e1ee9b7e26b9857fc1eabc03160
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/tr.xpi#langpack-tr@thunderbird.mozilla.org.xpi : 7a4577d64506d9762d8510ebf2fbc8a253ac8cd6a35a1f23d5198d686db2abdb
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/uk.xpi#langpack-uk@thunderbird.mozilla.org.xpi : ed225de19fa7c8b6c3a3401f8c05d4356eff25e81dfb79efacf1198e59c825c2
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/uz.xpi#langpack-uz@thunderbird.mozilla.org.xpi : 5302459515423d29791b6216955a180e943ad6e152e66be30e7357f371065a18
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/vi.xpi#langpack-vi@thunderbird.mozilla.org.xpi : 40c8593975ed2b8e0b2054593b363cc13a7ebc16050456eacb9fc6d60e5349cd
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/zh-CN.xpi#langpack-zh-CN@thunderbird.mozilla.org.xpi : e9d7e98b91a355716b0041571b2d830c72b1ab3f0df04ffd229156e1e7162713
+    - https://ftp.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/xpi/zh-TW.xpi#langpack-zh-TW@thunderbird.mozilla.org.xpi : 7fdb76f6c1c407285d86f7c9cf4775c68a9bea98783d713cd46e482b8217bc07
 ##@@END_UPSTREAMS
 summary    : Thunderbird Email Client - langpacks
 description: |
@@ -84,4 +84,4 @@ description: |
 license    : MPL-2.0
 extract    : false
 install    : |
-    install -Dm00644 $sources/*.xpi -t $installdir/%libdir%/thunderbird/langpacks
+    %install_file ${sources}/*.xpi -t ${installdir}/%libdir%/thunderbird/langpacks

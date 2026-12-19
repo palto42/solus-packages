@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : python-pyqt6-sip
-version    : 13.12.0
-release    : 26
+version    : 13.13.1
+release    : 29
 source     :
-    - https://pypi.debian.net/PyQt6-sip/pyqt6_sip-13.12.0.tar.gz : a7ad45c1e3cec3a2473d37ea9870b6c3baeccc560298623c8eb59265714c06e2
+    - https://pypi.debian.net/PyQt6-sip/pyqt6_sip-13.13.1.tar.gz : 83c3c9cb93b6c631af7048084fb0f234b610a01edbf9b2b44c4ee4bda4197efe
 license    : GPL-3.0-or-later
 component  : programming.python
 homepage   : https://pypi.org/project/PyQt6-sip/

@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : libksieve
-version    : 26.04.3
-release    : 99
+version    : 26.08.3
+release    : 103
 source     :
-    - https://download.kde.org/stable/release-service/26.04.3/src/libksieve-26.04.3.tar.xz : b49b46fbb43c8a4b7c4e9a383389ad93719194140e7d910d25f2165f66b91ad9
+    - https://download.kde.org/stable/release-service/26.08.3/src/libksieve-26.08.3.tar.xz : c83f0b8b91057d10dd54b81e81b081a5bea860730d47a4233246edd6ad73dfb2
 homepage   : https://kde.org/
 license    :
     - BSD-3-Clause
@@ -17,19 +17,20 @@ summary    : Sieve Script Library
 description: |
     Sieve Script Library.
 builddeps  :
+    - pkgconfig(Qt6TextToSpeech)
     - pkgconfig(Qt6WebEngineCore)
     - pkgconfig(libsasl2)
     - kf6-karchive-devel
     - kf6-kdoctools-devel
     - kf6-kiconthemes-devel
     - kf6-kio-devel
+    - kf6-kmime-devel
     - kf6-knewstuff-devel
     - kf6-sonnet-devel
     - kf6-syntax-highlighting-devel
     - kidentitymanagement-devel
     - kimap-devel
     - kmailtransport-devel
-    - kmime-devel
     - ktextaddons-devel
     - libkdepim-devel
     - pimcommon-devel

@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : python-sip
-version    : 6.16.0
-release    : 52
+version    : 6.17.3
+release    : 55
 source     :
-    - https://pypi.debian.net/sip/sip-6.16.0.tar.gz : 22dcb9d02347a3af22a2cba41730c9467f1f781362e97c5eea4ec75c4b7e4ffe
+    - https://pypi.debian.net/sip/sip-6.17.3.tar.gz : e3b5c2d1429a96f2e1fc25b69d4ceb232bc8b7f2395e864c904cec28905642b5
 homepage   : https://www.riverbankcomputing.com/software/sip
 license    : GPL-3.0-or-later
 component  : programming.python

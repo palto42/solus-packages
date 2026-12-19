@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : bluedevil
-version    : 6.7.4
-release    : 144
+version    : 6.8.4
+release    : 152
 source     :
-    - https://download.kde.org/stable/plasma/6.7.4/bluedevil-6.7.4.tar.xz : 8a3bb7d3005b0a01af171bdb41bececd5848de75c4a4d68d399a49c517791652
+    - https://download.kde.org/stable/plasma/6.8.4/bluedevil-6.8.4.tar.xz : f8c62e6cb25c35b6b0fafb9bd555347742d9966b570ffd7cfe2c15f57280b967
 homepage   : https://www.kde.org/workspaces/plasmadesktop/
 license    :
     - CC0-1.0

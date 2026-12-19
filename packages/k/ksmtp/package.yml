@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : ksmtp
-version    : 26.04.3
-release    : 94
+version    : 26.08.3
+release    : 97
 source     :
-    - https://download.kde.org/stable/release-service/26.04.3/src/ksmtp-26.04.3.tar.xz : 6e1bcb1094b38f536c89e7c1005a493c267b2402f3a4f456181769bf2f300992
+    - https://download.kde.org/stable/release-service/26.08.3/src/ksmtp-26.08.3.tar.xz : 91b0ea13523c314a628d3dd8d4d22598f3ec1de0daa68ce79ae7324afd26e8d5
 homepage   : https://kde.org/
 license    :
     - BSD-3-Clause

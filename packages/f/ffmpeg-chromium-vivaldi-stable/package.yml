@@ -1,14 +1,16 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : ffmpeg-chromium-vivaldi-stable
-version    : '150'
-release    : 28
+version    : '156'
+release    : 31
 source     :
-    - git|https://chromium.googlesource.com/chromium/third_party/ffmpeg.git : ad41607c61898cf7150e0fb20fe4bbabd44922a3
+    - git|https://chromium.googlesource.com/chromium/third_party/ffmpeg.git : 9db86ce5b5b454dfc96c435f9f0723012980c37f
 homepage   : https://chromium.googlesource.com/chromium/third_party/ffmpeg
 license    :
     - BSD-3-Clause
-    - LGPL-3.0-or-later
+    - GPL-2.0-or-later
     - GPL-3.0-or-later
+    - LGPL-2.1-or-later
+    - LGPL-3.0-or-later
 component  : multimedia.codecs
 summary    : Chromium's ffmpeg for vivaldi-stable.
 description: |
@@ -42,7 +44,6 @@ setup      : |
                 --disable-iconv \
                 --disable-network \
                 --disable-optimizations \
-                --disable-libcelt \
                 --enable-avcodec \
                 --enable-avformat \
                 --enable-avutil \

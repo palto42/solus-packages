@@ -28,6 +28,7 @@
             <Path fileType="data">/usr/share/applications/io.openrct2.openrct2.desktop</Path>
             <Path fileType="data">/usr/share/applications/io.openrct2.savegame.desktop</Path>
             <Path fileType="data">/usr/share/applications/io.openrct2.scenario.desktop</Path>
+            <Path fileType="data">/usr/share/applications/io.openrct2.trackdesign.desktop</Path>
             <Path fileType="data">/usr/share/applications/io.openrct2.uri.desktop</Path>
             <Path fileType="doc">/usr/share/doc/openrct2/PRIVACY.md</Path>
             <Path fileType="doc">/usr/share/doc/openrct2/changelog.txt</Path>
@@ -64,6 +65,7 @@
             <Path fileType="data">/usr/share/openrct2/language/fi-FI.txt</Path>
             <Path fileType="data">/usr/share/openrct2/language/fr-CA.txt</Path>
             <Path fileType="data">/usr/share/openrct2/language/fr-FR.txt</Path>
+            <Path fileType="data">/usr/share/openrct2/language/ga-IE.txt</Path>
             <Path fileType="data">/usr/share/openrct2/language/gl-ES.txt</Path>
             <Path fileType="data">/usr/share/openrct2/language/hu-HU.txt</Path>
             <Path fileType="data">/usr/share/openrct2/language/it-IT.txt</Path>
@@ -173,6 +175,7 @@
             <Path fileType="data">/usr/share/openrct2/object/official/scenery_wall/official.scenery_wall.support_structure_half.parkobj</Path>
             <Path fileType="data">/usr/share/openrct2/object/official/station/openrct2.station.noentrance.parkobj</Path>
             <Path fileType="data">/usr/share/openrct2/object/official/station/openrct2.station.noplatformnoentrance.parkobj</Path>
+            <Path fileType="data">/usr/share/openrct2/object/official/terrain_edge/official.terrain_edge.stucco.parkobj</Path>
             <Path fileType="data">/usr/share/openrct2/object/official/terrain_edge/official.terrain_edge.void.parkobj</Path>
             <Path fileType="data">/usr/share/openrct2/object/official/terrain_edge/rct1beta.terrain_edge.brick.parkobj</Path>
             <Path fileType="data">/usr/share/openrct2/object/official/terrain_edge/rct1beta.terrain_edge.rock.parkobj</Path>
@@ -1219,13 +1222,11 @@
             <Path fileType="data">/usr/share/openrct2/object/rct2/terrain_edge/rct2.terrain_edge.wood_black.parkobj</Path>
             <Path fileType="data">/usr/share/openrct2/object/rct2/terrain_edge/rct2.terrain_edge.wood_red.parkobj</Path>
             <Path fileType="data">/usr/share/openrct2/object/rct2/terrain_surface/rct2.terrain_surface.chequerboard.json</Path>
+            <Path fileType="data">/usr/share/openrct2/object/rct2/terrain_surface/rct2.terrain_surface.designer_grid.parkobj</Path>
             <Path fileType="data">/usr/share/openrct2/object/rct2/terrain_surface/rct2.terrain_surface.dirt.json</Path>
             <Path fileType="data">/usr/share/openrct2/object/rct2/terrain_surface/rct2.terrain_surface.grass.json</Path>
             <Path fileType="data">/usr/share/openrct2/object/rct2/terrain_surface/rct2.terrain_surface.grass_clumps.json</Path>
-            <Path fileType="data">/usr/share/openrct2/object/rct2/terrain_surface/rct2.terrain_surface.grid_green.json</Path>
-            <Path fileType="data">/usr/share/openrct2/object/rct2/terrain_surface/rct2.terrain_surface.grid_purple.json</Path>
-            <Path fileType="data">/usr/share/openrct2/object/rct2/terrain_surface/rct2.terrain_surface.grid_red.json</Path>
-            <Path fileType="data">/usr/share/openrct2/object/rct2/terrain_surface/rct2.terrain_surface.grid_yellow.json</Path>
+            <Path fileType="data">/usr/share/openrct2/object/rct2/terrain_surface/rct2.terrain_surface.grid.parkobj</Path>
             <Path fileType="data">/usr/share/openrct2/object/rct2/terrain_surface/rct2.terrain_surface.ice.json</Path>
             <Path fileType="data">/usr/share/openrct2/object/rct2/terrain_surface/rct2.terrain_surface.martian.json</Path>
             <Path fileType="data">/usr/share/openrct2/object/rct2/terrain_surface/rct2.terrain_surface.rock.json</Path>
@@ -2616,6 +2617,7 @@
             <Path fileType="data">/usr/share/openrct2/scenario_patches/143e51a.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/14ad956.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/14b1d20.parkpatch</Path>
+            <Path fileType="data">/usr/share/openrct2/scenario_patches/1552df5.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/17f0c69.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/1be4b0b.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/1c3ea45.parkpatch</Path>
@@ -2623,10 +2625,12 @@
             <Path fileType="data">/usr/share/openrct2/scenario_patches/229cf57.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/2594e15.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/2696a05.parkpatch</Path>
+            <Path fileType="data">/usr/share/openrct2/scenario_patches/26c34bf.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/287e87d.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/2980c28.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/2bf0b3c.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/2ca68df.parkpatch</Path>
+            <Path fileType="data">/usr/share/openrct2/scenario_patches/2d9e003.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/32716c0.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/32cce5d.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/33bac63.parkpatch</Path>
@@ -2635,26 +2639,36 @@
             <Path fileType="data">/usr/share/openrct2/scenario_patches/3781719.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/37d31a4.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/3a2ca59.parkpatch</Path>
+            <Path fileType="data">/usr/share/openrct2/scenario_patches/3b57761.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/3c799b8.parkpatch</Path>
+            <Path fileType="data">/usr/share/openrct2/scenario_patches/3fbb7ad.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/3ff5604.parkpatch</Path>
+            <Path fileType="data">/usr/share/openrct2/scenario_patches/40b6a6f.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/41c7297.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/43b5d61.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/47e5512.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/4a762ae.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/4b1cc0e.parkpatch</Path>
+            <Path fileType="data">/usr/share/openrct2/scenario_patches/4c1d07a.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/4ec6b38.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/5112db4.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/5429ba0.parkpatch</Path>
+            <Path fileType="data">/usr/share/openrct2/scenario_patches/5973a6a.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/59aea26.parkpatch</Path>
+            <Path fileType="data">/usr/share/openrct2/scenario_patches/59ed89f.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/5c95a4e.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/608cd8a.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/60cf30e.parkpatch</Path>
+            <Path fileType="data">/usr/share/openrct2/scenario_patches/61f5247.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/6226822.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/6633d17.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/66ab5d1.parkpatch</Path>
+            <Path fileType="data">/usr/share/openrct2/scenario_patches/678615f.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/68a69f3.parkpatch</Path>
+            <Path fileType="data">/usr/share/openrct2/scenario_patches/6c4dac2.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/6ce84b8.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/70ce3e1.parkpatch</Path>
+            <Path fileType="data">/usr/share/openrct2/scenario_patches/725a16e.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/72b0ef7.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/72cf3d2.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/73d0921.parkpatch</Path>
@@ -2671,21 +2685,30 @@
             <Path fileType="data">/usr/share/openrct2/scenario_patches/82c619d.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/835ec8b.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/83bd798.parkpatch</Path>
+            <Path fileType="data">/usr/share/openrct2/scenario_patches/84aeb88.parkpatch</Path>
+            <Path fileType="data">/usr/share/openrct2/scenario_patches/879ab35.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/8965a5c.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/8cd8484.parkpatch</Path>
+            <Path fileType="data">/usr/share/openrct2/scenario_patches/8e25db4.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/8efd5c6.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/92f4b50.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/9401f88.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/9c8b7cf.parkpatch</Path>
+            <Path fileType="data">/usr/share/openrct2/scenario_patches/a033e48.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/a04b536.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/a0b4362.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/a8a2299.parkpatch</Path>
+            <Path fileType="data">/usr/share/openrct2/scenario_patches/aa5c0d7.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/aaad3e7.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/adffe2f.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/aead175.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/b080197.parkpatch</Path>
+            <Path fileType="data">/usr/share/openrct2/scenario_patches/b19b23b.parkpatch</Path>
+            <Path fileType="data">/usr/share/openrct2/scenario_patches/b20304c.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/b20bd80.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/b2cebe1.parkpatch</Path>
+            <Path fileType="data">/usr/share/openrct2/scenario_patches/b2eed35.parkpatch</Path>
+            <Path fileType="data">/usr/share/openrct2/scenario_patches/b362976.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/b43b07e.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/b4728d2.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/b8b572d.parkpatch</Path>
@@ -2702,8 +2725,10 @@
             <Path fileType="data">/usr/share/openrct2/scenario_patches/d18eca1.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/d4307c3.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/d48bbfe.parkpatch</Path>
+            <Path fileType="data">/usr/share/openrct2/scenario_patches/dab0347.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/db352d3.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/e57112f.parkpatch</Path>
+            <Path fileType="data">/usr/share/openrct2/scenario_patches/e58a7e6.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/e72d720.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/e93677f.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/eabcb3d.parkpatch</Path>
@@ -2714,6 +2739,7 @@
             <Path fileType="data">/usr/share/openrct2/scenario_patches/f9762d2.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/fcc15f9.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/fd4c6ee.parkpatch</Path>
+            <Path fileType="data">/usr/share/openrct2/scenario_patches/fe61281.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/ff52987.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/ffce0f2.parkpatch</Path>
             <Path fileType="data">/usr/share/openrct2/scenario_patches/scenario_to_hash</Path>
@@ -2736,9 +2762,9 @@
         </Files>
     </Package>
     <History>
-        <Update release="70">
-            <Date>2026-07-05</Date>
-            <Version>0.5.3</Version>
+        <Update release="75">
+            <Date>2026-12-06</Date>
+            <Version>0.5.8</Version>
             <Comment>Packaging update</Comment>
             <Name>David Harder</Name>
             <Email>david@davidjharder.ca</Email>

@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
+name       : thorvg
+version    : 1.1.4
+release    : 2
+source     :
+    - https://github.com/thorvg/thorvg/archive/refs/tags/v1.1.4.tar.gz : efd8162187992d2ab33851a6da1668f05e2b5e725b307b344d2c1bdff44d7b0d
+homepage   : https://www.thorvg.org
+license    : MIT
+component  : programming.library
+summary    : A production-ready C++ vector graphics engine supporting SVG and Lottie formats.
+description: |
+    Thor Vector Graphics (ThorVG) is a production-ready, lightweight vector graphics engine for interactive apps and creative tools across embedded systems, desktop apps, and the web.
+builddeps  :
+    - pkgconfig(libjpeg)
+    - pkgconfig(libpng)
+    - pkgconfig(libwebp)
+setup      : |
+    %meson_configure -Dbindings=capi -Dextra="opengl_es, openmp" -Dengines="cpu, gl" -Dloaders="all"
+build      : |
+    %meson_build
+install    : |
+    %meson_install
+    %install_license LICENSE

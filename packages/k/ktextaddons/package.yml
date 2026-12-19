@@ -1,14 +1,15 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : ktextaddons
-version    : 2.1.1
-release    : 11
+version    : 2.3.0
+release    : 13
 source     :
-    - https://download.kde.org/stable/ktextaddons/ktextaddons-2.1.1.tar.xz : 7ce5961b7a82ad50e4ff2b4386d764cd29d308600ebbb5fd76e2492d31e0f5f0
+    - https://download.kde.org/stable/ktextaddons/ktextaddons-2.3.0.tar.xz : dba60c5872e6b3197b4e3427ca952e9af7d0717ff6503ac52c2a7562ff62bc34
 license    :
     - BSD-3-Clause
     - CC0-1.0
     - CC-BY-SA-4.0
     - GPL-2.0-or-later
+    - LGPL-2.0-only
     - LGPL-2.0-or-later
     - LGPL-2.1-or-later
     - MIT

@@ -20,11 +20,10 @@
 </Description>
         <PartOf>kernel.drivers</PartOf>
         <RuntimeDependencies>
-            <Dependency releaseFrom="315">vhba-module-common</Dependency>
+            <Dependency releaseFrom="343">vhba-module-common</Dependency>
         </RuntimeDependencies>
         <Files>
-            <Path fileType="data">/lib64/modules/6.18.44-302.lts/extra/drivers/misc/vhba.ko.zst</Path>
-            <Path fileType="library">/usr/lib64/modules/6.18.44-302.lts/extra/drivers/misc/vhba.ko.zst</Path>
+            <Path fileType="library">/usr/lib64/modules/6.18.68-329.lts/extra/drivers/misc/vhba.ko.zst</Path>
         </Files>
     </Package>
     <Package>
@@ -35,6 +34,7 @@
         <Files>
             <Path fileType="library">/usr/lib64/modules-load.d/vhba-module.conf</Path>
             <Path fileType="library">/usr/lib64/udev/rules.d/60-vhba-module.rules</Path>
+            <Path fileType="data">/usr/share/licenses/vhba-module/COPYING</Path>
         </Files>
     </Package>
     <Package>
@@ -44,16 +44,15 @@
 </Description>
         <PartOf>kernel.drivers</PartOf>
         <RuntimeDependencies>
-            <Dependency releaseFrom="315">vhba-module-common</Dependency>
+            <Dependency releaseFrom="343">vhba-module-common</Dependency>
         </RuntimeDependencies>
         <Files>
-            <Path fileType="data">/lib64/modules/7.1.8-352.current/extra/drivers/misc/vhba.ko.zst</Path>
-            <Path fileType="library">/usr/lib64/modules/7.1.8-352.current/extra/drivers/misc/vhba.ko.zst</Path>
+            <Path fileType="library">/usr/lib64/modules/7.3.9-380.current/extra/drivers/misc/vhba.ko.zst</Path>
         </Files>
     </Package>
     <History>
-        <Update release="315">
-            <Date>2026-08-10</Date>
+        <Update release="343">
+            <Date>2026-12-15</Date>
             <Version>20260313</Version>
             <Comment>Packaging update</Comment>
             <Name>Troy Harvey</Name>

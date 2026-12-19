@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : print-manager
-version    : 6.7.4
-release    : 130
+version    : 6.8.4
+release    : 138
 source     :
-    - https://download.kde.org/stable/plasma/6.7.4/print-manager-6.7.4.tar.xz : 4bce095c6dc9607b20551b0ea5c5ebcb56a49510ee0c02d344572604d7416868
+    - https://download.kde.org/stable/plasma/6.8.4/print-manager-6.8.4.tar.xz : f739ec4991c4caf69f38fffb6ea531ad46ec6244846d34b68db358c717f197d6
 homepage   : https://kde.org/
 license    :
     - BSD-3-Clause

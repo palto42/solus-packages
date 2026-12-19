@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : krdp
-version    : 6.7.4
-release    : 45
+version    : 6.8.4
+release    : 53
 source     :
-    - https://download.kde.org/stable/plasma/6.7.4/krdp-6.7.4.tar.xz : dd952892bfafd06281fd9fd239fb5f3b5807f3f346be456554061183881abf8b
+    - https://download.kde.org/stable/plasma/6.8.4/krdp-6.8.4.tar.xz : bbfe6ed90ebb405d5a0d46e01b4cbd198af9c286dfc98b3b93c97ba2982bfd47
 homepage   : https://www.kde.org/workspaces/plasmadesktop/
 license    :
     - BSD-2-Clause
@@ -20,8 +20,6 @@ description: |
 builddeps  :
     - pkgconfig(Qt6Qml)
     - pkgconfig(Qt6WaylandClient)
-    - pkgconfig(freerdp3)
-    - pkgconfig(xkbcommon)
     - extra-cmake-modules
     - kf6-kcmutils-devel
     - kf6-kconfig-devel
@@ -32,6 +30,9 @@ builddeps  :
     - kf6-kstatusnotifieritem-devel
     - kirigami-addons-devel
     - kpipewire-devel
+    - pkgconfig(freerdp3)
+    - pkgconfig(libei-1.0)
+    - pkgconfig(xkbcommon)
     - plasma-wayland-protocols-devel
     - qt6-base-private-devel
     - qtkeychain-qt6-devel

@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kmag
-version    : 26.04.3
-release    : 95
+version    : 26.08.3
+release    : 98
 source     :
-    - https://download.kde.org/stable/release-service/26.04.3/src/kmag-26.04.3.tar.xz : 42a0245819c671f3ef23f80b1d75666045c9830bb287114fc73b3bd702d085ec
+    - https://download.kde.org/stable/release-service/26.08.3/src/kmag-26.08.3.tar.xz : cfd5b94d572e8f98385f5c0a9cf3ce639ce720ca27089ad12a0699d947d24a08
 homepage   : https://kde.org/applications/utilities/org.kde.kmag
 license    :
     - BSD-3-Clause

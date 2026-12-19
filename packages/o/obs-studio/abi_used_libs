@@ -44,9 +44,9 @@ libgobject-2.0.so.0
 libjansson.so.4
 libluajit-5.1.so.2
 libm.so.6
-libmbedcrypto.so.7
-libmbedtls.so.14
-libmbedx509.so.1
+libmbedcrypto.so.16
+libmbedtls.so.21
+libmbedx509.so.7
 libnspr4.so
 libnss3.so
 libnssutil3.so
@@ -73,7 +73,7 @@ libva.so.2
 libvpl.so.2
 libwayland-client.so.0
 libwayland-egl.so.1
-libx264.so.164
+libx264.so.165
 libxcb-composite.so.0
 libxcb-randr.so.0
 libxcb-shm.so.0

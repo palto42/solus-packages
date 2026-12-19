@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kf6-syndication
-version    : 6.28.0
-release    : 35
+version    : 6.33.0
+release    : 40
 source     :
-    - https://download.kde.org/stable/frameworks/6.28/syndication-6.28.0.tar.xz : 24db750155b69e3f858997cad0655a2f230f85d587c1063166113bc7690fd7b8
+    - https://download.kde.org/stable/frameworks/6.33/syndication-6.33.0.tar.xz : be3336238146f680d7d972735faff6b979ad9860a42e227dc7bd16591d4263f0
 homepage   : https://community.kde.org/Frameworks
 license    :
     - BSD-2-Clause

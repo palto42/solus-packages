@@ -36,10 +36,10 @@ if __name__ == "__main__":
     with open('package.yml') as f:
         lines = [line.rstrip() for line in f.readlines()]
 
-    release = int(lines[2].split(" ")[-1]) + 1
-    lines[1] = f"version    : '{version}'"
-    lines[2] = f"release    : {release}"
-    lines[5] = f"    - {url} : {sha}"
+    release = int(lines[3].split(" ")[-1]) + 1
+    lines[2] = f"version    : '{version}'"
+    lines[3] = f"release    : {release}"
+    lines[6] = f"    - {url} : {sha}"
 
     with open('package.yml', 'w') as f:
         f.truncate()

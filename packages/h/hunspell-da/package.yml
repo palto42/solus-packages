@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : hunspell-da
-version    : 2.9.086
-release    : 6
+version    : 2.9.162
+release    : 8
 source     :
-    - https://stavekontrolden.dk/dictionaries/da_DK/da_DK-2.9.086.oxt : 19cd158a1c163183a96681b6ba11f7d0e7b5da8940e792e9e6ad30336bd21421
+    - https://stavekontrolden.dk/dictionaries/da_DK/da_DK-2.9.162.oxt : f359c035346c861ddf59110599f95a4a1f1a2650c6ba4d5d0697ba3438baeb31
 homepage   : https://www.stavekontrolden.dk/
 license    :
     - GPL-2.0-or-later
@@ -15,6 +15,7 @@ summary    : Danish hunspell dictionary
 description: |
     Danish dictionary from Stavekontrolden / Danske ordbog til stavekontrol fra Stavekontrolden.
 setup      : |
-    unzip $sources/da_DK-$version.oxt
-install    : |
-    install -Dm00644 da_DK.{aff,dic} -t $installdir/usr/share/hunspell
+    unzip ${sources}/da_DK-$version.oxt
+install    : |-
+    %install_file da_DK.{aff,dic} -t ${installdir}/usr/share/hunspell
+    %install_license README_da_DK.txt

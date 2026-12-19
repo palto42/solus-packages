@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : plasma-activities-stats
-version    : 6.7.4
-release    : 51
+version    : 6.8.4
+release    : 56
 source     :
-    - https://download.kde.org/stable/plasma/6.7.4/plasma-activities-stats-6.7.4.tar.xz : 98b888372c7f74c60b02af6e1ca8b18fe8262748febf5e0480bd0ecc9e2bddef
+    - https://download.kde.org/stable/plasma/6.8.4/plasma-activities-stats-6.8.4.tar.xz : 3b5b8f8e2812bfb8144fcb4fc00a4180b24586760e8d58b619a9daf3a4bbb594
 homepage   : https://invent.kde.org/plasma/plasma-activities-stats
 license    :
     - CC0-1.0

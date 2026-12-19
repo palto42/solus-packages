@@ -50,6 +50,7 @@ libadwaita-1.so.0:adw_combo_row_set_model
 libadwaita-1.so.0:adw_combo_row_set_selected
 libadwaita-1.so.0:adw_dialog_close
 libadwaita-1.so.0:adw_dialog_force_close
+libadwaita-1.so.0:adw_dialog_get_content_width
 libadwaita-1.so.0:adw_dialog_get_default_widget
 libadwaita-1.so.0:adw_dialog_get_type
 libadwaita-1.so.0:adw_dialog_new
@@ -71,12 +72,14 @@ libadwaita-1.so.0:adw_overlay_split_view_get_type
 libadwaita-1.so.0:adw_overlay_split_view_set_show_sidebar
 libadwaita-1.so.0:adw_preferences_row_get_title
 libadwaita-1.so.0:adw_preferences_row_set_title
+libadwaita-1.so.0:adw_preferences_row_set_use_markup
 libadwaita-1.so.0:adw_spinner_new
 libadwaita-1.so.0:adw_status_page_new
 libadwaita-1.so.0:adw_status_page_set_child
 libadwaita-1.so.0:adw_status_page_set_description
 libadwaita-1.so.0:adw_status_page_set_icon_name
 libadwaita-1.so.0:adw_status_page_set_title
+libadwaita-1.so.0:adw_style_manager_get_accent_color_rgba
 libadwaita-1.so.0:adw_style_manager_get_default
 libadwaita-1.so.0:adw_style_manager_get_high_contrast
 libadwaita-1.so.0:adw_switch_row_get_active
@@ -87,6 +90,7 @@ libadwaita-1.so.0:adw_tab_bar_get_type
 libadwaita-1.so.0:adw_tab_bar_set_extra_drag_preload
 libadwaita-1.so.0:adw_tab_bar_set_inverted
 libadwaita-1.so.0:adw_tab_bar_setup_extra_drop_target
+libadwaita-1.so.0:adw_tab_overview_set_open
 libadwaita-1.so.0:adw_tab_page_get_child
 libadwaita-1.so.0:adw_tab_page_set_tooltip
 libadwaita-1.so.0:adw_tab_view_add_page
@@ -124,16 +128,21 @@ libc.so.6:__isoc23_sscanf
 libc.so.6:__isoc23_strtol
 libc.so.6:__libc_start_main
 libc.so.6:__stack_chk_fail
+libc.so.6:abort
 libc.so.6:bind_textdomain_codeset
 libc.so.6:bindtextdomain
 libc.so.6:chdir
 libc.so.6:close
+libc.so.6:closedir
 libc.so.6:dcgettext
 libc.so.6:dcngettext
+libc.so.6:dirfd
 libc.so.6:endgrent
 libc.so.6:endpwent
 libc.so.6:execl
 libc.so.6:exit
+libc.so.6:fdopendir
+libc.so.6:fstat64
 libc.so.6:fstatfs64
 libc.so.6:getegid
 libc.so.6:getenv
@@ -151,7 +160,9 @@ libc.so.6:memcpy
 libc.so.6:memmove
 libc.so.6:memrchr
 libc.so.6:open64
+libc.so.6:openat64
 libc.so.6:pathconf
+libc.so.6:readdir64
 libc.so.6:setgrent
 libc.so.6:setlocale
 libc.so.6:setpwent
@@ -169,6 +180,7 @@ libc.so.6:strstr
 libc.so.6:textdomain
 libc.so.6:time
 libc.so.6:umask
+libc.so.6:unlinkat
 libcairo.so.2:cairo_arc
 libcairo.so.2:cairo_stroke
 libcairo.so.2:cairo_translate
@@ -183,14 +195,11 @@ libcloudproviders.so.0:cloud_providers_collector_dup_singleton
 libcloudproviders.so.0:cloud_providers_collector_get_providers
 libcloudproviders.so.0:cloud_providers_provider_get_accounts
 libgdk_pixbuf-2.0.so.0:gdk_pixbuf_apply_embedded_orientation
-libgdk_pixbuf-2.0.so.0:gdk_pixbuf_flip
 libgdk_pixbuf-2.0.so.0:gdk_pixbuf_format_get_mime_types
 libgdk_pixbuf-2.0.so.0:gdk_pixbuf_get_formats
 libgdk_pixbuf-2.0.so.0:gdk_pixbuf_get_height
 libgdk_pixbuf-2.0.so.0:gdk_pixbuf_get_option
 libgdk_pixbuf-2.0.so.0:gdk_pixbuf_get_width
-libgdk_pixbuf-2.0.so.0:gdk_pixbuf_new_from_file
-libgdk_pixbuf-2.0.so.0:gdk_pixbuf_new_from_resource
 libgdk_pixbuf-2.0.so.0:gdk_pixbuf_new_from_stream
 libgdk_pixbuf-2.0.so.0:gdk_pixbuf_scale_simple
 libgdk_pixbuf-2.0.so.0:gdk_pixbuf_set_option
@@ -223,6 +232,7 @@ libgio-2.0.so.0:g_app_info_get_commandline
 libgio-2.0.so.0:g_app_info_get_default_for_type
 libgio-2.0.so.0:g_app_info_get_default_for_uri_scheme
 libgio-2.0.so.0:g_app_info_get_display_name
+libgio-2.0.so.0:g_app_info_get_executable
 libgio-2.0.so.0:g_app_info_get_fallback_for_type
 libgio-2.0.so.0:g_app_info_get_icon
 libgio-2.0.so.0:g_app_info_get_id
@@ -467,6 +477,7 @@ libgio-2.0.so.0:g_icon_hash
 libgio-2.0.so.0:g_icon_serialize
 libgio-2.0.so.0:g_icon_to_string
 libgio-2.0.so.0:g_initable_new
+libgio-2.0.so.0:g_io_error_from_errno
 libgio-2.0.so.0:g_io_error_quark
 libgio-2.0.so.0:g_io_extension_get_type
 libgio-2.0.so.0:g_io_extension_point_get_extensions
@@ -538,6 +549,7 @@ libgio-2.0.so.0:g_mount_unmount_with_operation_finish
 libgio-2.0.so.0:g_notification_add_button
 libgio-2.0.so.0:g_notification_new
 libgio-2.0.so.0:g_notification_set_body
+libgio-2.0.so.0:g_notification_set_category
 libgio-2.0.so.0:g_notification_set_default_action
 libgio-2.0.so.0:g_notification_set_icon
 libgio-2.0.so.0:g_notification_set_priority
@@ -578,6 +590,7 @@ libgio-2.0.so.0:g_simple_action_set_state
 libgio-2.0.so.0:g_static_resource_fini
 libgio-2.0.so.0:g_static_resource_get_resource
 libgio-2.0.so.0:g_static_resource_init
+libgio-2.0.so.0:g_task_get_cancellable
 libgio-2.0.so.0:g_task_get_task_data
 libgio-2.0.so.0:g_task_had_error
 libgio-2.0.so.0:g_task_new
@@ -589,6 +602,7 @@ libgio-2.0.so.0:g_task_return_error_if_cancelled
 libgio-2.0.so.0:g_task_return_pointer
 libgio-2.0.so.0:g_task_run_in_thread
 libgio-2.0.so.0:g_task_run_in_thread_sync
+libgio-2.0.so.0:g_task_set_priority
 libgio-2.0.so.0:g_task_set_task_data
 libgio-2.0.so.0:g_themed_icon_get_names
 libgio-2.0.so.0:g_themed_icon_get_type
@@ -623,7 +637,9 @@ libgio-2.0.so.0:g_volume_mount_finish
 libglib-2.0.so.0:g_array_append_vals
 libglib-2.0.so.0:g_array_free
 libglib-2.0.so.0:g_array_new
+libglib-2.0.so.0:g_array_set_clear_func
 libglib-2.0.so.0:g_array_sort
+libglib-2.0.so.0:g_array_unref
 libglib-2.0.so.0:g_ascii_strcasecmp
 libglib-2.0.so.0:g_ascii_strdown
 libglib-2.0.so.0:g_assertion_message
@@ -655,6 +671,7 @@ libglib-2.0.so.0:g_bytes_get_data
 libglib-2.0.so.0:g_bytes_unref
 libglib-2.0.so.0:g_chdir
 libglib-2.0.so.0:g_clear_error
+libglib-2.0.so.0:g_close
 libglib-2.0.so.0:g_cond_clear
 libglib-2.0.so.0:g_cond_init
 libglib-2.0.so.0:g_cond_signal
@@ -680,6 +697,7 @@ libglib-2.0.so.0:g_date_time_format_iso8601
 libglib-2.0.so.0:g_date_time_get_day_of_month
 libglib-2.0.so.0:g_date_time_get_month
 libglib-2.0.so.0:g_date_time_get_timezone
+libglib-2.0.so.0:g_date_time_get_timezone_abbreviation
 libglib-2.0.so.0:g_date_time_get_year
 libglib-2.0.so.0:g_date_time_new
 libglib-2.0.so.0:g_date_time_new_from_iso8601
@@ -854,6 +872,7 @@ libglib-2.0.so.0:g_quark_try_string
 libglib-2.0.so.0:g_queue_clear
 libglib-2.0.so.0:g_queue_clear_full
 libglib-2.0.so.0:g_queue_delete_link
+libglib-2.0.so.0:g_queue_find
 libglib-2.0.so.0:g_queue_foreach
 libglib-2.0.so.0:g_queue_free
 libglib-2.0.so.0:g_queue_free_full
@@ -863,10 +882,8 @@ libglib-2.0.so.0:g_queue_is_empty
 libglib-2.0.so.0:g_queue_new
 libglib-2.0.so.0:g_queue_peek_head
 libglib-2.0.so.0:g_queue_peek_head_link
-libglib-2.0.so.0:g_queue_peek_tail
 libglib-2.0.so.0:g_queue_peek_tail_link
 libglib-2.0.so.0:g_queue_pop_head
-libglib-2.0.so.0:g_queue_pop_tail
 libglib-2.0.so.0:g_queue_push_head
 libglib-2.0.so.0:g_queue_push_head_link
 libglib-2.0.so.0:g_queue_push_tail
@@ -964,6 +981,7 @@ libglib-2.0.so.0:g_timer_stop
 libglib-2.0.so.0:g_ucs4_to_utf8
 libglib-2.0.so.0:g_unichar_isspace
 libglib-2.0.so.0:g_unichar_toupper
+libglib-2.0.so.0:g_unix_signal_add
 libglib-2.0.so.0:g_unsetenv
 libglib-2.0.so.0:g_uri_escape_string
 libglib-2.0.so.0:g_uri_is_valid
@@ -984,7 +1002,6 @@ libglib-2.0.so.0:g_utf8_prev_char
 libglib-2.0.so.0:g_utf8_skip
 libglib-2.0.so.0:g_utf8_strdown
 libglib-2.0.so.0:g_utf8_strlen
-libglib-2.0.so.0:g_utf8_strncpy
 libglib-2.0.so.0:g_utf8_substring
 libglib-2.0.so.0:g_utf8_to_ucs4
 libglib-2.0.so.0:g_utf8_truncate_middle
@@ -1003,6 +1020,7 @@ libglib-2.0.so.0:g_variant_dict_lookup
 libglib-2.0.so.0:g_variant_equal
 libglib-2.0.so.0:g_variant_get
 libglib-2.0.so.0:g_variant_get_boolean
+libglib-2.0.so.0:g_variant_get_double
 libglib-2.0.so.0:g_variant_get_handle
 libglib-2.0.so.0:g_variant_get_int32
 libglib-2.0.so.0:g_variant_get_string
@@ -1035,7 +1053,10 @@ libglycin-2.so.0:gly_image_get_height
 libglycin-2.so.0:gly_image_get_mime_type
 libglycin-2.so.0:gly_image_get_specific_frame
 libglycin-2.so.0:gly_image_get_width
+libglycin-2.so.0:gly_loader_get_mime_types
 libglycin-2.so.0:gly_loader_load
+libglycin-2.so.0:gly_loader_load_async
+libglycin-2.so.0:gly_loader_load_finish
 libglycin-2.so.0:gly_loader_new
 libglycin-2.so.0:gly_loader_new_for_stream
 libglycin-gtk4-2.so.0:gly_gtk_frame_get_texture
@@ -1091,7 +1112,6 @@ libgobject-2.0.so.0:g_object_get
 libgobject-2.0.so.0:g_object_get_data
 libgobject-2.0.so.0:g_object_get_property
 libgobject-2.0.so.0:g_object_interface_install_property
-libgobject-2.0.so.0:g_object_is_floating
 libgobject-2.0.so.0:g_object_new
 libgobject-2.0.so.0:g_object_notify
 libgobject-2.0.so.0:g_object_notify_by_pspec
@@ -1191,6 +1211,9 @@ libgobject-2.0.so.0:g_value_take_object
 libgobject-2.0.so.0:g_value_take_string
 libgobject-2.0.so.0:g_value_take_variant
 libgobject-2.0.so.0:g_value_unset
+libgraphene-1.0.so.0:graphene_matrix_init_identity
+libgraphene-1.0.so.0:graphene_matrix_inverse
+libgraphene-1.0.so.0:graphene_matrix_rotate_y
 libgraphene-1.0.so.0:graphene_rect_contains_point
 libgraphene-1.0.so.0:graphene_rect_inset
 libgraphene-1.0.so.0:graphene_rect_inset_r
@@ -1284,6 +1307,7 @@ libgtk-4.so.1:gdk_texture_get_height
 libgtk-4.so.1:gdk_texture_get_type
 libgtk-4.so.1:gdk_texture_get_width
 libgtk-4.so.1:gdk_texture_new_for_pixbuf
+libgtk-4.so.1:gdk_texture_new_from_resource
 libgtk-4.so.1:gdk_texture_save_to_png_bytes
 libgtk-4.so.1:gdk_toplevel_set_transient_for
 libgtk-4.so.1:gdk_wayland_display_get_type
@@ -1403,6 +1427,8 @@ libgtk-4.so.1:gtk_column_view_sorter_get_primary_sort_order
 libgtk-4.so.1:gtk_constant_expression_new
 libgtk-4.so.1:gtk_custom_sorter_new
 libgtk-4.so.1:gtk_dialog_error_quark
+libgtk-4.so.1:gtk_disable_portal_interfaces
+libgtk-4.so.1:gtk_disable_portals
 libgtk-4.so.1:gtk_drag_check_threshold
 libgtk-4.so.1:gtk_drag_icon_get_for_drag
 libgtk-4.so.1:gtk_drag_icon_set_child
@@ -1472,7 +1498,7 @@ libgtk-4.so.1:gtk_file_dialog_set_accept_label
 libgtk-4.so.1:gtk_file_dialog_set_default_filter
 libgtk-4.so.1:gtk_file_dialog_set_initial_folder
 libgtk-4.so.1:gtk_file_dialog_set_title
-libgtk-4.so.1:gtk_file_filter_add_pixbuf_formats
+libgtk-4.so.1:gtk_file_filter_add_mime_types
 libgtk-4.so.1:gtk_file_filter_get_name
 libgtk-4.so.1:gtk_file_filter_get_type
 libgtk-4.so.1:gtk_file_filter_new
@@ -1510,13 +1536,14 @@ libgtk-4.so.1:gtk_grid_view_set_max_columns
 libgtk-4.so.1:gtk_grid_view_set_model
 libgtk-4.so.1:gtk_grid_view_set_single_click_activate
 libgtk-4.so.1:gtk_grid_view_set_tab_behavior
-libgtk-4.so.1:gtk_icon_paintable_get_file
 libgtk-4.so.1:gtk_icon_paintable_get_icon_name
 libgtk-4.so.1:gtk_icon_theme_get_for_display
 libgtk-4.so.1:gtk_icon_theme_has_gicon
 libgtk-4.so.1:gtk_icon_theme_has_icon
 libgtk-4.so.1:gtk_icon_theme_lookup_by_gicon
 libgtk-4.so.1:gtk_icon_theme_lookup_icon
+libgtk-4.so.1:gtk_icon_theme_new
+libgtk-4.so.1:gtk_icon_theme_set_theme_name
 libgtk-4.so.1:gtk_image_clear
 libgtk-4.so.1:gtk_image_get_type
 libgtk-4.so.1:gtk_image_new
@@ -1524,9 +1551,7 @@ libgtk-4.so.1:gtk_image_new_from_gicon
 libgtk-4.so.1:gtk_image_new_from_icon_name
 libgtk-4.so.1:gtk_image_set_from_gicon
 libgtk-4.so.1:gtk_image_set_from_icon_name
-libgtk-4.so.1:gtk_image_set_from_paintable
 libgtk-4.so.1:gtk_image_set_icon_size
-libgtk-4.so.1:gtk_image_set_pixel_size
 libgtk-4.so.1:gtk_info_bar_add_button
 libgtk-4.so.1:gtk_info_bar_add_child
 libgtk-4.so.1:gtk_info_bar_new
@@ -1543,7 +1568,9 @@ libgtk-4.so.1:gtk_label_new
 libgtk-4.so.1:gtk_label_select_region
 libgtk-4.so.1:gtk_label_set_attributes
 libgtk-4.so.1:gtk_label_set_ellipsize
+libgtk-4.so.1:gtk_label_set_justify
 libgtk-4.so.1:gtk_label_set_label
+libgtk-4.so.1:gtk_label_set_lines
 libgtk-4.so.1:gtk_label_set_markup
 libgtk-4.so.1:gtk_label_set_max_width_chars
 libgtk-4.so.1:gtk_label_set_mnemonic_widget
@@ -1553,6 +1580,7 @@ libgtk-4.so.1:gtk_label_set_text
 libgtk-4.so.1:gtk_label_set_use_markup
 libgtk-4.so.1:gtk_label_set_width_chars
 libgtk-4.so.1:gtk_label_set_wrap
+libgtk-4.so.1:gtk_label_set_wrap_mode
 libgtk-4.so.1:gtk_label_set_xalign
 libgtk-4.so.1:gtk_level_bar_add_offset_value
 libgtk-4.so.1:gtk_level_bar_set_value
@@ -1622,7 +1650,6 @@ libgtk-4.so.1:gtk_overlay_new
 libgtk-4.so.1:gtk_overlay_set_child
 libgtk-4.so.1:gtk_pad_controller_new
 libgtk-4.so.1:gtk_pad_controller_set_action_entries
-libgtk-4.so.1:gtk_picture_set_paintable
 libgtk-4.so.1:gtk_popover_get_type
 libgtk-4.so.1:gtk_popover_menu_new_from_model
 libgtk-4.so.1:gtk_popover_menu_new_from_model_full
@@ -1661,6 +1688,7 @@ libgtk-4.so.1:gtk_scroll_info_set_enable_horizontal
 libgtk-4.so.1:gtk_scroll_info_set_enable_vertical
 libgtk-4.so.1:gtk_scrolled_window_get_child
 libgtk-4.so.1:gtk_scrolled_window_get_hadjustment
+libgtk-4.so.1:gtk_scrolled_window_get_vadjustment
 libgtk-4.so.1:gtk_scrolled_window_new
 libgtk-4.so.1:gtk_scrolled_window_set_child
 libgtk-4.so.1:gtk_scrolled_window_set_kinetic_scrolling
@@ -1708,6 +1736,8 @@ libgtk-4.so.1:gtk_single_selection_set_model
 libgtk-4.so.1:gtk_single_selection_set_selected
 libgtk-4.so.1:gtk_slice_list_model_new
 libgtk-4.so.1:gtk_snapshot_append_cairo
+libgtk-4.so.1:gtk_snapshot_append_color
+libgtk-4.so.1:gtk_snapshot_append_layout
 libgtk-4.so.1:gtk_snapshot_append_stroke
 libgtk-4.so.1:gtk_snapshot_append_texture
 libgtk-4.so.1:gtk_snapshot_new
@@ -1719,6 +1749,7 @@ libgtk-4.so.1:gtk_snapshot_restore
 libgtk-4.so.1:gtk_snapshot_save
 libgtk-4.so.1:gtk_snapshot_scale
 libgtk-4.so.1:gtk_snapshot_to_paintable
+libgtk-4.so.1:gtk_snapshot_transform_matrix
 libgtk-4.so.1:gtk_snapshot_translate
 libgtk-4.so.1:gtk_sort_list_model_get_sorter
 libgtk-4.so.1:gtk_sort_list_model_new
@@ -1737,6 +1768,7 @@ libgtk-4.so.1:gtk_string_list_append
 libgtk-4.so.1:gtk_string_list_get_string
 libgtk-4.so.1:gtk_string_list_new
 libgtk-4.so.1:gtk_string_sorter_new
+libgtk-4.so.1:gtk_svg_new_from_resource
 libgtk-4.so.1:gtk_symbolic_paintable_get_type
 libgtk-4.so.1:gtk_symbolic_paintable_snapshot_symbolic
 libgtk-4.so.1:gtk_text_grab_focus_without_selecting
@@ -1746,6 +1778,7 @@ libgtk-4.so.1:gtk_tooltip_set_text
 libgtk-4.so.1:gtk_tree_expander_get_list_row
 libgtk-4.so.1:gtk_tree_expander_set_hide_expander
 libgtk-4.so.1:gtk_tree_expander_set_indent_for_icon
+libgtk-4.so.1:gtk_tree_expander_set_list_row
 libgtk-4.so.1:gtk_tree_list_model_get_child_row
 libgtk-4.so.1:gtk_tree_list_model_get_model
 libgtk-4.so.1:gtk_tree_list_model_new
@@ -1778,6 +1811,7 @@ libgtk-4.so.1:gtk_widget_class_set_layout_manager_type
 libgtk-4.so.1:gtk_widget_class_set_template_from_resource
 libgtk-4.so.1:gtk_widget_compute_bounds
 libgtk-4.so.1:gtk_widget_compute_point
+libgtk-4.so.1:gtk_widget_create_pango_layout
 libgtk-4.so.1:gtk_widget_dispose_template
 libgtk-4.so.1:gtk_widget_error_bell
 libgtk-4.so.1:gtk_widget_get_ancestor
@@ -1841,7 +1875,6 @@ libgtk-4.so.1:gtk_widget_set_valign
 libgtk-4.so.1:gtk_widget_set_vexpand
 libgtk-4.so.1:gtk_widget_set_visible
 libgtk-4.so.1:gtk_widget_size_allocate
-libgtk-4.so.1:gtk_widget_snapshot_child
 libgtk-4.so.1:gtk_widget_unparent
 libgtk-4.so.1:gtk_widget_unset_state_flags
 libgtk-4.so.1:gtk_window_close
@@ -1884,10 +1917,13 @@ libpango-1.0.so.0:pango_attr_foreground_alpha_new
 libpango-1.0.so.0:pango_attr_list_insert
 libpango-1.0.so.0:pango_attr_list_new
 libpango-1.0.so.0:pango_attr_list_unref
+libpango-1.0.so.0:pango_attr_size_new_absolute
 libpango-1.0.so.0:pango_attr_weight_new
 libpango-1.0.so.0:pango_get_log_attrs
 libpango-1.0.so.0:pango_language_get_default
+libpango-1.0.so.0:pango_layout_get_pixel_extents
 libpango-1.0.so.0:pango_layout_is_ellipsized
+libpango-1.0.so.0:pango_layout_set_attributes
 libportal-gtk4.so.1:xdp_parent_new_gtk
 libportal.so.1:xdp_parent_free
 libportal.so.1:xdp_portal_compose_email

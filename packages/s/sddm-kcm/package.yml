@@ -1,15 +1,15 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : sddm-kcm
-version    : 6.7.4
-release    : 137
+version    : 6.8.4
+release    : 143
 source     :
-    - https://download.kde.org/stable/plasma/6.7.4/sddm-kcm-6.7.4.tar.xz : e29498674bf54140dfec8480186cdd0da515a2e6292c733208adeb4175512969
+    - https://download.kde.org/stable/plasma/6.8.4/sddm-kcm-6.8.4.tar.xz : 6245c24ae9ff88c06f3b13e2ef6ec62d0fbe07b93a181bb2a5c8c4409ca44d13
 homepage   : https://www.kde.org/workspaces/plasmadesktop/
 license    :
     - CC0-1.0
     - GPL-2.0-or-later
     - GPL-3.0-only
-component  : desktop.kde.core
+component  : desktop.kde
 summary    : Config module for SDDM
 description: |
     Hosts the KCM module for SDDM. This module allows for configuring SDDM in Plasma System Settings.

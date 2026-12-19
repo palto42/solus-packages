@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : nodejs-24
-version    : 24.19.0
-release    : 6
+version    : 24.24.0
+release    : 14
 source     :
-    - https://nodejs.org/dist/v24.19.0/node-v24.19.0.tar.gz : 16fe258006a6e86844fbe05b3b5e1e5623ca8d3da54e32d98d9e83234bf25b01
+    - https://nodejs.org/dist/v24.24.0/node-v24.24.0.tar.gz : df65a3fd8b2fb1a1b17f6d5dcc20c17345f702794784f41f1ca531273c893180
 homepage   : https://nodejs.org/
 license    : MIT
 component  : programming
@@ -132,7 +132,7 @@ install    : |
         -name doc  -o \
         -name docs -o \
         -name examples -o \
-        -name 'license*' -o \
+        \( -name 'license*' ! -name 'license.js' \) -o \
         -name '*.bak'  -o \
         -name '*.d.ts' -o \
         -name '*.markdown' -o \

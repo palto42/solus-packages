@@ -83,6 +83,7 @@ libX11.so.6:XQueryPointer
 libX11.so.6:XQueryTree
 libX11.so.6:XRaiseWindow
 libX11.so.6:XRefreshKeyboardMapping
+libX11.so.6:XRegisterIMInstantiateCallback
 libX11.so.6:XResetScreenSaver
 libX11.so.6:XResizeWindow
 libX11.so.6:XResourceManagerString
@@ -94,6 +95,7 @@ libX11.so.6:XSetFont
 libX11.so.6:XSetForeground
 libX11.so.6:XSetICFocus
 libX11.so.6:XSetICValues
+libX11.so.6:XSetIMValues
 libX11.so.6:XSetInputFocus
 libX11.so.6:XSetLocaleModifiers
 libX11.so.6:XSetSelectionOwner
@@ -114,6 +116,7 @@ libX11.so.6:XUngrabPointer
 libX11.so.6:XUngrabServer
 libX11.so.6:XUninstallColormap
 libX11.so.6:XUnionRectWithRegion
+libX11.so.6:XUnregisterIMInstantiateCallback
 libX11.so.6:XUnsetICFocus
 libX11.so.6:XVaCreateNestedList
 libX11.so.6:XVisualIDFromVisual
@@ -210,6 +213,7 @@ libasound.so.2:snd_ctl_close
 libasound.so.2:snd_ctl_open
 libasound.so.2:snd_ctl_pcm_info
 libasound.so.2:snd_ctl_pcm_next_device
+libasound.so.2:snd_device_name_free_hint
 libasound.so.2:snd_device_name_get_hint
 libasound.so.2:snd_device_name_hint
 libasound.so.2:snd_pcm_avail
@@ -279,7 +283,6 @@ libc.so.6:__vfprintf_chk
 libc.so.6:__vprintf_chk
 libc.so.6:__vsnprintf_chk
 libc.so.6:__vsprintf_chk
-libc.so.6:__xpg_basename
 libc.so.6:_exit
 libc.so.6:abort
 libc.so.6:access
@@ -289,7 +292,6 @@ libc.so.6:clearerr
 libc.so.6:clock_gettime
 libc.so.6:close
 libc.so.6:closedir
-libc.so.6:dirname
 libc.so.6:dlclose
 libc.so.6:dlerror
 libc.so.6:dlopen
@@ -304,6 +306,7 @@ libc.so.6:fgets
 libc.so.6:fileno
 libc.so.6:fopen
 libc.so.6:fopen64
+libc.so.6:fork
 libc.so.6:fread
 libc.so.6:free
 libc.so.6:fseeko64
@@ -371,6 +374,9 @@ libc.so.6:pthread_cond_init
 libc.so.6:pthread_cond_signal
 libc.so.6:pthread_cond_timedwait
 libc.so.6:pthread_cond_wait
+libc.so.6:pthread_condattr_destroy
+libc.so.6:pthread_condattr_init
+libc.so.6:pthread_condattr_setclock
 libc.so.6:pthread_create
 libc.so.6:pthread_detach
 libc.so.6:pthread_getschedparam
@@ -410,11 +416,11 @@ libc.so.6:sched_getparam
 libc.so.6:sched_getscheduler
 libc.so.6:sched_setscheduler
 libc.so.6:select
+libc.so.6:sem_clockwait
 libc.so.6:sem_destroy
 libc.so.6:sem_getvalue
 libc.so.6:sem_init
 libc.so.6:sem_post
-libc.so.6:sem_timedwait
 libc.so.6:sem_trywait
 libc.so.6:sem_wait
 libc.so.6:setenv
@@ -455,7 +461,6 @@ libc.so.6:sysconf
 libc.so.6:unlink
 libc.so.6:unsetenv
 libc.so.6:usleep
-libc.so.6:vfork
 libc.so.6:waitpid
 libc.so.6:wcscmp
 libc.so.6:wcsdup
@@ -630,6 +635,7 @@ libpipewire-0.3.so.0:pw_thread_loop_new
 libpipewire-0.3.so.0:pw_thread_loop_signal
 libpipewire-0.3.so.0:pw_thread_loop_start
 libpipewire-0.3.so.0:pw_thread_loop_stop
+libpipewire-0.3.so.0:pw_thread_loop_timed_wait
 libpipewire-0.3.so.0:pw_thread_loop_unlock
 libpipewire-0.3.so.0:pw_thread_loop_wait
 libpulse.so.0:pa_context_connect

@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : godot-classic
-version    : 4.6.1
-release    : 63
+version    : '4.8'
+release    : 67
 source     :
-    - https://github.com/godotengine/godot/archive/4.6.1-stable.tar.gz : f5d887cda2589fd2995b1cf7e74fe1ec54220f56d7fd6729a8a0865d794fb287
+    - https://github.com/godotengine/godot/archive/4.8-stable.tar.gz : 74132e9628bb6ca0875109f10db5ac919b7e458b35d532f09e26a3194146021d
 homepage   : https://godotengine.org/
 license    :
     - CC-BY-3.0
@@ -38,8 +38,8 @@ builddeps  :
     - pkgconfig(vorbis)
     - pkgconfig(wayland-scanner)
     - alsa-plugins
+    - clang
     - dotnet-sdk
-    - llvm-clang
     - scons
     - yasm
 rundeps    :
@@ -54,11 +54,14 @@ patterns   :
         - /usr/share/icons
         - /usr/share/man
         - /usr/share/mime
+        - /usr/share/applications/org.godotengine.Editor.desktop
+        - /usr/share/applications/org.godotengine.ProjectManager.desktop
     - ^godot-mono :
         - /usr/lib64/godot/*.mono
         - /usr/lib64/godot/GodotSharp/Api/*
         - /usr/lib64/godot/GodotSharp/Tools/*
         - /usr/share/applications/*mono*
+        - /usr/share/metainfo/*GodotSharp*
         - /usr/bin/*.mono
 clang      : true
 networking : true
@@ -83,20 +86,22 @@ build      : |
     ./bin/godot.linuxbsd.editor.x86_64.llvm.mono --headless --generate-mono-glue ./modules/mono/glue
     ./modules/mono/build_scripts/build_assemblies.py --no-deprecated --godot-output-dir=./bin --godot-platform=linuxbsd --mono-prefix=/usr
 install    : |
-    install -Dm00755 bin/godot.linuxbsd.* -t $installdir/%libdir%/godot
-    install -dm00755 $installdir/%libdir%/godot/GodotSharp/Api/{Debug,Release}
-    install -dm00755 $installdir/%libdir%/godot/GodotSharp/Tools/nupkgs
-    install -m00644 bin/GodotSharp/Api/Debug/{*.dll,*.pdb,*.xml,*.json} -t $installdir/%libdir%/godot/GodotSharp/Api/Debug
-    install -m00644 bin/GodotSharp/Api/Release/{*.dll,*.pdb,*.xml,*.json} -t $installdir/%libdir%/godot/GodotSharp/Api/Release
-    install -m00644 bin/GodotSharp/Tools/nupkgs/* -t $installdir/%libdir%/godot/GodotSharp/Tools/nupkgs
-    install -m00644 bin/GodotSharp/Tools/{*.dll,*.pdb,*.json} -t $installdir/%libdir%/godot/GodotSharp/Tools
-    install -Dm00644 icon.svg $installdir/usr/share/icons/hicolor/scalable/apps/godot.svg
-    install -Dm00644 icon.png $installdir/usr/share/pixmaps/godot.png
-    install -Dm00644 misc/dist/linux/org.godotengine.Godot.desktop $installdir/usr/share/applications/org.godotengine.Godot.desktop
-    install -Dm00644 $pkgfiles/godot.mono.desktop $installdir/usr/share/applications/godot.mono.desktop
-    install -Dm00644 misc/dist/linux/godot.6 $installdir/usr/share/man/man6/godot.6
-    install -Dm00644 misc/dist/linux/org.godotengine.Godot.appdata.xml $installdir/usr/share/metainfo/org.godotengine.Godot.appdata.xml
-    install -Dm00644 misc/dist/linux/org.godotengine.Godot.xml $installdir/usr/share/mime/packages/org.godotengine.Godot.xml
-    install -dm00755 $installdir/usr/bin
-    ln -s %libdir%/godot/godot.linuxbsd.editor.x86_64.llvm $installdir/usr/bin/godot
-    ln -s %libdir%/godot/godot.linuxbsd.editor.x86_64.llvm.mono $installdir/usr/bin/godot.mono
+    %install_exe bin/godot.linuxbsd.* -t ${installdir}/%libdir%/godot
+    %install_file bin/GodotSharp/Api/Debug/{*.dll,*.pdb,*.xml,*.json} -t ${installdir}/%libdir%/godot/GodotSharp/Api/Debug
+    %install_file bin/GodotSharp/Api/Release/{*.dll,*.pdb,*.xml,*.json} -t ${installdir}/%libdir%/godot/GodotSharp/Api/Release
+    %install_file bin/GodotSharp/Tools/nupkgs/* -t ${installdir}/%libdir%/godot/GodotSharp/Tools/nupkgs
+    %install_file bin/GodotSharp/Tools/{*.dll,*.pdb,*.json} -t ${installdir}/%libdir%/godot/GodotSharp/Tools
+    %install_file misc/logo/icon.svg ${installdir}/usr/share/icons/hicolor/scalable/apps/godot.svg
+    %install_file misc/logo/icon.png ${installdir}/usr/share/pixmaps/godot.png
+    %install_file misc/dist/linux/org.godotengine.Godot.desktop ${installdir}/usr/share/applications/org.godotengine.Godot.desktop
+    %install_file ${pkgfiles}/godot.mono.desktop ${installdir}/usr/share/applications/godot.mono.desktop
+    %install_file ${pkgfiles}/org.godotengine.GodotSharp.metainfo.xml ${installdir}/usr/share/metainfo/org.godotengine.GodotSharp.metainfo.xml
+    %install_file ${pkgfiles}/org.godotengine.ProjectManager.desktop ${installdir}/usr/share/applications/org.godotengine.ProjectManager.desktop
+    %install_file ${pkgfiles}/org.godotengine.Editor.desktop ${installdir}/usr/share/applications/org.godotengine.Editor.desktop
+    %install_file misc/dist/linux/godot.6 ${installdir}/usr/share/man/man6/godot.6
+    %install_file misc/dist/linux/org.godotengine.Godot.appdata.xml ${installdir}/usr/share/metainfo/org.godotengine.Godot.appdata.xml
+    %install_file misc/dist/linux/org.godotengine.Godot.xml ${installdir}/usr/share/mime/packages/org.godotengine.Godot.xml
+    %install_dir ${installdir}/usr/bin
+    ln -s %libdir%/godot/godot.linuxbsd.editor.x86_64.llvm ${installdir}/usr/bin/godot
+    ln -s %libdir%/godot/godot.linuxbsd.editor.x86_64.llvm.mono ${installdir}/usr/bin/godot.mono
+    %install_license LICENSE.txt

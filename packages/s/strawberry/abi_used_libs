@@ -12,6 +12,7 @@ libasound.so.2
 libc.so.6
 libcdio.so.19
 libchromaprint.so.1
+libcrypto.so.3
 libebur128.so.1
 libfftw3.so.3
 libgcc_s.so.1
@@ -25,10 +26,12 @@ libgstreamer-1.0.so.0
 libgsttag-1.0.so.0
 libicui18n.so.78
 libicuuc.so.78
-libkdsingleapplication-qt6.so.1.1
+libkdsingleapplication-qt6.so.1.2
 libm.so.6
 libmtp.so.9
 libpulse.so.0
+libsecret-1.so.0
 libsqlite3.so.0
 libstdc++.so.6
 libtag.so.2
+libuchardet.so.0

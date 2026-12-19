@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kidentitymanagement
-version    : 26.04.3
-release    : 105
+version    : 26.08.3
+release    : 111
 source     :
-    - https://download.kde.org/stable/release-service/26.04.3/src/kidentitymanagement-26.04.3.tar.xz : 4399db39573e59218ca8bc03b0adf7d1ebdddb7cf87f6e6f55390ab4fa0edaad
+    - https://download.kde.org/stable/release-service/26.08.3/src/kidentitymanagement-26.08.3.tar.xz : 1472ce2572d2126c5cdd6f028eb1e974e4bba05eecfce9ea431236caf14b64a5
 homepage   : https://kde.org/
 license    :
     - BSD-2-Clause
@@ -21,6 +21,8 @@ description: |
 builddeps  :
     - kf6-kio-devel
     - kf6-kxmlgui-devel
+    - kf6-sonnet-devel
+    - kf6-syntax-highlighting-devel
     - kirigami-addons-devel
     - kpimtextedit-devel
     - qt6-base-private-devel

@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kf6-kded
-version    : 6.28.0
-release    : 35
+version    : 6.33.0
+release    : 40
 source     :
-    - https://download.kde.org/stable/frameworks/6.28/kded-6.28.0.tar.xz : 31ba5c920b199dd13fff634001d22c993df3d639a8df989e0a55ec1d13a8279f
+    - https://download.kde.org/stable/frameworks/6.33/kded-6.33.0.tar.xz : 76a458e8b554707e0b327c65757dabf4183602847ab895df20e530922a29fc1c
 homepage   : https://community.kde.org/Frameworks
 license    :
     - CC0-1.0

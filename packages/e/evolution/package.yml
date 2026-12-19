@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : evolution
-version    : 3.60.2
-release    : 95
+version    : 3.62.2
+release    : 100
 source     :
-    - https://download.gnome.org/sources/evolution/3.60/evolution-3.60.2.tar.xz : 218a49fa5068155dbdbd35a30d10a2f237c72465fb1d0e0aa78889f039c2ed8f
+    - https://download.gnome.org/sources/evolution/3.62/evolution-3.62.2.tar.xz : 7940f3e465574e65ce8e3235a29d53c0e549341e16a6a82174f255e33d18cfa7
 homepage   : https://gnome.pages.gitlab.gnome.org/evolution/help/
 license    : LGPL-2.1-or-later
 component  : network.mail

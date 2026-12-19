@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kf6-ktexteditor
-version    : 6.28.0
-release    : 34
+version    : 6.33.0
+release    : 39
 source     :
-    - https://download.kde.org/stable/frameworks/6.28/ktexteditor-6.28.0.tar.xz : 63b7bbd9325cfda64e2c8f862e2327270ef7a9d1f887b5c6585f372511d33f8d
+    - https://download.kde.org/stable/frameworks/6.33/ktexteditor-6.33.0.tar.xz : 9614ac436394e15703ca84278a062a74d4e167b7c9b044fe592ebc986c1dcba7
 homepage   : https://community.kde.org/Frameworks
 license    :
     - BSD-2-Clause

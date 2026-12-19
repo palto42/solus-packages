@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : gnome-user-docs
-version    : '50.4'
-release    : 41
+version    : '51.2'
+release    : 44
 source     :
-    - https://download.gnome.org/sources/gnome-user-docs/50/gnome-user-docs-50.4.tar.xz : cd8768435343635bb2dcff69ca03916715532469c465df4804c37add98a13497
+    - https://download.gnome.org/sources/gnome-user-docs/51/gnome-user-docs-51.2.tar.xz : 07e541796e5aed29ab38f22edc4e085f78025f6c14f75c8764726dbdffaa97a1
 homepage   : https://gitlab.gnome.org/GNOME/gnome-user-docs
 license    : CC-BY-3.0
 component  : desktop.gnome.doc
@@ -15,9 +15,9 @@ builddeps  :
     - itstool
     - yelp-tools
 setup      : |
-    %configure
+    %meson_configure
 build      : |
-    %make
+    %meson_build
 install    : |
-    %make_install
+    %meson_install
     %install_license COPYING

@@ -1,11 +1,11 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : xpad
-version    : 5.8.0
-release    : 4
+version    : 6.0.0
+release    : 6
 source     :
-    - https://launchpad.net/xpad/trunk/5.8.0/+download/xpad-5.8.0.tar.bz2 : f26052308850c406b15adb8d86acd3962ef10af22b427bb1a5cff4eec96f82e9
+    - https://launchpad.net/xpad/trunk/6.0/+download/xpad-6.0.0.tar.bz2 : 4c37c7648a42029bfb6e9e2a6a58ddb8fcf48b58cca68c5a34297f530b9fe0ae
 homepage   : https://launchpad.net/xpad
-license    : GPL-2.0-only
+license    : GPL-3.0-or-later
 component  : office.notes
 summary    : A basic sticky note application
 description: |
@@ -21,3 +21,4 @@ build      : |
     %make
 install    : |
     %make_install
+    %install_license COPYING

@@ -1,23 +1,21 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : ntfs-3g
-version    : 2026.7.7
-release    : 22
+version    : 2026.12.17
+release    : 27
 source     :
-    - https://github.com/tuxera/ntfs-3g/archive/refs/tags/2026.7.7.tar.gz : 7742bfe3399a7b2f677fea8aa193dc21d38112d77ae8beb0fb66aaf550f72c1d
+    - https://github.com/tuxera/ntfs-3g/archive/refs/tags/2026.12.17.tar.gz : ef5265214fb71bcd3afebc03f6b2da613431d15c6500c3135a2dcf45591e026a
 homepage   : https://github.com/tuxera/ntfs-3g/wiki
 license    : GPL-2.0-or-later
 component  : system.utils
 summary    : Open source, driver for Windows NTFS file system
 description: |
-    Open source, driver for Windows NTFS file system. This can mount Windows partitions so that they are writeable and allows you edit or delete Windows files from Linux.
+    Open source, driver for Windows NTFS file system. This can mount Windows partitions so that they are writable and allows you edit or delete Windows files from Linux.
 builddeps  :
     - pkgconfig(fuse)
     - pkgconfig(gnutls)
     - pkgconfig(libacl)
     - pkgconfig(libattr)
 setup      : |
-    %patch -p1 -i ${pkgfiles}/build.patch
-
     %reconfigure \
         --disable-static \
         --disable-ldconfig \
@@ -30,9 +28,14 @@ setup      : |
 build      : |
     %make
 install    : |
-    %make_install rootbindir=/usr/bin rootsbindir=/usr/sbin rootlibdir=%libdir%
+    %make_install \
+        rootbindir=/usr/bin \
+        rootsbindir=/usr/sbin \
+        rootlibdir=%libdir%
     %install_license COPYING COPYING.LIB
 
+    mv ${installdir}/sbin/* ${installdir}/usr/sbin/
     rmdir ${installdir}/sbin -v
 
-    ln -srv $installdir/usr/bin/ntfs-3g $installdir/usr/sbin/mount.ntfs
+    ln -srv ${installdir}/usr/bin/ntfs-3g ${installdir}/usr/sbin/mount.ntfs
+    ln -srv ${installdir}/usr/bin/ntfs-3g ${installdir}/usr/sbin/mount.ntfs-fuse

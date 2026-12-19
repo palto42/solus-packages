@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : akregator
-version    : 26.04.3
-release    : 99
+version    : 26.08.3
+release    : 102
 source     :
-    - https://download.kde.org/stable/release-service/26.04.3/src/akregator-26.04.3.tar.xz : c59d7d6899e34b1a9c58089cd139838a7be22e358ff036532c8700871c182910
+    - https://download.kde.org/stable/release-service/26.08.3/src/akregator-26.08.3.tar.xz : 44fa1959e3dc8e72cf02d88249c6d4ee1a6ae6305e9921ea19237003c29cbdcd
 homepage   : https://kde.org/applications/internet/org.kde.akregator
 license    :
     - BSD-2-Clause
@@ -29,7 +29,9 @@ builddeps  :
     - kf6-kstatusnotifieritem-devel
     - kf6-ktexttemplate-devel
     - kf6-kuserfeedback-devel
+    - kf6-sonnet-devel
     - kf6-syndication-devel
+    - kf6-syntax-highlighting-devel
     - kontactinterface-devel
     - ktextaddons-devel
     - libkdepim-devel

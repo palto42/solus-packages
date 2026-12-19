@@ -1,19 +1,19 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : docker-buildx
-version    : 0.36.1
-release    : 31
+version    : 0.39.1
+release    : 39
 source     :
-    - https://github.com/docker/buildx/archive/refs/tags/v0.36.1.tar.gz : 8959987919445ab61564f50decde4dae810137063d84e2d3c969c9a4a68ecdeb
+    - https://github.com/docker/buildx/archive/refs/tags/v0.39.1.tar.gz : ccb549da4ec19317a04e68c9a3603553503743b8deee0e0613e0cb06c87ed6bc
 homepage   : https://www.docker.com
 license    : Apache-2.0
 component  : virt
 summary    : The Docker CLI plugin for extended build capabilities with BuildKit
 description: |
     Docker CLI plugin for extended build capabilities with BuildKit
+networking : true
 builddeps  :
     - git
     - golang
-networking : true
 environment: |
     export _buildx_r=github.com/docker/buildx
     export GO111MODULE=auto

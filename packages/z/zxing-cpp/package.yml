@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : zxing-cpp
-version    : 3.1.0
-release    : 9
+version    : 3.2.2
+release    : 11
 source     :
-    - https://github.com/zxing-cpp/zxing-cpp/releases/download/v3.1.0/zxing-cpp-3.1.0.tar.gz : a3eb825154f05242283e7d94d8ebdcf95beb3a534eba393cce504e91c9b215bd
+    - https://github.com/zxing-cpp/zxing-cpp/releases/download/v3.2.2/zxing-cpp-3.2.2.tar.gz : b862b3207e482f9259be0f9bde70c009e632969d0caf35807143c80153182dfb
 homepage   : https://github.com/zxing-cpp/zxing-cpp
 license    : Apache-2.0
 component  :
@@ -39,17 +39,17 @@ setup      : |
         -DZXING_USE_BUNDLED_ZINT=OFF \
         -DZXING_WRITERS=BOTH
 build      : |
-    %ninja_build
+    %cmake_build
 
     pushd wrappers/python
     export VERBOSE=1
-    %python3_setup
+    %pyproject_build
     popd
 install    : |
-    %ninja_install
+    %cmake_install
 
     pushd wrappers/python
-    %python3_install
+    %pyproject_install
     popd
 
     # Substitute the python shared library built by pyproject which is statically linked with the shared one built by cmake
@@ -64,7 +64,7 @@ install    : |
 
     %install_license LICENSE
 check      : |
-    %ninja_check
+    %cmake_test
 patterns   :
     - ^python-zxing-cpp :
         - /usr/lib/python*

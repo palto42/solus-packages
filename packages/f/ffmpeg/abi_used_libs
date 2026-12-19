@@ -20,8 +20,8 @@ libfreetype.so.6
 libgcrypt.so.20
 libgnutls.so.30
 libgsm.so.1
-libjxl.so.0.12
-libjxl_threads.so.0.12
+libjxl.so.0.13
+libjxl_threads.so.0.13
 liblc3.so.1
 liblzma.so.5
 libm.so.6
@@ -30,7 +30,7 @@ libopenal.so.1
 libopenjp2.so.7
 libopenmpt.so.0
 libopus.so.0
-libplacebo.so.351
+libplacebo.so.387
 libpulse.so.0
 librav1e.so.0.8
 librubberband.so.3
@@ -55,7 +55,7 @@ libvpl.so.2
 libvpx.so.12
 libwebp.so.7
 libwebpmux.so.3
-libx264.so.164
+libx264.so.165
 libx265.so.209
 libxcb-shape.so.0
 libxcb-shm.so.0

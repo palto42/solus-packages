@@ -1,6 +1,3 @@
-snap:_cgo_panic
-snap:_cgo_topofstack
-snap:crosscall2
 snap-confine:_IO_stdin_used
 snap-discard-ns:_IO_stdin_used
 snap-failure:_cgo_panic
@@ -12,6 +9,3 @@ snap-seccomp:crosscall2
 snapd:_cgo_panic
 snapd:_cgo_topofstack
 snapd:crosscall2
-snapd-apparmor:_cgo_panic
-snapd-apparmor:_cgo_topofstack
-snapd-apparmor:crosscall2

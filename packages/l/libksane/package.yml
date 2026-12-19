@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : libksane
-version    : 26.04.3
-release    : 88
+version    : 26.08.3
+release    : 91
 source     :
-    - https://download.kde.org/stable/release-service/26.04.3/src/libksane-26.04.3.tar.xz : ca86e492328262cc6d89c1b131139edeb6b4e1eeb15b84fba8a172fe09a25f70
+    - https://download.kde.org/stable/release-service/26.08.3/src/libksane-26.08.3.tar.xz : 13c53abde69919006d7ab73ce5b3316a1c815031a1a008e76aac01cdea626472
 homepage   : https://kde.org/
 license    :
     - CC0-1.0

@@ -1,7 +1,5 @@
-snap
 snap-confine
 snap-discard-ns
 snap-failure
 snap-seccomp
 snapd
-snapd-apparmor

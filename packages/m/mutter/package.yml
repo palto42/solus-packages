@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : mutter
-version    : '50.4'
-release    : 149
+version    : '51.2'
+release    : 153
 source     :
-    - https://download.gnome.org/sources/mutter/50/mutter-50.4.tar.xz : 273d33c875abcb4b6cbea3f4ec045d18155fbc510c3521fc7e47926371310988
+    - https://download.gnome.org/sources/mutter/51/mutter-51.2.tar.xz : 6dbdcb65e7ee8b7821ca97875347d804ba9207720169eba307a321f025181b3d
 homepage   : https://gitlab.gnome.org/GNOME/mutter
 license    : GPL-2.0-or-later
 component  : desktop.gnome
@@ -53,12 +53,10 @@ rundeps    :
     - mutter-common
 setup      : |
     %meson_configure \
-        -Degl_device=true \
         -Dinstalled_tests=false \
         -Dprofiler=false \
         -Dremote_desktop=true \
-        -Dtests=disabled \
-        -Dwayland_eglstream=true
+        -Dtests=disabled
 build      : |
     %ninja_build
 install    : |

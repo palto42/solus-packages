@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : openvpn
-version    : 2.7.6
-release    : 42
+version    : 2.7.10
+release    : 45
 source     :
-    - https://github.com/OpenVPN/openvpn/archive/v2.7.6.tar.gz : 627125f0a1ee8cfaa6e0c611de58c799b94c067f49c79f531563bc641ab8e8a9
+    - https://github.com/OpenVPN/openvpn/archive/v2.7.10.tar.gz : 27c9fd1a8cadbd39de8e0922f804955fe077c272eb86b06ebf2df45f5cb4afb0
 homepage   : https://openvpn.net/community/
 license    :
     - GPL-2.0-only
@@ -33,7 +33,7 @@ install    : |
     %make_install
     %install_license COPYING COPYRIGHT.GPL
 
-    rm -rf $installdir/usr/share/doc
+    rm -rf ${installdir}/usr/share/doc
 check      : |
     %make check
 

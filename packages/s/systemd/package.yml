@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : systemd
-version    : '261.2'
-release    : 189
+version    : '261.5'
+release    : 195
 source     :
-    - https://github.com/systemd/systemd/archive/refs/tags/v261.2.tar.gz : ed1059ff964f5df35b6056434cc17cc83f86dc913f10489948a0b19b6081c5ec
+    - https://github.com/systemd/systemd/archive/refs/tags/v261.5.tar.gz : b07aeca3386108e39f3841ab7ebcb4f47fc2e11a127ad0c57db1dbd86d044643
 license    :
     - LGPL-2.1-or-later
     - GPL-2.0-or-later
@@ -33,6 +33,7 @@ builddeps  :
     - pkgconfig(glib-2.0)
     - pkgconfig(gpg-error)
     - pkgconfig(libacl)
+    - pkgconfig(libapparmor)
     - pkgconfig(libarchive)
     - pkgconfig(libattr)
     - pkgconfig(libbpf)
@@ -117,6 +118,7 @@ setup      : |
         -Dacl=${_IS_64BIT_FEAT} \
         -Dadm-group=true \
         -Danalyze=${_IS_64BIT_BOOL} \
+        -Dapparmor=${_IS_64BIT_BOOL} \
         -Dbacklight=${_IS_64BIT_BOOL} \
         -Dbinfmt=${_IS_64BIT_BOOL} \
         -Dblkid=${_IS_64BIT_FEAT} \
@@ -128,6 +130,7 @@ setup      : |
         -Dcreate-log-dirs=false \
         -Ddefault-compression=zstd \
         -Ddefault-dnssec=no \
+        -Ddefault-kill-user-processes=false \
         -Ddefault-llmnr=resolve \
         -Ddefault-mdns=no \
         -Ddefault-timeout-sec=30 \
@@ -227,9 +230,9 @@ setup      : |
         -Dxkbcommon=${_IS_64BIT_FEAT} \
         -Dzlib=${_IS_64BIT_FEAT}
 build      : |
-    %ninja_build
+    %meson_build
 install    : |
-    %ninja_install
+    %meson_install
 
     # Solus is responsible for its own glibc + PAM configuration, *not* systemd..
     rm -rfv ${installdir}/usr/share/factory/*

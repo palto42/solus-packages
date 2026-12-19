@@ -1,6 +1,6 @@
 # At the end of the install phase Rust will print a message about the new change-id. Please
 # review any changed settings and then update the following field when updating to new Rust versions
-change-id = 146435
+change-id = 160100
 
 # Inherit from src/bootstrap/defaults/config.dist.toml
 profile = "dist"
@@ -19,8 +19,9 @@ extended = true
 # Mainly needed for cross-language PGO in Firefox.
 profiler = true
 sanitizers = true
+locked-deps = true
 # Triples we're going to support. i686 is needed for multilib.
-target = ["i686-unknown-linux-gnu", "x86_64-unknown-linux-gnu"]
+target = ["i686-unknown-linux-gnu", "x86_64-unknown-linux-gnu", "x86_64-unknown-none"]
 tools = [
     "analysis",
     "cargo",
@@ -30,7 +31,8 @@ tools = [
     "rust-analyzer",
     "rust-analyzer-proc-macro-srv",
     "rust-demangler",
-    "src",
+    "rust-src",
+    "rustc-dev",
 ]
 vendor = true
 
@@ -47,7 +49,7 @@ optimize = true
 rpath = false
 strip = false # This should always be handled by the build env
 lld = false
-use-lld = "external"
+bootstrap-override-lld = "external"
 llvm-bitcode-linker = false
 
 [target.i686-unknown-linux-gnu]
@@ -58,8 +60,19 @@ ar = "/usr/bin/llvm-ar"
 ranlib = "/usr/bin/llvm-ranlib"
 # Remove this line to build bundled LLVM. Everything's already set up.
 llvm-config = "/usr/bin/llvm-config32"
+optimized-compiler-builtins = "@@clangdir@@/lib/i386-solus-linux/libclang_rt.builtins.a"
 
 [target.x86_64-unknown-linux-gnu]
+# Use LLVM toolchain by default
+cc = "clang"
+cxx = "clang++"
+ar = "/usr/bin/llvm-ar"
+ranlib = "/usr/bin/llvm-ranlib"
+# Remove this line to build bundled LLVM. Everything's already set up.
+llvm-config = "/usr/bin/llvm-config"
+optimized-compiler-builtins = "@@clangdir@@/lib/x86_64-solus-linux/libclang_rt.builtins.a"
+
+[target.x86_64-unknown-none]
 # Use LLVM toolchain by default
 cc = "clang"
 cxx = "clang++"

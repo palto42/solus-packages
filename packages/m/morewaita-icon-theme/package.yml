@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : morewaita-icon-theme
-version    : '49'
-release    : 11
+version    : '50.1'
+release    : 13
 source     :
-    - https://github.com/somepaulo/MoreWaita/archive/refs/tags/v49.tar.gz : 33a00ac6a9214d228b43071a09e0ba59b92da225b1321afe246f64f6ec96bb48
+    - https://github.com/somepaulo/MoreWaita/archive/refs/tags/v50.1.tar.gz : 000e858d346e64bfdb87fb305e8046e09f5554385cf9c213fe648887fe218940
 homepage   : https://github.com/somepaulo/MoreWaita/
 license    : GPL-3.0-or-later
 component  : desktop.theme
@@ -16,3 +16,4 @@ build      : |
     %ninja_build
 install    : |
     %ninja_install
+    %install_license LICENSE

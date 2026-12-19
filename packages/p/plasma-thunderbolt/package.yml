@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : plasma-thunderbolt
-version    : 6.7.4
-release    : 102
+version    : 6.8.4
+release    : 107
 source     :
-    - https://download.kde.org/stable/plasma/6.7.4/plasma-thunderbolt-6.7.4.tar.xz : cc40625fc51d1d1576e02e7411f2426fef61f78ff6e7bc14db3f2818032a5309
+    - https://download.kde.org/stable/plasma/6.8.4/plasma-thunderbolt-6.8.4.tar.xz : b35582ba7b838ecc31fa3fa8047f68b7e029a042509c52bfdd9c6ca3573c0ac7
 homepage   : https://www.kde.org/workspaces/plasmadesktop/
 license    :
     - BSD-3-Clause

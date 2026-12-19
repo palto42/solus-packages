@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : musescore
-version    : 4.7.1
-release    : 37
+version    : 4.7.8
+release    : 42
 source     :
-    - https://github.com/musescore/MuseScore/archive/refs/tags/v4.7.1.tar.gz : 629b40177d04b2af8e382367a9e7e61d16454a7d548bbdbfd6e09bd2ff3a2559
+    - https://github.com/musescore/MuseScore/archive/refs/tags/v4.7.8.tar.gz : ede80e09ec50cb4f4d23e2bdb04371a15ebd43c450400e9f907d0da858afe3f2
 homepage   : https://musescore.org/
 license    : GPL-3.0-only
 component  : multimedia.audio
@@ -44,6 +44,8 @@ builddeps  :
     - portmidi-devel
     - qt6-base-private-devel
 setup      : |
+    %apply_patches #Arch
+
     %cmake_ninja -DCMAKE_BUILD_TYPE=Release \
                  -DMUE_BUILD_IMPEXP_MNX_MODULE=OFF \
                  -DMUE_COMPILE_USE_SYSTEM_FREETYPE=ON \
@@ -63,5 +65,5 @@ install    : |
     # Remove unnecessary headers
     rm -rvf ${installdir}/usr/include
 
-    # Remove unneccesary cmake artifacts
+    # Remove unnecessary cmake artifacts
     rm -rvf ${installdir}/usr/lib64

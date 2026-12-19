@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : parley
-version    : 26.04.3
-release    : 101
+version    : 26.08.3
+release    : 104
 source     :
-    - https://download.kde.org/stable/release-service/26.04.3/src/parley-26.04.3.tar.xz : cecbbb130ef203b3bc53b758bb0635b4c9843a914056d7268554e3693c589cbc
+    - https://download.kde.org/stable/release-service/26.08.3/src/parley-26.08.3.tar.xz : 67d35392b972c4ef13299df1f1151695f80c4caaada6eec4086d3b211adfab2b
 homepage   : https://kde.org/applications/education/org.kde.parley
 license    :
     - GFDL-1.2-or-later

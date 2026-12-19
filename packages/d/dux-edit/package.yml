@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
+name       : dux-edit
+version    : 2.2.1
+release    : 2
+source     :
+    - https://github.com/duxlabs-dev/dux-edit/releases/download/v2.2.1/dedit-2.2.1.tar.gz : bd94ae2eec27e1790fe6bee93d9311e6bccfec9b5c950656969fd5f479ded34b
+homepage   : https://duxlabs.dev
+license    : MIT
+component  : editor
+summary    : A text and document editor for the Dux desktop
+description: |
+    Dux Edit opens any text file without a project around it: notes, config files, scripts, Markdown. It sits between a scratchpad and an IDE, and takes over from the DMS notepad.
+networking : true
+builddeps  :
+    - golang
+rundeps    :
+    - dux-qt-runtime
+environment: |
+    export GOFLAGS="-buildmode=pie -trimpath -mod=readonly -modcacherw"
+setup      : |
+    pushd core
+    go mod vendor
+
+    %make sync-shell
+build      : |
+    pushd core
+    go build \
+        -o bin/dedit \
+        -tags withshell \
+        -ldflags="-s -w -X main.Version=${version}" \
+        ./cmd/dedit/*.go
+
+    mkdir completions
+    bin/dedit completion bash > completions/dedit
+    bin/dedit completion fish > completions/dedit.fish
+    bin/dedit completion zsh > completions/_dedit
+install    : |
+    %install_bin core/bin/dedit
+    %install_license LICENSE
+
+    %install_file -t ${installdir}/usr/share/bash-completion/completions core/completions/dedit
+    %install_file -t ${installdir}/usr/share/fish/vendor_completions.d core/completions/dedit.fish
+    %install_file -t ${installdir}/usr/share/zsh/site-functions core/completions/_dedit
+
+    %install_file -t ${installdir}/usr/share/applications assets/dev.duxlabs.edit.desktop
+    %install_file -t ${installdir}/usr/share/metainfo assets/dev.duxlabs.edit.metainfo.xml
+    %install_file -t ${installdir}/usr/share/icons/hicolor/scalable/apps assets/dev.duxlabs.edit.svg
+    %install_file -t ${installdir}/usr/share/polkit-1/actions assets/dev.duxlabs.edit.policy

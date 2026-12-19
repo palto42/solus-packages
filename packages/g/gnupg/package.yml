@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : gnupg
-version    : 2.5.21
-release    : 52
+version    : 2.5.25
+release    : 55
 source     :
-    - https://gnupg.org/ftp/gcrypt/gnupg/gnupg-2.5.21.tar.bz2 : e3af2c8caa46a66a9329fa7c6880af260451914d819595beabc2c26597b31352
+    - https://gnupg.org/ftp/gcrypt/gnupg/gnupg-2.5.25.tar.bz2 : cb92f9dd4815d2206682a0eb93e9dec884cf9bcead374ae6a7ca91df9f250091
 license    : GPL-3.0-or-later
 homepage   : https://www.gnupg.org
 summary    : Complete and free implementation of OpenPGP
@@ -24,9 +24,9 @@ rundeps    :
     - pinentry
 setup      : |
     %configure \
-               --enable-symcryptrun \
-               --enable-gpgtar \
-               --enable-all-tests
+        --enable-symcryptrun \
+        --enable-gpgtar \
+        --enable-all-tests
 build      : |
     %make
 install    : |

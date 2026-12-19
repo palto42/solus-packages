@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : onefetch
-version    : 2.27.1
-release    : 16
+version    : 3.4.0
+release    : 22
 source     :
-    - https://github.com/o2sh/onefetch/archive/refs/tags/2.27.1.tar.gz : 3a6f82d3da4da62b2e5406bbe307b0afc73cd8fcc4855534886d80ea0121cc03
+    - https://github.com/o2sh/onefetch/archive/refs/tags/3.4.0.tar.gz : 2f265a3bfbf75a0dbe8bec3a0cb29b89b0f00f9a10473876c7214cefafa9aa3d
 homepage   : https://onefetch.dev
 license    : MIT
 component  : system.utils
@@ -22,7 +22,7 @@ build      : |
     %cargo_build --all-features
 install    : |
     %cargo_install
-    install -Dm00644 docs/onefetch.1 $installdir/usr/share/man/man1/onefetch.1
+    %install_file docs/onefetch.1 ${installdir}/usr/share/man/man1/onefetch.1
     %install_license LICENSE.md
 
     # Generate shell completions
@@ -30,6 +30,6 @@ install    : |
         ./target/release/onefetch --generate "$shellcomp" > onefetch."$shellcomp"
     done
 
-    install -Dm00644 onefetch.bash $installdir/usr/share/bash-completion/completions/onefetch
-    install -Dm00644 onefetch.fish $installdir/usr/share/fish/vendor_completions.d/onefetch.fish
-    install -Dm00644 onefetch.zsh  $installdir/usr/share/zsh/site-functions/_onefetch
+    %install_file onefetch.bash ${installdir}/usr/share/bash-completion/completions/onefetch
+    %install_file onefetch.fish ${installdir}/usr/share/fish/vendor_completions.d/onefetch.fish
+    %install_file onefetch.zsh  ${installdir}/usr/share/zsh/site-functions/_onefetch

@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : layer-shell-qt
-version    : 6.7.4
-release    : 84
+version    : 6.8.4
+release    : 92
 source     :
-    - https://download.kde.org/stable/plasma/6.7.4/layer-shell-qt-6.7.4.tar.xz : 6a5b064619739c6f4a2de70c56abfbadfc334dcb626152a1e8188a807ca86567
+    - https://download.kde.org/stable/plasma/6.8.4/layer-shell-qt-6.8.4.tar.xz : 56a82dfa65ac139561bc27c68768746ba4ad521eb85112b3c41308bf301c9130
 homepage   : https://kde.org/plasma-desktop/
 license    :
     - BSD-3-Clause

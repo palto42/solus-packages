@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : pyqt-builder
-version    : 1.19.1
-release    : 20
+version    : 1.21.0
+release    : 23
 source     :
-    - https://pypi.debian.net/PyQt-builder/pyqt_builder-1.19.1.tar.gz : 6af6646ba29668751b039bfdced51642cb510e300796b58a4d68b7f956a024d8
+    - https://pypi.debian.net/PyQt-builder/pyqt_builder-1.21.0.tar.gz : 673efa27237a81ffefc7d9a6419565600a129b4f4cf4d358c89a348b39b3a454
 homepage   : https://www.riverbankcomputing.com/software/pyqt-builder/
 license    : GPL-3.0-or-later
 component  : programming.python
@@ -15,6 +15,6 @@ builddeps  :
     - python-installer
     - python-setuptools-scm
 build      : |
-    %python3_setup
+    %pyproject_build
 install    : |
-    %python3_install
+    %pyproject_install

@@ -34,9 +34,9 @@
             <Path fileType="library">/usr/lib/systemd/user/plasma-dolphin.service</Path>
             <Path fileType="library">/usr/lib64/kconf_update_bin/dolphin_25.04_update_statusandlocationbarssettings</Path>
             <Path fileType="library">/usr/lib64/kconf_update_bin/dolphin_update_splitviewsettings</Path>
-            <Path fileType="library">/usr/lib64/libdolphinprivate.so.26.04.3</Path>
+            <Path fileType="library">/usr/lib64/libdolphinprivate.so.26.08.3</Path>
             <Path fileType="library">/usr/lib64/libdolphinprivate.so.6</Path>
-            <Path fileType="library">/usr/lib64/libdolphinvcs.so.26.04.3</Path>
+            <Path fileType="library">/usr/lib64/libdolphinvcs.so.26.08.3</Path>
             <Path fileType="library">/usr/lib64/libdolphinvcs.so.6</Path>
             <Path fileType="library">/usr/lib64/qt6/plugins/dolphin/kcms/kcm_dolphingeneral.so</Path>
             <Path fileType="library">/usr/lib64/qt6/plugins/dolphin/kcms/kcm_dolphinviewmodes.so</Path>
@@ -60,6 +60,8 @@
             <Path fileType="data">/usr/share/kconf_update/dolphin_replace_view_mode_with_view_settings_in_toolbar.py</Path>
             <Path fileType="data">/usr/share/kconf_update/dolphin_replace_view_mode_with_view_settings_in_toolbar.upd</Path>
             <Path fileType="data">/usr/share/kconf_update/dolphin_statusandlocationbarssettings.upd</Path>
+            <Path fileType="data">/usr/share/kconf_update/dolphin_tab_key_shortcut_for_focus_other_view.py</Path>
+            <Path fileType="data">/usr/share/kconf_update/dolphin_tab_key_shortcut_for_focus_other_view.upd</Path>
             <Path fileType="data">/usr/share/kglobalaccel/org.kde.dolphin.desktop</Path>
             <Path fileType="data">/usr/share/knsrcfiles/servicemenu.knsrc</Path>
             <Path fileType="data">/usr/share/licenses/dolphin/BSD-2-Clause.txt</Path>
@@ -196,9 +198,13 @@
             <Path fileType="localedata">/usr/share/locale/sl/LC_MESSAGES/dolphin_servicemenuinstaller.mo</Path>
             <Path fileType="localedata">/usr/share/locale/sq/LC_MESSAGES/dolphin.mo</Path>
             <Path fileType="localedata">/usr/share/locale/sr/LC_MESSAGES/dolphin.mo</Path>
+            <Path fileType="localedata">/usr/share/locale/sr/LC_MESSAGES/dolphin_servicemenuinstaller.mo</Path>
             <Path fileType="localedata">/usr/share/locale/sr@ijekavian/LC_MESSAGES/dolphin.mo</Path>
+            <Path fileType="localedata">/usr/share/locale/sr@ijekavian/LC_MESSAGES/dolphin_servicemenuinstaller.mo</Path>
             <Path fileType="localedata">/usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/dolphin.mo</Path>
+            <Path fileType="localedata">/usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/dolphin_servicemenuinstaller.mo</Path>
             <Path fileType="localedata">/usr/share/locale/sr@latin/LC_MESSAGES/dolphin.mo</Path>
+            <Path fileType="localedata">/usr/share/locale/sr@latin/LC_MESSAGES/dolphin_servicemenuinstaller.mo</Path>
             <Path fileType="localedata">/usr/share/locale/sv/LC_MESSAGES/dolphin.mo</Path>
             <Path fileType="localedata">/usr/share/locale/sv/LC_MESSAGES/dolphin_servicemenuinstaller.mo</Path>
             <Path fileType="localedata">/usr/share/locale/ta/LC_MESSAGES/dolphin.mo</Path>
@@ -209,6 +215,7 @@
             <Path fileType="localedata">/usr/share/locale/tr/LC_MESSAGES/dolphin.mo</Path>
             <Path fileType="localedata">/usr/share/locale/tr/LC_MESSAGES/dolphin_servicemenuinstaller.mo</Path>
             <Path fileType="localedata">/usr/share/locale/ug/LC_MESSAGES/dolphin.mo</Path>
+            <Path fileType="localedata">/usr/share/locale/ug/LC_MESSAGES/dolphin_servicemenuinstaller.mo</Path>
             <Path fileType="localedata">/usr/share/locale/uk/LC_MESSAGES/dolphin.mo</Path>
             <Path fileType="localedata">/usr/share/locale/uk/LC_MESSAGES/dolphin_servicemenuinstaller.mo</Path>
             <Path fileType="localedata">/usr/share/locale/uz/LC_MESSAGES/dolphin.mo</Path>
@@ -232,7 +239,7 @@
 </Description>
         <PartOf>programming.devel</PartOf>
         <RuntimeDependencies>
-            <Dependency release="119">dolphin</Dependency>
+            <Dependency release="125">dolphin</Dependency>
         </RuntimeDependencies>
         <Files>
             <Path fileType="header">/usr/include/Dolphin/KVersionControlPlugin</Path>
@@ -248,9 +255,9 @@
         </Files>
     </Package>
     <History>
-        <Update release="119">
-            <Date>2026-07-02</Date>
-            <Version>26.04.3</Version>
+        <Update release="125">
+            <Date>2026-11-24</Date>
+            <Version>26.08.3</Version>
             <Comment>Packaging update</Comment>
             <Name>Troy Harvey</Name>
             <Email>harvey@getsol.us</Email>

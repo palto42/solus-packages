@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : vim
-version    : 9.2.0782
-release    : 172
+version    : 9.2.1546
+release    : 182
 source     :
-    - https://github.com/vim/vim/archive/refs/tags/v9.2.0782.tar.gz#vim.tar.gz : 148ad1c29555e0cf6430570730d8b9fc97151a814866e6f549e5e73e4ad0a612
+    - https://github.com/vim/vim/archive/refs/tags/v9.2.1546.tar.gz#vim.tar.gz : 2ea5d7c3ebe5dfcff46e002519b8f6ffba92d26e34fbbbfe9c5dfe4989b30b17
 extract    : false
 homepage   : https://www.vim.org
 license    : Vim
@@ -49,12 +49,12 @@ environment: |
     }
 setup      : |
     mkdir vim gvim
-    tar -xf $sources/vim.tar.gz -C vim --strip-components 1
-    tar -xf $sources/vim.tar.gz -C gvim --strip-components 1
+    tar -xf ${sources}/vim.tar.gz -C vim --strip-components 1
+    tar -xf ${sources}/vim.tar.gz -C gvim --strip-components 1
 
     pushd gvim
-    %patch -p1 -i $pkgfiles/vim-stateless.patch
-    %patch -p1 -i $pkgfiles/vim-read-from-etc.patch
+    %patch -p1 -i ${pkgfiles}/vim-stateless.patch
+    %patch -p1 -i ${pkgfiles}/vim-read-from-etc.patch
 
     vim_configure \
         --enable-canberra \
@@ -64,8 +64,8 @@ setup      : |
     popd
 
     pushd vim
-    %patch -p1 -i $pkgfiles/vim-stateless.patch
-    %patch -p1 -i $pkgfiles/vim-read-from-etc.patch
+    %patch -p1 -i ${pkgfiles}/vim-stateless.patch
+    %patch -p1 -i ${pkgfiles}/vim-read-from-etc.patch
 
     vim_configure \
         --disable-canberra \
@@ -80,35 +80,35 @@ install    : |
     %make_install -j1 -C gvim STRIP=/usr/bin/true
 
     # Install license files
-    install -Dm00644 vim/LICENSE -t ${installdir}/usr/share/licenses/vim
-    install -Dm00644 gvim/LICENSE -t ${installdir}/usr/share/licenses/gvim
+    %install_file vim/LICENSE -t ${installdir}/usr/share/licenses/vim
+    %install_file gvim/LICENSE -t ${installdir}/usr/share/licenses/gvim
 
     # Move `vim` to `gvim` so it doesn't conflict
-    mv $installdir/usr/bin/vim $installdir/usr/bin/gvim-keep
+    mv ${installdir}/usr/bin/vim ${installdir}/usr/bin/gvim-keep
 
     %make_install -j1 -C vim STRIP=/usr/bin/true
-    mv -f $installdir/usr/bin/gvim-keep $installdir/usr/bin/gvim
+    mv -f ${installdir}/usr/bin/gvim-keep ${installdir}/usr/bin/gvim
 
     # Ensure that symlinks point to gvim
     for bin in eview evim gview gvimdiff rgview rgvim; do
-        ln -srvf $installdir/usr/bin/gvim $installdir/usr/bin/${bin}
+        ln -srvf ${installdir}/usr/bin/gvim ${installdir}/usr/bin/${bin}
     done
 
-    install -Dm00644 $pkgfiles/vimrc $installdir/usr/share/defaults/vim/vimrc
-    ln -s vim $installdir/usr/bin/vi
+    %install_file ${pkgfiles}/vimrc ${installdir}/usr/share/defaults/vim/vimrc
+    ln -s vim ${installdir}/usr/bin/vi
 
     # Set EDITOR and VISUAL defaults should nano be removed.
-    install -Dm00644 $pkgfiles/80-vim-is-default-EDITOR-and-VISUAL.sh $installdir/usr/share/defaults/etc/profile.d/80-vim-is-default-EDITOR-and-VISUAL.sh
-    install -Dm00644 $pkgfiles/80-vim-is-default-EDITOR-and-VISUAL.fish $installdir/usr/share/defaults/etc/profile.d/80-vim-is-default-EDITOR-and-VISUAL.fish
+    %install_file ${pkgfiles}/80-vim-is-default-EDITOR-and-VISUAL.sh ${installdir}/usr/share/defaults/etc/profile.d/80-vim-is-default-EDITOR-and-VISUAL.sh
+    %install_file ${pkgfiles}/80-vim-is-default-EDITOR-and-VISUAL.fish ${installdir}/usr/share/defaults/etc/profile.d/80-vim-is-default-EDITOR-and-VISUAL.fish
 
     # Install AppStream metainfo files and fix desktop files
-    install -Dm00644 ${pkgfiles}/org.vim.*.metainfo.xml -t ${installdir}/usr/share/metainfo
+    %install_file ${pkgfiles}/org.vim.*.metainfo.xml -t ${installdir}/usr/share/metainfo
 
     desktop-file-edit --set-icon='vim' ${installdir}/usr/share/applications/vim.desktop
 
     # Install additional icon sizes
     for size in 64x64 128x128; do
-        install -Dm00644 ${pkgfiles}/vim${size}.png ${installdir}/usr/share/icons/hicolor/${size}/apps/gvim.png
+        %install_file ${pkgfiles}/vim${size}.png ${installdir}/usr/share/icons/hicolor/${size}/apps/gvim.png
     done
 
     for size in 16x16 32x32 48x48 64x64 128x128; do

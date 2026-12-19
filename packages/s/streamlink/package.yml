@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : streamlink
-version    : 8.5.0
-release    : 74
+version    : 8.6.3
+release    : 79
 source     :
-    - https://github.com/streamlink/streamlink/releases/download/8.5.0/streamlink-8.5.0.tar.gz : 8082703734df7be0737c4d9be1debf572aae6669cfe5c5891441a7a1636ff320
+    - https://github.com/streamlink/streamlink/releases/download/8.6.3/streamlink-8.6.3.tar.gz : d3602a2629b62d935a7ddc2f31dcea7797b3780654dcccbd5c3dd5b5f7e380c8
 homepage   : https://streamlink.github.io/
 license    : BSD-2-Clause
 component  : network.clients
@@ -47,9 +47,9 @@ rundeps    :
 setup      : |
     %patch -p1 -i $pkgfiles/remove-pytest-minversion.patch
 build      : |
-    %python3_setup
+    %pyproject_build
 install    : |
-    %python3_install
+    %pyproject_install
 # TODO 3.14
 #check      : |
 #    %python3_test pytest3

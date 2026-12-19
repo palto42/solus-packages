@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : egl-wayland
-version    : 1.1.21
-release    : 31
+version    : 1.1.24
+release    : 33
 source     :
-    - https://github.com/NVIDIA/egl-wayland/archive/refs/tags/1.1.21.tar.gz : da232d46ec4553b2f4b057b705acfa63466318f91f7e8de38dcfb30243fb6898
+    - https://github.com/NVIDIA/egl-wayland/archive/refs/tags/1.1.24.tar.gz : 4297ebcbe1476347519971c41be648e748aee0e2fdbff4a84bd3b52ef665dcab
 homepage   : https://github.com/NVIDIA/egl-wayland
 license    : MIT
 component  : programming.library
@@ -25,9 +25,9 @@ rundeps    :
 optimize   :
     - no-symbolic  # We set symbolic-functions usually but they have -Bsymbolic.
 setup      : |
-    %patch -p1 -i $pkgfiles/Add-FP16-DRM-format.patch
     %meson_configure
 build      : |
     %ninja_build
 install    : |
     %ninja_install
+    %install_license COPYING

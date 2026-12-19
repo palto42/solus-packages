@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kwallet-pam
-version    : 6.7.4
-release    : 146
+version    : 6.8.4
+release    : 151
 source     :
-    - https://download.kde.org/stable/plasma/6.7.4/kwallet-pam-6.7.4.tar.xz : 24430ef5bef8b7c06b8f6770058afaab8fbbc166392535408b4e1d9e99a1ca9c
+    - https://download.kde.org/stable/plasma/6.8.4/kwallet-pam-6.8.4.tar.xz : bcbb0ae9a6c2b28f79d8b33a656d411d042cf8436046bb0e66779f0695ea8210
 homepage   : https://www.kde.org/workspaces/plasmadesktop/
 license    :
     - BSD-3-Clause

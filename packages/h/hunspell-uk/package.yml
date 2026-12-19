@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : hunspell-uk
-version    : 6.8.0
-release    : 15
+version    : 6.8.6
+release    : 17
 source     :
-    - https://github.com/brown-uk/dict_uk/releases/download/v6.8.0/hunspell-uk_UA_6.8.0.zip : bf1e25cccec616b3fd64d3509184f654c55b789931c5166c9677ca6de42b491d
+    - https://github.com/brown-uk/dict_uk/releases/download/v6.8.6/hunspell-uk_UA_6.8.6.zip : 043ae50d3a30beda0d4aa67562fdbee576e2f862eb6120357c1e5ae5ed3d5e9e
 homepage   : https://github.com/brown-uk/dict_uk/
 license    :
     - GPL-2.0-or-later
@@ -14,4 +14,4 @@ summary    : Ukrainian hunspell dictionary
 description: |
     Ukrainian spelling dictionary for hunspell.
 install    : |
-    install -Dm00644 uk_UA.{aff,dic} -t $installdir/usr/share/hunspell
+    %install_file uk_UA.{aff,dic} -t $installdir/usr/share/hunspell

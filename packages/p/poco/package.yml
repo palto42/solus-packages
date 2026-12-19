@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : poco
-version    : 1.14.2
-release    : 9
+version    : 1.15.4
+release    : 11
 source     :
-    - https://github.com/pocoproject/poco/archive/refs/tags/poco-1.14.2-release.tar.gz : 47394ea7ddb7b0a40e1a5be896f8f5dc77cfdc4f561d2e7131ecf582df5a0c3a
+    - https://github.com/pocoproject/poco/archive/refs/tags/poco-1.15.4-release.tar.gz : 4635007f593646b3db8754bbb31ded34cd533487519d4d4a45c788dbff3fe07f
 license    : BSL-1.0
 homepage   : https://pocoproject.org
 component  :
@@ -27,3 +27,4 @@ build      : |
     %ninja_build
 install    : |
     %ninja_install
+    %install_license LICENSE

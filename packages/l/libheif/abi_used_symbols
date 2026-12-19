@@ -31,7 +31,6 @@ libaom.so.3:aom_img_free
 libavcodec.so.63:av_packet_alloc
 libavcodec.so.63:av_packet_free
 libavcodec.so.63:av_parser_close
-libavcodec.so.63:av_parser_init
 libavcodec.so.63:av_parser_parse2
 libavcodec.so.63:avcodec_alloc_context3
 libavcodec.so.63:avcodec_find_decoder
@@ -44,7 +43,9 @@ libavcodec.so.63:avcodec_receive_frame
 libavcodec.so.63:avcodec_send_packet
 libavutil.so.61:av_frame_alloc
 libavutil.so.61:av_frame_free
-libavutil.so.61:av_strerror
+libavutil.so.61:av_get_pix_fmt_name
+libavutil.so.61:av_pix_fmt_desc_get
+libavutil.so.61:av_pix_fmt_swap_endianness
 libavutil.so.61:av_version_info
 libc.so.6:__cxa_atexit
 libc.so.6:__errno_location
@@ -121,6 +122,7 @@ libde265.so.0:de265_free
 libde265.so.0:de265_free_decoder
 libde265.so.0:de265_get_bits_per_pixel
 libde265.so.0:de265_get_chroma_format
+libde265.so.0:de265_get_error_text
 libde265.so.0:de265_get_image_colour_primaries
 libde265.so.0:de265_get_image_full_range_flag
 libde265.so.0:de265_get_image_height
@@ -133,6 +135,7 @@ libde265.so.0:de265_get_next_picture
 libde265.so.0:de265_get_security_limits
 libde265.so.0:de265_get_version
 libde265.so.0:de265_init
+libde265.so.0:de265_isOK
 libde265.so.0:de265_new_decoder
 libde265.so.0:de265_push_NAL
 libde265.so.0:de265_release_next_picture
@@ -218,6 +221,7 @@ libpng16.so.16:png_set_mDCV_fixed
 libpng16.so.16:png_set_packing
 libpng16.so.16:png_set_palette_to_rgb
 libpng16.so.16:png_set_read_fn
+libpng16.so.16:png_set_tRNS_to_alpha
 libpng16.so.16:png_set_text
 libpng16.so.16:png_write_end
 libpng16.so.16:png_write_image
@@ -253,6 +257,7 @@ libstdc++.so.6:_ZNSdD2Ev
 libstdc++.so.6:_ZNSi4readEPcl
 libstdc++.so.6:_ZNSi5seekgElSt12_Ios_Seekdir
 libstdc++.so.6:_ZNSi5tellgEv
+libstdc++.so.6:_ZNSiC2Ev
 libstdc++.so.6:_ZNSo3putEc
 libstdc++.so.6:_ZNSo5flushEv
 libstdc++.so.6:_ZNSo5writeEPKcl
@@ -349,7 +354,9 @@ libstdc++.so.6:_ZTINSt13__future_base12_Result_baseE
 libstdc++.so.6:_ZTINSt6thread6_StateE
 libstdc++.so.6:_ZTISt12bad_weak_ptr
 libstdc++.so.6:_ZTISt12future_error
+libstdc++.so.6:_ZTISt12length_error
 libstdc++.so.6:_ZTISt12system_error
+libstdc++.so.6:_ZTISt9bad_alloc
 libstdc++.so.6:_ZTISt9exception
 libstdc++.so.6:_ZTTNSt7__cxx1118basic_stringstreamIcSt11char_traitsIcESaIcEEE
 libstdc++.so.6:_ZTTNSt7__cxx1119basic_istringstreamIcSt11char_traitsIcESaIcEEE
@@ -411,16 +418,16 @@ libwebpmux.so.3:WebPMuxNumChunks
 libwebpmux.so.3:WebPMuxSetChunk
 libwebpmux.so.3:WebPMuxSetImage
 libwebpmux.so.3:WebPNewInternal
-libx264.so.164:x264_encoder_close
-libx264.so.164:x264_encoder_delayed_frames
-libx264.so.164:x264_encoder_encode
-libx264.so.164:x264_encoder_headers
-libx264.so.164:x264_encoder_open_164
-libx264.so.164:x264_param_apply_profile
-libx264.so.164:x264_param_cleanup
-libx264.so.164:x264_param_default_preset
-libx264.so.164:x264_param_parse
-libx264.so.164:x264_picture_init
+libx264.so.165:x264_encoder_close
+libx264.so.165:x264_encoder_delayed_frames
+libx264.so.165:x264_encoder_encode
+libx264.so.165:x264_encoder_headers
+libx264.so.165:x264_encoder_open_165
+libx264.so.165:x264_param_apply_profile
+libx264.so.165:x264_param_cleanup
+libx264.so.165:x264_param_default_preset
+libx264.so.165:x264_param_parse
+libx264.so.165:x264_picture_init
 libx265.so.209:x265_api_get_209
 libx265.so.209:x265_cleanup
 libz.so.1:deflate

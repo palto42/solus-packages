@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : libkdepim
-version    : 26.04.3
-release    : 102
+version    : 26.08.3
+release    : 105
 source     :
-    - https://download.kde.org/stable/release-service/26.04.3/src/libkdepim-26.04.3.tar.xz : 089f1b24839a66b234e987f9eb71aca9efe20c2e9d8dd7387f24c14cbff37bf5
+    - https://download.kde.org/stable/release-service/26.08.3/src/libkdepim-26.08.3.tar.xz : e68637f6b5224542c3ca8d042fc3eb104969313ee0148119b9f93fa32711f378
 homepage   : https://kde.org/
 license    :
     - BSD-3-Clause

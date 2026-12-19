@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : speedcrunch
-version    : 0.12.0
-release    : 4
+version    : 1.2.0
+release    : 7
 source     :
-    - https://bitbucket.org/heldercorreia/speedcrunch/get/release-0.12.0.tar.bz2 : 59bfc6747060dd15c43c1e9afffdb708c15e3c2a7c36855b83952f33ba451d85
+    - https://github.com/heldercorreia/speedcrunch/archive/refs/tags/v1.2.0.tar.gz : 7c0c2d47779c5a6b485bcf09ed2a3f1698b0d1dcfc9f8c3953459df3de44635d
 homepage   : https://www.speedcrunch.org/
 license    : GPL-2.0-or-later
 component  : office.maths
@@ -11,19 +11,19 @@ summary    : SpeedCrunch is a high-precision scientific calculator
 description: |
     SpeedCrunch is a high-precision scientific calculator. It features a syntax-highlighted scrollable display and is designed to be fully used via keyboard. Some distinctive features are auto-completion of functions and variables, a formula book, and quick insertion of constants from various fields of knowledge.
 builddeps  :
-    - pkgconfig(Qt5Help)
-    - pkgconfig(glu)
+    - pkgconfig(Qt6Core)
+    - pkgconfig(Qt6Help)
+    - pkgconfig(Qt6Network)
+    - pkgconfig(Qt6Widgets)
 setup      : |
-    mkdir build && pushd build
-    %cmake ../src
+    pushd src
+    %cmake_ninja
 build      : |
-    %make -C build
+    pushd src
+    %cmake_build
 install    : |
-    sed -i "s:Icon=speedcrunch:Icon=/usr/share/icons/hicolor/scalable/apps/speedcrunch.svg:g" pkg/speedcrunch.desktop
-    %make_install -C build
-    install -Dm00644 gfx/speedcrunch.svg $installdir/usr/share/icons/hicolor/scalable/apps/speedcrunch.svg
+    pushd src
+    %cmake_install
+    popd
 
-    # Don't use obsolete metainfo path
-    install -Dm00644 $installdir/usr/share/appdata/speedcrunch.appdata.xml \
-    $installdir/usr/share/metainfo/speedcrunch.metainfo.xml
-    rm -rv $installdir/usr/share/appdata/
+    %install_license LICENSE

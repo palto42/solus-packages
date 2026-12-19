@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : curl
-version    : 8.21.0
-release    : 116
+version    : 8.24.0
+release    : 119
 source     :
-    - https://github.com/curl/curl/releases/download/curl-8_21_0/curl-8.21.0.tar.xz : aa1b66a70eace83dc624508745646c08ae561de512ab403adffb93ac87fc72e6
+    - https://github.com/curl/curl/releases/download/curl-8_24_0/curl-8.24.0.tar.xz : fc2186817a3966cc99567da5d7284bcd5ed0538d654a634f666ebeeeebe4b174
 extract    : false
 homepage   : https://curl.se
 license    : MIT

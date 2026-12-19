@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : linux-lts
-version    : 6.18.44
-release    : 302
+version    : 6.18.68
+release    : 329
 source     :
-    - https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.44.tar.xz : 0f72d938f06828e82c90405174fe572287db7bfe089e2fc46572a99a7f240d43
+    - https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.68.tar.xz : 9d7f704852de64d324b3583de3c639762895dfb4a00ef788a7109ac6591e340b
 homepage   : https://www.kernel.org/
 license    : GPL-2.0-only
 component  :
@@ -32,6 +32,7 @@ builddeps  :
     - nvme-cli
     - pahole
     - perl
+    - plymouth
     - sbsigntools
     - tpm2-tools
 rundeps    :
@@ -70,8 +71,18 @@ setup      : |
     extraVersion="-${release}.lts"
     sed -e "s/^EXTRAVERSION =.*/EXTRAVERSION = $extraVersion/" -i Makefile
 
-    # Ensure config is valid
     install $pkgfiles/config .config
+
+    # Set module sig key if accessible & disallow user MOKs to sign kernels for EACv2
+    if [[ -e $pkgfiles/secureboot-keys/MOK.key ]]; then
+        cat $pkgfiles/secureboot-keys/MOK.key $pkgfiles/secureboot-keys/MOK.crt > $pkgfiles/signing_key.pem
+        ./scripts/config \
+            --set-str CONFIG_MODULE_SIG_KEY $pkgfiles/signing_key.pem \
+            -e SECONDARY_TRUSTED_KEYRING_SIGNED_BY_BUILTIN \
+            -d INTEGRITY_MACHINE_KEYRING
+    fi
+
+    # Ensure config is valid
     %make ARCH=x86_64 oldconfig
 
     # Zero stats so that we see how effective the caching is
@@ -98,7 +109,7 @@ install    : |
 
     # Install kernel modules, disable depmod + firmware install
     install -dm00755 $installdir/lib/modules/$kversion
-    %make ARCH=x86_64 INSTALL_MOD_PATH=$installdir/ modules_install KERNELRELEASE=$kversion mod-fw= DEPMOD=/bin/true
+    %make ARCH=x86_64 INSTALL_MOD_PATH=$installdir/ modules_install KERNELRELEASE=$kversion mod-fw= DEPMOD=/bin/true INSTALL_MOD_STRIP=1
 
     # Fix mods
     depmod -b $installdir/ $kversion -a
@@ -116,11 +127,9 @@ install    : |
     ln -sv $kernID.${version}-${release} $installdir/usr/lib64/kernel/lts-vmlinux
     ln -sv initrd-$kernID.${version}-${release} $installdir/usr/lib64/kernel/lts-initrd
 
-    # Strip the kernel modules for the initramfs. We can eke out some slight size improvements by keeping the modules
-    # uncompressed before we compress the entire initramfs.
+    # We can eke out some slight size improvements by keeping the modules uncompressed before we compress the entire initramfs.
     mkdir -p decompressed-modules/lib/modules/
     cp -ra $installdir/usr/lib64/modules/${kversion} decompressed-modules/lib/modules/
-    find "decompressed-modules" -name '*.ko' -exec strip --strip-unneeded {} \;
 
     # We can make the initrd smaller by decompressing the firmware prior to compressing the entire initrd.
     mkdir -p usr/lib/firmware/
@@ -152,6 +161,14 @@ install    : |
         fi
     done
 
+    # dracut's dracut_kernel_post() chdirs into the initramfs amdgpu firmware
+    # directory before the early-microcode pass. Keep microcode in a separate tree
+    # so an absolute --fwdir can still be used, while the module firmware path
+    # stays relative because dracut-install uses the source path as the
+    # destination inside the initramfs.
+    mkdir -p early-ucode
+    mv usr/lib/firmware/amd-ucode usr/lib/firmware/intel-ucode early-ucode/
+
     # Store vendor initrd within the kernel package, prevent mangling from fakeroot
     # 2021-01-20: Force early KMS for everything except Nouveau (this will not work with Nvidia propretary)
     # 2024-04-21: Add vfio kernel modules to initrd as they need to be loaded very early in the boot process
@@ -160,8 +177,9 @@ install    : |
     drm_modules="amdgpu hyperv_drm i915 nouveau qxl radeon simpledrm vboxvideo virtio-gpu vmwgfx xe"
     vfio_modules="vfio_pci vfio_iommu_type1"
     LD_PRELOAD='' dracut --tmpdir /tmp -N -f  \
-        --kmoddir decompressed-modules/lib/modules/${kversion} --kver $kversion --fwdir usr/lib/firmware/ \
-        --add "bash systemd lvm dm rescue resume fido2 tpm2-tss qemu virtiofs zz-init-extension" --omit "nvmf" \
+        --kmoddir ${workdir}/decompressed-modules/lib/modules/${kversion} --kver $kversion \
+        --fwdir usr/lib/firmware/:${workdir}/early-ucode/ \
+        --add "bash systemd lvm dm rescue resume fido2 tpm2-tss qemu virtiofs zz-init-extension plymouth" --omit "nvmf" \
         --strip --hardlink --zstd --reproducible --nomdadmconf --early-microcode \
         --add-drivers "${drm_modules} ${vfio_modules}" \
         --include $pkgfiles/initrd/timeouts.conf /usr/lib/systemd/system.conf.d/timeouts.conf \
@@ -182,6 +200,12 @@ install    : |
     install -D -d -m 00755 $dstDir
     find . -path './include/*' -prune -o -path './scripts/*' -prune -o -path './Documentation/*' -prune -o -type f \( -name 'Makefile*' -o -name 'Kconfig*' -o -name 'Kbuild*' -o -name '*.sh' -o -name '*.pl' -o -name '*.lds' \) -print | cpio -pVd --preserve-modification-time $dstDir/
 
+    # Uncompressed vmlinux. Used for extramodule BTF generation
+    %install_exe vmlinux ${dstDir}
+
+    # Used for extramodules BTF generation
+    %install_exe tools/bpf/resolve_btfids/resolve_btfids -t ${dstDir}/tools/bpf/resolve_btfids/
+
     # Necessary for out of tree modules
     for h in "drivers/media/dvb-frontends" "drivers/media/tuners"; do
         install -D -d -m 00755 $dstDir/$h
@@ -199,7 +223,7 @@ install    : |
     rm -f $dstDir/scripts/*/*.o
     rm -rf $dstDir/Documentation/DocBook
 
-    # Fix an issue that would otherwise require us to have fakeroot during the build (which makes the build MUCH slower expecially if you're using ccache)
+    # Fix an issue that would otherwise require us to have fakeroot during the build (which makes the build MUCH slower especially if you're using ccache)
     chmod +x $dstDir/scripts/basic/fixdep
 
     # Copy remaining include dirs
@@ -217,25 +241,9 @@ install    : |
     ln -svf build $installdir/usr/lib64/modules/$kversion/source
     ln -srvf ${dstDir} $installdir/usr/lib64/modules/$kversion/build
 
-    # Compress modules with zstd and strip them in the process
+    # Compress modules with zstd. The kernel build already stripped them before signing
     # TODO remove this once the kernel module compression w/ dbginfo is fixed
-    find "$installdir/usr/lib64/modules" -name '*.ko' -exec strip --strip-debug {} \; -exec zstd {} \; -exec rm -v {} \;
-
-    # Usr-merge
-    install -dm00755 $installdir/lib64
-    pushd $installdir/usr
-    file_list=()
-    while IFS=  read -r -d $'\0'; do
-        file_list+=("$REPLY")
-    done < <(find lib64/modules -type f -print0)
-    for file in "${file_list[@]}"; do
-        parent=$(dirname "$file")
-        install -dm00755 "$installdir/$parent"
-        ln -srv "$installdir/usr/$file" "$installdir/$file"
-    done
-    popd
-    ln -svf build $installdir/lib64/modules/$kversion/source
-    ln -srvf ${dstDir} $installdir/lib64/modules/$kversion/build
+    find "$installdir/usr/lib64/modules" -name '*.ko' -exec zstd {} \; -exec rm -v {} \;
 patterns   :
     - headers : /usr/src
 permanent  :

@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kf6-kcompletion
-version    : 6.28.0
-release    : 35
+version    : 6.33.0
+release    : 40
 source     :
-    - https://download.kde.org/stable/frameworks/6.28/kcompletion-6.28.0.tar.xz : 8aa9cbc36139adfa8e3b2c744cc94714afe154d21cef8a3a2d5f4d311be7cc3c
+    - https://download.kde.org/stable/frameworks/6.33/kcompletion-6.33.0.tar.xz : 852e5b5f42f3e3d4142e59bae9793499a64d4f4b0060b4b48654ace924984bae
 homepage   : https://community.kde.org/Frameworks
 license    :
     - BSD-3-Clause

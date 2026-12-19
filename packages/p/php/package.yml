@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : php
-version    : 8.5.9
-release    : 116
+version    : 8.5.14
+release    : 122
 source     :
-    - https://www.php.net/distributions/php-8.5.9.tar.xz : 0db7855f25bcd0ab1d592cdb35e284d6f6a5d2ae0f6f621122e364cc39b708f4
+    - https://www.php.net/distributions/php-8.5.14.tar.gz : d8dc44125cc86137dbd5d8fa15852ecf319705c07d67ee8068656ee385742ca1
 homepage   : https://www.php.net
 license    : PHP-3.01
 component  : programming
@@ -112,21 +112,10 @@ setup      : |
 build      : |
     export EXTENSION_DIR=%libdir%/php/modules/
     %make
-# Currently breaks the build due to SSA corruption
-# Unable to coalesce ssa_names 4 and 5 which are marked as MUST COALESCE.
-# __orig_bailout_4(ab) and  __orig_bailout_5(ab)
-# during RTL pass: expand
-# In file included from /home/build/YPKG/root/php/build/php-8.2.20/main/php.h:35,
-#                  from /home/build/YPKG/root/php/build/php-8.2.20/ext/session/session.c:22:
-# /home/build/YPKG/root/php/build/php-8.2.20/ext/session/session.c: In function ‘zm_deactivate_session’:
-# /home/build/YPKG/root/php/build/php-8.2.20/Zend/zend_API.h:220:49: internal compiler error: SSA corruption
-#   220 | #define ZEND_MODULE_DEACTIVATE_N(module)        zm_deactivate_##module
-#       |                                                 ^~~~~~~~~~~~~~
-
-# profile    : |
-#     export NO_INTERACTION=1 REPORT_EXIT_STATUS=1 SKIP_IO_CAPTURE_TESTS SKIP_IO_CAPTURE_TESTS=1 SKIP_SLOW_TESTS=1
-#     unset TZ LANG LC_ALL
-#     %make test || :
+profile    : |
+    export NO_INTERACTION=1 REPORT_EXIT_STATUS=1 SKIP_IO_CAPTURE_TESTS SKIP_IO_CAPTURE_TESTS=1 SKIP_SLOW_TESTS=1
+    unset TZ LANG LC_ALL
+    %make test || :
 install    : |
     export EXTENSION_DIR=%libdir%/php/modules/
     %make_install INSTALL_ROOT=%installroot%

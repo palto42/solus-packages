@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kf6-karchive
-version    : 6.28.0
-release    : 35
+version    : 6.33.0
+release    : 40
 source     :
-    - https://download.kde.org/stable/frameworks/6.28/karchive-6.28.0.tar.xz : ff36137e6b171906b4bde4006558739c5d7771dc30b9a037b65e62b2674a1b13
+    - https://download.kde.org/stable/frameworks/6.33/karchive-6.33.0.tar.xz : 0d084f20f3977f3cb94aa2cceb49204178fe65bd273ac0339e784b66cec5ef59
 homepage   : https://community.kde.org/Frameworks
 license    :
     - Apache-2.0

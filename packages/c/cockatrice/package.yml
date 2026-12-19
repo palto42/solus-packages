@@ -1,36 +1,40 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : cockatrice
-version    : 3.0.1
-release    : 29
+version    : 3.1.2
+release    : 32
 source     :
-    - https://github.com/Cockatrice/Cockatrice/archive/refs/tags/2026-05-23-Release-3.0.1.tar.gz : 4818edf6d5d6c35c15165c2ed95ded465fcb7b56f73227ff52685b806c80edc8
+    - https://github.com/Cockatrice/Cockatrice/archive/refs/tags/2026-10-25-Release-3.1.2.tar.gz : 54ff41a91d79d96312cc05716764af62f0451f75c381e12184f3aec315250ad1
 homepage   : https://cockatrice.github.io/
 license    : GPL-2.0-or-later
 summary    : A cross-platform virtual tabletop for multiplayer card games
 component  : games.card
 description: |
     Cockatrice is an open-source multiplatform software for playing card games, such as Magic: The Gathering, over a network. It is fully client-server based to prevent any kind of cheating, though it supports single-player games without a network interface as well
+clang      : true
+optimize   :
+    - thin-lto
 builddeps  :
     - pkgconfig(Qt6Linguist)
     - pkgconfig(Qt6Multimedia)
+    - pkgconfig(Qt6Quick)
+    - pkgconfig(Qt6ShaderTools)
     - pkgconfig(Qt6Svg)
     - pkgconfig(Qt6WebSockets)
     - pkgconfig(liblzma)
     - pkgconfig(protobuf)
 rundeps    :
     - wget
-clang      : true
-optimize   : thin-lto
 setup      : |
     %patch -p1 -i ${pkgfiles}/0001-Update-Wayland-appId-to-match-desktop-rename.patch
-    %cmake_ninja -DWITH_SERVER=1
+    %cmake_ninja \
+        -DWITH_SERVER=1
 build      : |
-    %ninja_build
+    %cmake_build
 install    : |
-    %ninja_install
+    %cmake_install
     %install_license LICENSE
 
     # Install metadata 
-    install -Dm00644 ${pkgfiles}/io.github.Cockatrice.cockatrice.metainfo.xml -t ${installdir}/usr/share/metainfo
+    %install_file ${pkgfiles}/io.github.Cockatrice.cockatrice.metainfo.xml -t ${installdir}/usr/share/metainfo
     # rename desktop file to match appstream desktop-id
     mv ${installdir}/usr/share/applications/{cockatrice,io.github.Cockatrice.cockatrice}.desktop

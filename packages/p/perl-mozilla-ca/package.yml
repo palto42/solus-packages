@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : perl-mozilla-ca
-version    : '20250602'
-release    : 10
+version    : '20261204'
+release    : 13
 source     :
-    - https://cpan.metacpan.org/authors/id/L/LW/LWP/Mozilla-CA-20250602.tar.gz : adeac0752440b2da094e8036bab6c857e22172457658868f5ac364f0c7b35481
+    - https://cpan.metacpan.org/authors/id/L/LW/LWP/Mozilla-CA-20261204.tar.gz : f945bd61c5188c36587981d89884f3c4d0e77f5eba759372da405eae71755966
 homepage   : https://metacpan.org/pod/Mozilla::CA
 license    : MPL-2.0
 component  : programming.perl

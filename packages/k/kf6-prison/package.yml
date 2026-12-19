@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kf6-prison
-version    : 6.28.0
-release    : 38
+version    : 6.33.0
+release    : 46
 source     :
-    - https://download.kde.org/stable/frameworks/6.28/prison-6.28.0.tar.xz : ad24dd64b5150ec9ebc4df9734b4c2a58c27a588eafeb4239cdcef01629fe696
+    - https://download.kde.org/stable/frameworks/6.33/prison-6.33.0.tar.xz : adac17d22a3cf040f5807552b5148ad7ebb47444e506380fd5fd54ed4933c45c
 homepage   : https://community.kde.org/Frameworks
 license    :
     - BSD-3-Clause

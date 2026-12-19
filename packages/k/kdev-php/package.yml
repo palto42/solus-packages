@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kdev-php
-version    : 26.04.3
-release    : 57
+version    : 26.08.3
+release    : 60
 source     :
-    - https://download.kde.org/stable/release-service/26.04.3/src/kdev-php-26.04.3.tar.xz : d25d4ec3c20fa6d4569ab6f0beb6b18bd33b35914957348a1d5ea8e09f4a1693
+    - https://download.kde.org/stable/release-service/26.08.3/src/kdev-php-26.08.3.tar.xz : befcfaef6deb232fcc0c8a631706ef5ba937afb5cc5605c1a2f0ddbd3d6df211
 homepage   : https://apps.kde.org/kdev-php/
 license    :
     - GPL-2.0-only

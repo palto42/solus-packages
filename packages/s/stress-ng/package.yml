@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : stress-ng
-version    : 0.21.04
-release    : 19
+version    : 0.22.02
+release    : 22
 source     :
-    - https://github.com/ColinIanKing/stress-ng/archive/refs/tags/V0.21.04.tar.gz : a328ba050bd3014f07a3265fb6c1aab071ae942dfad75c7459cce45a987869e1
+    - https://github.com/ColinIanKing/stress-ng/archive/refs/tags/V0.22.02.tar.gz : 860004ce7484311b3296fc52796fbbc34dfb7f644a769bbd4e03935b7a1b0ccb
 license    : GPL-2.0-or-later
 component  : system.utils
 homepage   : https://github.com/ColinIanKing/stress-ng

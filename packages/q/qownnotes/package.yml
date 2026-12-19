@@ -1,9 +1,10 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : qownnotes
-version    : 26.4.19
-release    : 295
+version    : 26.11.10
+release    : 300
 source     :
-    - https://github.com/pbek/QOwnNotes/releases/download/v26.4.19/qownnotes-26.4.19.tar.xz : 86f58dc2cf5455becf3656c64439ce6b1e1efcb7975da01d6c1643f41b726221
+    - https://github.com/pbek/QOwnNotes/releases/download/v26.11.10/qownnotes-26.11.10.tar.xz : 
+        683f4c0b7b6c3f4a507963277df64a7dc52a77e07eb6afe70436a9c38cd0fb59
 homepage   : https://www.qownnotes.org/
 license    : GPL-2.0-or-later
 component  : office.notes
@@ -27,13 +28,14 @@ build      : |
     qmake6 USE_SYSTEM_BOTAN=1
     %make
 install    : |
-    install -Dm00755 QOwnNotes ${installdir}/usr/bin/QOwnNotes
+    %install_bin QOwnNotes
     # Keep this as QOwnNotes. Breaks Budgie otherwise.
-    install -Dm00644 PBE.QOwnNotes.desktop ${installdir}/usr/share/applications/org.qownnotes.QOwnNotes.desktop
+    %install_file PBE.QOwnNotes.desktop ${installdir}/usr/share/applications/org.qownnotes.QOwnNotes.desktop
     for size in {16x16,24x24,32x32,48x48,64x64,96x96,128x128,256x256,512x512}; do
-        install -Dm00644 images/icons/$size/apps/QOwnNotes.png ${installdir}/usr/share/icons/hicolor/$size/apps/QOwnNotes.png
+        %install_file images/icons/$size/apps/QOwnNotes.png ${installdir}/usr/share/icons/hicolor/$size/apps/QOwnNotes.png
     done
-    install -Dm00644 images/icons/scalable/apps/QOwnNotes.svg ${installdir}/usr/share/icons/hicolor/scalable/apps/QOwnNotes.svg
-    install -Dm00644 ${pkgfiles}/qownnotes.appdata.xml -t ${installdir}/usr/share/metainfo/
-    install -dm00644 ${installdir}/usr/share/qt6/translations
-    install -Dm00644 languages/*.qm ${installdir}/usr/share/qt6/translations
+    %install_file images/icons/scalable/apps/QOwnNotes.svg ${installdir}/usr/share/icons/hicolor/scalable/apps/QOwnNotes.svg
+    %install_file ${pkgfiles}/qownnotes.appdata.xml -t ${installdir}/usr/share/metainfo/
+    %install_file languages/*.qm -t ${installdir}/usr/share/qt6/translations
+
+    %install_license LICENSE

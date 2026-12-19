@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kf6-kholidays
-version    : 6.28.0
-release    : 37
+version    : 6.33.0
+release    : 45
 source     :
-    - https://download.kde.org/stable/frameworks/6.28/kholidays-6.28.0.tar.xz : 6960e2040c148d878466f40c1c3bdcfa8c84fff456f4c8ce7456065bd0745d6c
+    - https://download.kde.org/stable/frameworks/6.33/kholidays-6.33.0.tar.xz : 5001dbe25113d409001c293d807f50c27bb6e698769d10037517ea88af2cbc79
 homepage   : https://community.kde.org/Frameworks
 license    :
     - BSD-2-Clause

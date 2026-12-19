@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : iksemel
 version    : 1.6.2
-release    : 8
+release    : 10
 source     :
     - https://github.com/Zaryob/iksemel/archive/refs/tags/1.6.2.tar.gz : 8055705c89df7fc0c64d7052188650dfdf3e049da8a7700f19240d8948ecb16c
 homepage   : https://github.com/Zaryob/iksemel
@@ -29,10 +29,10 @@ build      : |
     %ninja_build
 install    : |
     # need pypi source for metadata
-    %python3_setup
-    %python3_install
+    %pyproject_build
+    %pyproject_install
 
-    cd $workdir
     %ninja_install
+    %install_license COPYING
 check      : |
     %ninja_check

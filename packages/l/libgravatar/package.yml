@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : libgravatar
-version    : 26.04.3
-release    : 98
+version    : 26.08.3
+release    : 101
 source     :
-    - https://download.kde.org/stable/release-service/26.04.3/src/libgravatar-26.04.3.tar.xz : 4e46acbd21c2a817247fea5ff66a89ebab2b824466e8939e7dc565f299dd9a81
+    - https://download.kde.org/stable/release-service/26.08.3/src/libgravatar-26.08.3.tar.xz : 264a7e7bbd66067c7613367143ff13705682d6381864c85991634a9f993fddac
 homepage   : https://kde.org/
 license    :
     - BSD-3-Clause

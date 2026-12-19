@@ -5,6 +5,7 @@ libKF6CoreAddons.so.6
 libKF6Crash.so.6
 libKF6FileMetaData.so.3
 libKF6I18n.so.6
+libKF6I18nQml.so.6
 libKF6KIOCore.so.6
 libKF6KIOGui.so.6
 libKF6KIOWidgets.so.6
@@ -24,7 +25,7 @@ libavfilter.so.12
 libavformat.so.63
 libavutil.so.61
 libc.so.6
-libkdsingleapplication-qt6.so.1.1
+libkdsingleapplication-qt6.so.1.2
 libm.so.6
 libstdc++.so.6
 libswscale.so.10

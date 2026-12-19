@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kamoso
-version    : 26.04.3
-release    : 30
+version    : 26.08.3
+release    : 34
 source     :
-    - https://download.kde.org/stable/release-service/26.04.3/src/kamoso-26.04.3.tar.xz : 11c361923764e5d33db524e204b45b83d1a84d223bcf605c2bd9c8b653e9cb66
+    - https://download.kde.org/stable/release-service/26.08.3/src/kamoso-26.08.3.tar.xz : 624187492dd4ca1fae17d5e48681b3b3ad3bab1be92a010cd2cf74b386f8e5e9
 homepage   : https://apps.kde.org/kamoso
 license    :
     - GFDL-1.2-or-later
@@ -26,6 +26,7 @@ builddeps  :
     - kf6-purpose-devel
 rundeps    :
     - kf6-kirigami
+    - kf6-kitemmodels
     - kf6-purpose
 clang      : true
 optimize   :

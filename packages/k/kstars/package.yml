@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kstars
-version    : 3.8.3
-release    : 34
+version    : 3.8.6
+release    : 37
 source     :
-    - https://cdn.download.kde.org/stable/kstars/3.8.3/kstars-3.8.3.tar.xz : c5ecfef89587710231e4c93e4d4781ae17276d0344e2da97df54fd6ed86a19d5
+    - https://download.kde.org/stable/kstars/3.8.6/kstars-3.8.6.tar.xz : 314b5d2d86070da317171c7d7a02bd5605e03a8cced54e205e855292e832c5d6
 homepage   : https://kstars.kde.org/
 license    : GPL-2.0-or-later
 component  : office.scientific
@@ -49,6 +49,6 @@ build      : |
 install    : |
     %ninja_install
     %qml6_cache
-    rm -rf $installdir/%libdir%
-    rm -rf $installdir/usr/share/doc
+    rm -rf ${installdir}/%libdir%
+    rm -rf ${installdir}/usr/share/doc
     %install_license LICENSES/*

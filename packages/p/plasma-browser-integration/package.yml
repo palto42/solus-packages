@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : plasma-browser-integration
-version    : 6.7.4
-release    : 125
+version    : 6.8.4
+release    : 130
 source     :
-    - https://download.kde.org/stable/plasma/6.7.4/plasma-browser-integration-6.7.4.tar.xz : 298ee5e14c935dd811ad3686a2a6422fe8d2ea7f0b6946595268c6ac6b252325
+    - https://download.kde.org/stable/plasma/6.8.4/plasma-browser-integration-6.8.4.tar.xz : 272908be54a192eafdfea2dc5684659b1c1a4881c6c1e24b8def5d2067f96aa5
 homepage   : https://www.kde.org/workspaces/plasmadesktop/
 license    :
     - CC0-1.0

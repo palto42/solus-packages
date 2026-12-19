@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : ksanecore
-version    : 26.04.3
-release    : 88
+version    : 26.08.3
+release    : 91
 source     :
-    - https://download.kde.org/stable/release-service/26.04.3/src/ksanecore-26.04.3.tar.xz : e5c96840ba21e7afa6e0635b21cc117552898b14628d9555f2a600c77884747d
+    - https://download.kde.org/stable/release-service/26.08.3/src/ksanecore-26.08.3.tar.xz : 360f87193ed6dd6729e67ce09096df1743f892e13db43b6e03b02a8a036524dd
 homepage   : https://kde.org/
 license    :
     - BSD-2-Clause

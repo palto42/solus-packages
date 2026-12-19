@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : libwebkit-gtk
-version    : 2.52.5
-release    : 147
+version    : 2.54.5
+release    : 157
 source     :
-    - https://webkitgtk.org/releases/webkitgtk-2.52.5.tar.xz : 8a531a9abd2215936e8a8a914c077b586c0228b31d652f205286a8ec90f3364b
+    - https://webkitgtk.org/releases/webkitgtk-2.54.5.tar.xz : 006a84c92c71a7f168d4dce7db8b3cbe7bd92fe6cb5c87565cdbfd56aedbd7b1
 homepage   : https://webkitgtk.org
 license    : LGPL-2.1-only
 component  :
@@ -111,6 +111,7 @@ setup      : |
             -DPORT=GTK \
             -DUSE_FLITE=OFF \
             -DUSE_LIBBACKTRACE=OFF \
+            -DCMAKE_INSTALL_LIBEXECDIR=libexec \
             "$@"
     }
 
@@ -134,7 +135,7 @@ build      : |
         export NINJA_STATUS="[${_build_of}/2][%f/%t %es] "
 
         BUILDDIR=${b}
-        env CCACHE_BASEDIR="${PWD}/${b}" %ninja_build -C ${b}
+        env CCACHE_BASEDIR="${PWD}/${b}" %cmake_build
     done
 install    : |
     function add_to_license_files() {
@@ -157,9 +158,9 @@ install    : |
 
     for b in gtk41 gtk6; do
         BUILDDIR=${b}
-        %ninja_install -C ${b}
+        %cmake_install
 
-        install -dm00755 ${installdir}/usr/share/licenses/libwebkit-${b}
+        %install_dir ${installdir}/usr/share/licenses/libwebkit-${b}
         cp _license_files/* ${installdir}/usr/share/licenses/libwebkit-${b}
     done
 patterns   :

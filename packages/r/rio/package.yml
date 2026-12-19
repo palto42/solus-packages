@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : rio
-version    : 0.5.24
-release    : 12
+version    : 0.5.32
+release    : 16
 source     :
-    - https://github.com/raphamorim/rio/archive/refs/tags/v0.5.24.tar.gz : f8412e719fda7c5d95bcd00aad38d54596998900ad98077dcfc5c1b7c3c9a496
+    - https://github.com/raphamorim/rio/archive/refs/tags/v0.5.32.tar.gz : 04e276bc5613a79cb2826a7fe5439c6a6b4bde8560bfd674d79beb5de61a75ac
 homepage   : https://rioterm.com
 license    : MIT
 component  : system.utils

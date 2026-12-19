@@ -2,10 +2,10 @@
 #
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : uv
-version    : 0.12.3
-release    : 20
+version    : 0.13.10
+release    : 25
 source     :
-    - https://github.com/astral-sh/uv/archive/refs/tags/0.12.3.tar.gz : 7d95d35a941135b96cc344c63b8da427d456900f58621481b909eac00904db7f
+    - https://github.com/astral-sh/uv/archive/refs/tags/0.13.10.tar.gz : 70ca6903100629c77f0539ed2944dcada30d05448eee8bae51a2b28c36b02ca9
 homepage   : https://docs.astral.sh/uv
 license    :
     - Apache-2.0

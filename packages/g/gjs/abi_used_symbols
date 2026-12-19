@@ -8,6 +8,7 @@ libc.so.6:__longjmp_chk
 libc.so.6:__sigsetjmp
 libc.so.6:__stack_chk_fail
 libc.so.6:__vsnprintf_chk
+libc.so.6:abort
 libc.so.6:bind_textdomain_codeset
 libc.so.6:bindtextdomain
 libc.so.6:close
@@ -73,6 +74,7 @@ libcairo.so.2:cairo_device_to_user_distance
 libcairo.so.2:cairo_fill
 libcairo.so.2:cairo_fill_extents
 libcairo.so.2:cairo_fill_preserve
+libcairo.so.2:cairo_font_extents
 libcairo.so.2:cairo_font_face_reference
 libcairo.so.2:cairo_font_options_create
 libcairo.so.2:cairo_font_options_destroy
@@ -81,6 +83,7 @@ libcairo.so.2:cairo_get_current_point
 libcairo.so.2:cairo_get_dash_count
 libcairo.so.2:cairo_get_fill_rule
 libcairo.so.2:cairo_get_font_face
+libcairo.so.2:cairo_get_font_matrix
 libcairo.so.2:cairo_get_group_target
 libcairo.so.2:cairo_get_line_cap
 libcairo.so.2:cairo_get_line_join
@@ -122,6 +125,7 @@ libcairo.so.2:cairo_pattern_create_rgba
 libcairo.so.2:cairo_pattern_destroy
 libcairo.so.2:cairo_pattern_get_extend
 libcairo.so.2:cairo_pattern_get_filter
+libcairo.so.2:cairo_pattern_get_surface
 libcairo.so.2:cairo_pattern_get_type
 libcairo.so.2:cairo_pattern_reference
 libcairo.so.2:cairo_pattern_set_extend
@@ -162,6 +166,7 @@ libcairo.so.2:cairo_select_font_face
 libcairo.so.2:cairo_set_antialias
 libcairo.so.2:cairo_set_dash
 libcairo.so.2:cairo_set_fill_rule
+libcairo.so.2:cairo_set_font_matrix
 libcairo.so.2:cairo_set_font_size
 libcairo.so.2:cairo_set_line_cap
 libcairo.so.2:cairo_set_line_join
@@ -193,9 +198,13 @@ libcairo.so.2:cairo_surface_status
 libcairo.so.2:cairo_surface_write_to_png
 libcairo.so.2:cairo_svg_surface_create
 libcairo.so.2:cairo_text_extents
+libcairo.so.2:cairo_text_path
 libcairo.so.2:cairo_translate
 libcairo.so.2:cairo_user_to_device
 libcairo.so.2:cairo_user_to_device_distance
+libcairo.so.2:cairo_xlib_surface_get_depth
+libcairo.so.2:cairo_xlib_surface_get_height
+libcairo.so.2:cairo_xlib_surface_get_width
 libffi.so.8:ffi_call
 libgio-2.0.so.0:g_cancellable_cancel
 libgio-2.0.so.0:g_cancellable_is_cancelled
@@ -221,9 +230,9 @@ libgio-2.0.so.0:g_dbus_method_invocation_get_type
 libgio-2.0.so.0:g_dbus_method_invocation_return_error
 libgio-2.0.so.0:g_dbus_method_invocation_take_error
 libgio-2.0.so.0:g_file_append_to
-libgio-2.0.so.0:g_file_copy
 libgio-2.0.so.0:g_file_enumerate_children
 libgio-2.0.so.0:g_file_enumerator_iterate
+libgio-2.0.so.0:g_file_equal
 libgio-2.0.so.0:g_file_get_basename
 libgio-2.0.so.0:g_file_get_child
 libgio-2.0.so.0:g_file_get_parent
@@ -232,6 +241,7 @@ libgio-2.0.so.0:g_file_get_path
 libgio-2.0.so.0:g_file_get_relative_path
 libgio-2.0.so.0:g_file_get_type
 libgio-2.0.so.0:g_file_get_uri
+libgio-2.0.so.0:g_file_has_prefix
 libgio-2.0.so.0:g_file_info_get_file_type
 libgio-2.0.so.0:g_file_load_contents
 libgio-2.0.so.0:g_file_load_contents_async
@@ -247,7 +257,7 @@ libgio-2.0.so.0:g_io_error_quark
 libgio-2.0.so.0:g_list_store_insert_sorted
 libgio-2.0.so.0:g_list_store_sort
 libgio-2.0.so.0:g_memory_monitor_dup_default
-libgio-2.0.so.0:g_output_stream_printf
+libgio-2.0.so.0:g_output_stream_write_all
 libgio-2.0.so.0:g_pollable_input_stream_create_source
 libgio-2.0.so.0:g_pollable_input_stream_is_readable
 libgio-2.0.so.0:g_resources_lookup_data
@@ -446,7 +456,6 @@ libglib-2.0.so.0:g_bytes_new_static
 libglib-2.0.so.0:g_bytes_unref
 libglib-2.0.so.0:g_bytes_unref_to_array
 libglib-2.0.so.0:g_bytes_unref_to_data
-libglib-2.0.so.0:g_canonicalize_filename
 libglib-2.0.so.0:g_clear_error
 libglib-2.0.so.0:g_convert
 libglib-2.0.so.0:g_date_new_dmy
@@ -456,13 +465,13 @@ libglib-2.0.so.0:g_error_matches
 libglib-2.0.so.0:g_error_new
 libglib-2.0.so.0:g_error_new_literal
 libglib-2.0.so.0:g_file_get_contents
+libglib-2.0.so.0:g_file_set_contents_full
 libglib-2.0.so.0:g_file_test
 libglib-2.0.so.0:g_filename_from_utf8
 libglib-2.0.so.0:g_filename_to_utf8
 libglib-2.0.so.0:g_fprintf
 libglib-2.0.so.0:g_free
 libglib-2.0.so.0:g_free_sized
-libglib-2.0.so.0:g_get_current_dir
 libglib-2.0.so.0:g_get_monotonic_time
 libglib-2.0.so.0:g_get_system_data_dirs
 libglib-2.0.so.0:g_get_user_cache_dir
@@ -482,8 +491,8 @@ libglib-2.0.so.0:g_hash_table_replace
 libglib-2.0.so.0:g_hash_table_size
 libglib-2.0.so.0:g_hash_table_steal_all
 libglib-2.0.so.0:g_hash_table_unref
-libglib-2.0.so.0:g_idle_add
 libglib-2.0.so.0:g_idle_add_full
+libglib-2.0.so.0:g_idle_add_once
 libglib-2.0.so.0:g_intern_static_string
 libglib-2.0.so.0:g_intern_string
 libglib-2.0.so.0:g_list_append
@@ -605,7 +614,6 @@ libglib-2.0.so.0:g_string_free_and_steal
 libglib-2.0.so.0:g_string_insert_c
 libglib-2.0.so.0:g_string_insert_len
 libglib-2.0.so.0:g_string_new
-libglib-2.0.so.0:g_string_sized_new
 libglib-2.0.so.0:g_strndup
 libglib-2.0.so.0:g_strsplit
 libglib-2.0.so.0:g_strv_builder_add
@@ -1116,6 +1124,7 @@ libmozjs-140.so:_ZN2js13ToBooleanSlowEN2JS6HandleINS0_5ValueEEE
 libmozjs-140.so:_ZN2js14GenericPrinter21setPendingOutOfMemoryEv
 libmozjs-140.so:_ZN2js14GenericPrinter3putEN7mozilla4SpanIKDsLm18446744073709551615EEE
 libmozjs-140.so:_ZN2js14GenericPrinter3putEN7mozilla4SpanIKhLm18446744073709551615EEE
+libmozjs-140.so:_ZN2js14GenericPrinter6printfEPKcz
 libmozjs-140.so:_ZN2js15ProtoKeyToClassE10JSProtoKey
 libmozjs-140.so:_ZN2js15SetDOMCallbacksEP9JSContextPKNS_14JSDOMCallbacksE
 libmozjs-140.so:_ZN2js15TempAllocPolicy13onOutOfMemoryEmNS_13AllocFunctionEmPv

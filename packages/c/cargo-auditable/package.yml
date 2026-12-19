@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : cargo-auditable
-version    : 0.6.5
-release    : 3
+version    : 0.7.7
+release    : 5
 source     :
-    - https://github.com/rust-secure-code/cargo-auditable/archive/refs/tags/v0.6.5.tar.gz : 5e7dad2d00cba7f09f92f457999d15b7fb786a5ddd1adf87ddbc634878ab5589
+    - https://github.com/rust-secure-code/cargo-auditable/archive/refs/tags/v0.7.7.tar.gz : cab2a4b65cfde0734c98416740d24d4e3f03441ea8a0b385f0431e35244a05aa
 license    :
     - Apache-2.0
     - MIT
@@ -21,6 +21,7 @@ build      : |
     %cargo_build
 install    : |
     %cargo_install
-    install -Dm00644 cargo-auditable/cargo-auditable.1 -t $installdir/usr/share/man/man1
+    %install_file cargo-auditable/cargo-auditable.1 -t $installdir/usr/share/man/man1
+    %install_license LICENSE-*
 check      : |
     %cargo_test -- --skip "test_wasm"

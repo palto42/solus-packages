@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : freerdp
-version    : 3.30.0
-release    : 56
+version    : 3.34.2
+release    : 64
 source     :
-    - https://pub.freerdp.com/releases/freerdp-3.30.0.tar.xz : 1a1df431fd35ec85706fb6c1729cda4ce82379ed87a4c880f8dd570c5625583a
+    - https://pub.freerdp.com/releases/freerdp-3.34.2.tar.xz : 85fbae2b728b7cde64c284e1d12750df3c5bd09c7afb2856c1ce24710bf2cafd
 homepage   : https://www.freerdp.com/
 license    : Apache-2.0
 component  :
@@ -47,16 +47,20 @@ rundeps    :
         - freerdp-libs
         - fuse-devel
 clang      : true
-optimize   : thin-lto
+optimize   :
+    - thin-lto
 setup      : |
     %cmake_ninja \
         -DWITH_MANPAGES=ON \
         -DWITH_SIMD=ON \
+        -DBUILD_TESTING=ON
 build      : |
-    %ninja_build
+    %cmake_build
 install    : |
-    %ninja_install
+    %cmake_install
     %install_license LICENSE
+check      : |
+    %cmake_test
 patterns   :
     - libs :
         - /usr/lib64/libfreerdp*.so.*

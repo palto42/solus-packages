@@ -1,23 +1,28 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : automake
-version    : 1.18.1
-release    : 16
+version    : '1.20'
+release    : 18
 source     :
-    - https://ftpmirror.gnu.org/gnu/automake/automake-1.18.1.tar.xz : 168aa363278351b89af56684448f525a5bce5079d0b6842bd910fdd3f1646887
+    - https://ftpmirror.gnu.org/gnu/automake/automake-1.20.tar.xz : f6f34dad4cbe395715762b0710f7c511e39bd5cf777e6b95818ccbecf7714248
 homepage   : https://www.gnu.org/software/automake/
 license    : GPL-2.0-or-later
 component  : system.devel
 summary    : Automake is a tool for automatically generating `Makefile.in' files compliant with the GNU Coding Standards
 description: |
     Automake is a tool for automatically generating `Makefile.in' files compliant with the GNU Coding Standards
+optimize   :
+    - speed
+    - lto
 setup      : |
     %configure
 build      : |
     %make
 install    : |
     %make_install
+    %install_license COPYING
+
     # enable legacy eopkg builds (non-ypkg) to reconfigure
-    export main_version="1.18.1"
-    ln -s automake-${main_version} $installdir/usr/share/gnuconfig
+    export main_version="1.20"
+    ln -s automake-${main_version} ${installdir}/usr/share/gnuconfig
 check      : |
     %make check

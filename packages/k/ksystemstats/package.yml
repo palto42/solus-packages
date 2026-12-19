@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : ksystemstats
-version    : 6.7.4
-release    : 76
+version    : 6.8.4
+release    : 81
 source     :
-    - https://download.kde.org/stable/plasma/6.7.4/ksystemstats-6.7.4.tar.xz : 919f2436ff8da8ff6ea7d2c007bdaf6bcd8a2f096d0544ba450124ffac56dc94
+    - https://download.kde.org/stable/plasma/6.8.4/ksystemstats-6.8.4.tar.xz : 393a014fc24f6d9093e4ff1170f9d4de3667fd1ee367f9ac17ff2d55b9fdb1f0
 homepage   : https://invent.kde.org/plasma/ksystemstats
 license    :
     - BSD-2-Clause

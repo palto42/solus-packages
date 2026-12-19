@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kf6-knotifyconfig
-version    : 6.28.0
-release    : 34
+version    : 6.33.0
+release    : 39
 source     :
-    - https://download.kde.org/stable/frameworks/6.28/knotifyconfig-6.28.0.tar.xz : 142cb399c5b55ed0d85f752f8fbb3db3f5930cbfa09737fdb17af6c2dfa073f6
+    - https://download.kde.org/stable/frameworks/6.33/knotifyconfig-6.33.0.tar.xz : 85a6e1e6656de670b05db1ff0b170a88ba32c186f124dc98cfe5909772a59b37
 homepage   : https://community.kde.org/Frameworks
 license    :
     - CC0-1.0

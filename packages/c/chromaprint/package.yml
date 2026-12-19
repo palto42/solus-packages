@@ -1,9 +1,10 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : chromaprint
-version    : 1.6.0
-release    : 15
+version    : 1.6.2
+release    : 17
 source     :
-    - https://github.com/acoustid/chromaprint/archive/v1.6.0.tar.gz : 65bfce4a35b2e673dbcda917b6aa577e2f145cf805243d19e6a50fea2a520c2a
+    - https://github.com/acoustid/chromaprint/archive/refs/tags/v1.6.2.tar.gz : 
+        7f92ea1141429b43f695a1ba56d5058132f89fae5f137ce705afc57734f6b5fa
 license    : LGPL-2.1-or-later
 component  : programming.library
 homepage   : https://acoustid.org/chromaprint

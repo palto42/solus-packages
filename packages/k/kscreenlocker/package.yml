@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kscreenlocker
-version    : 6.7.4
-release    : 150
+version    : 6.8.4
+release    : 158
 source     :
-    - https://download.kde.org/stable/plasma/6.7.4/kscreenlocker-6.7.4.tar.xz : f9cd525d501f08931f2c0b4d08f5384588967bc89fac62e39ed4ae2da2925a39
+    - https://download.kde.org/stable/plasma/6.8.4/kscreenlocker-6.8.4.tar.xz : e8fac565c4d97a2805ebb89991f8fc67329bad74f4999cb3c722fe5848875393
 homepage   : https://www.kde.org/workspaces/plasmadesktop/
 license    :
     - BSD-3-Clause
@@ -18,10 +18,11 @@ summary    : Library and components for secure lock screen architecture
 description: |
     Library and components for secure lock screen architecture.
 builddeps  :
+    - pkgconfig(Qt6Core)
+    - pkgconfig(Qt6Qml)
     - pkgconfig(KF6Screen)
     - pkgconfig(KF6WindowSystem)
     - pkgconfig(pam)
-    - pkgconfig(wayland-server)
     - pkgconfig(xcb-keysyms)
     - pkgconfig(xcb-util)
     - pkgconfig(xi)

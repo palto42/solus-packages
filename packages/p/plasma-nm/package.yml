@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : plasma-nm
-version    : 6.7.4
-release    : 150
+version    : 6.8.4
+release    : 158
 source     :
-    - https://download.kde.org/stable/plasma/6.7.4/plasma-nm-6.7.4.tar.xz : c4d49e08072510ed1d2ea9e124dcf493a86458391c756d14aaac28c2c0a7e484
+    - https://download.kde.org/stable/plasma/6.8.4/plasma-nm-6.8.4.tar.xz : 74111ea898fa1fc5f72c895f22a261d1c8c2a4990ba6b4991be7458258570ced
 homepage   : https://www.kde.org/workspaces/plasmadesktop/
 license    :
     - BSD-3-Clause
@@ -29,7 +29,7 @@ builddeps  :
     - kf6-kio-devel
     - kf6-kirigami-devel
     - kf6-knotifications-devel
-    - kf6-ksvg-devel
+    - kf6-kquickcharts-devel
     - kf6-kwallet-devel
     - kf6-modemmanager-qt-devel
     - kf6-networkmanager-qt-devel

@@ -34,21 +34,25 @@
             <Path fileType="library">/usr/lib64/snapd/info</Path>
             <Path fileType="library">/usr/lib64/snapd/snap</Path>
             <Path fileType="library">/usr/lib64/snapd/snap-confine</Path>
-            <Path fileType="library">/usr/lib64/snapd/snap-confine.v2-only.caps</Path>
             <Path fileType="library">/usr/lib64/snapd/snap-device-helper</Path>
             <Path fileType="library">/usr/lib64/snapd/snap-discard-ns</Path>
             <Path fileType="library">/usr/lib64/snapd/snap-exec</Path>
             <Path fileType="library">/usr/lib64/snapd/snap-failure</Path>
+            <Path fileType="library">/usr/lib64/snapd/snap-fde-keymgr</Path>
             <Path fileType="library">/usr/lib64/snapd/snap-gdbserver-shim</Path>
+            <Path fileType="library">/usr/lib64/snapd/snap-gpio-helper</Path>
             <Path fileType="library">/usr/lib64/snapd/snap-mgmt</Path>
+            <Path fileType="library">/usr/lib64/snapd/snap-preseed</Path>
+            <Path fileType="library">/usr/lib64/snapd/snap-recovery-chooser</Path>
             <Path fileType="library">/usr/lib64/snapd/snap-seccomp</Path>
             <Path fileType="library">/usr/lib64/snapd/snap-strace-shim</Path>
             <Path fileType="library">/usr/lib64/snapd/snap-update-ns</Path>
             <Path fileType="library">/usr/lib64/snapd/snapctl</Path>
             <Path fileType="library">/usr/lib64/snapd/snapd</Path>
             <Path fileType="library">/usr/lib64/snapd/snapd-apparmor</Path>
+            <Path fileType="library">/usr/lib64/snapd/snapd-tool-wrap</Path>
             <Path fileType="library">/usr/lib64/snapd/snapd.run-from-snap</Path>
-            <Path fileType="library">/usr/lib64/systemd/system-preset/20-snap.preset</Path>
+            <Path fileType="library">/usr/lib64/systemd/system-preset/60-snap.preset</Path>
             <Path fileType="library">/usr/lib64/systemd/system/snapd.apparmor.service</Path>
             <Path fileType="library">/usr/lib64/systemd/system/snapd.failure.service</Path>
             <Path fileType="library">/usr/lib64/systemd/system/snapd.gpio-chardev-setup.target</Path>
@@ -81,9 +85,9 @@
         </Files>
     </Package>
     <History>
-        <Update release="96">
-            <Date>2026-07-15</Date>
-            <Version>2.76</Version>
+        <Update release="99">
+            <Date>2026-11-22</Date>
+            <Version>2.78</Version>
             <Comment>Packaging update</Comment>
             <Name>Silke Hofstra</Name>
             <Email>silke@slxh.eu</Email>

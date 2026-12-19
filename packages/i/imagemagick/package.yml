@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : imagemagick
-version    : 7.1.2.29
-release    : 224
+version    : 7.1.2.38
+release    : 237
 source     :
-    - https://github.com/ImageMagick/ImageMagick/archive/refs/tags/7.1.2-29.tar.gz : b05924ad73c6932ba62c9b32f338f0619b90b767162c8b767f3566556187a284
+    - https://github.com/ImageMagick/ImageMagick/archive/refs/tags/7.1.2-38.tar.gz : 87b7fa4c3190143d77acf1ecf0006f2ac8b492bccbab018f7189ed0cc82e1605
 homepage   : https://imagemagick.org/
 license    : Apache-2.0
 component  : multimedia.graphics
@@ -32,25 +32,28 @@ builddeps  :
     - pkgconfig(raqm)
     - ghostscript-devel
 setup      : |
-    %patch -p1 -i $pkgfiles/Stateless.patch
-    %configure --disable-static \
-               --enable-shared \
-               --with-fftw \
-               --with-gslib \
-               --with-jxl \
-               --with-openjp2 \
-               --with-perl \
-               --with-perl-options='INSTALLDIRS=vendor INSTALL_BASE=' \
-               --with-rsvg
+    %patch -p1 -i ${pkgfiles}/Stateless.patch
+
+    %configure \
+        --disable-static \
+        --enable-shared \
+        --with-fftw \
+        --with-gslib \
+        --with-jxl \
+        --with-openjp2 \
+        --with-perl \
+        --with-perl-options='INSTALLDIRS=vendor INSTALL_BASE=' \
+        --with-rsvg
 build      : |
     %make
 install    : |
     %make_install
     %install_license LICENSE
-    install -dm00755 $installdir/usr/share/defaults
-    mv $installdir/etc/ImageMagick-7 $installdir/usr/share/defaults
-    rm -rvf "$installdir/%perl_privlib%"
-    rmdir $installdir/etc
+
+    %install_dir ${installdir}/usr/share/defaults
+    mv ${installdir}/etc/ImageMagick-7 ${installdir}/usr/share/defaults
+    rm -rvf "${installdir}/%perl_privlib%"
+    rmdir ${installdir}/etc
 patterns   :
     - docs :
         - /usr/share/doc

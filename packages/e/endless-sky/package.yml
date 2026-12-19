@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : endless-sky
-version    : 0.10.16
-release    : 25
+version    : 0.11.4
+release    : 28
 source     :
-    - https://github.com/endless-sky/endless-sky/archive/refs/tags/v0.10.16.tar.gz : 8854c676e45dc38ef8e0b0ed28b20213027db055c596495e09e6583ee37e8782
+    - https://github.com/endless-sky/endless-sky/archive/refs/tags/v0.11.4.tar.gz : 971399cc91956171261f5a36429572201a35662db2b1d3615fd6043ee4a38a61
 homepage   : https://endless-sky.github.io/
 license    :
     - CC-BY-SA-4.0
@@ -26,11 +26,12 @@ builddeps  :
     - pkgconfig(sdl2)
     - pkgconfig(x11)
 setup      : |
-    %patch -p1 -i $pkgfiles/0001-Use-standard-directory-for-resource-files.patch
+    %patch -p1 -i ${pkgfiles}/0001-Use-standard-directory-for-resource-files.patch
     %cmake_ninja
 build      : |
     %ninja_build
 install    : |
     %ninja_install
-    install -Dm00755 solusBuildDir/endless-sky $installdir/usr/bin/endless-sky.bin
-    install -Dm00755 $pkgfiles/endless-sky-wrapper $installdir/usr/bin/endless-sky
+    %install_exe solusBuildDir/endless-sky ${installdir}/usr/bin/endless-sky.bin
+    %install_exe ${pkgfiles}/endless-sky-wrapper ${installdir}/usr/bin/endless-sky
+    %install_license copyright license.txt

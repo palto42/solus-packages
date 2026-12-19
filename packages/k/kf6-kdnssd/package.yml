@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kf6-kdnssd
-version    : 6.28.0
-release    : 34
+version    : 6.33.0
+release    : 39
 source     :
-    - https://download.kde.org/stable/frameworks/6.28/kdnssd-6.28.0.tar.xz : f4fe731aad56ae010c2b42f2bd56d4499339bb0839ae2251035132f1a3708df2
+    - https://download.kde.org/stable/frameworks/6.33/kdnssd-6.33.0.tar.xz : 2dc9a5e06b0cc8064be80540576f64460ece86b9e72a9deed226387da245b322
 homepage   : https://community.kde.org/Frameworks
 license    :
     - BSD-3-Clause

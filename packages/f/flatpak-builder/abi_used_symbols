@@ -142,6 +142,7 @@ libgio-2.0.so.0:g_file_make_symbolic_link
 libgio-2.0.so.0:g_file_move
 libgio-2.0.so.0:g_file_new_for_commandline_arg
 libgio-2.0.so.0:g_file_new_for_path
+libgio-2.0.so.0:g_file_new_for_uri
 libgio-2.0.so.0:g_file_query_exists
 libgio-2.0.so.0:g_file_query_file_type
 libgio-2.0.so.0:g_file_query_info
@@ -383,6 +384,7 @@ libglib-2.0.so.0:g_uri_get_path
 libglib-2.0.so.0:g_uri_parse
 libglib-2.0.so.0:g_uri_parse_relative
 libglib-2.0.so.0:g_uri_parse_scheme
+libglib-2.0.so.0:g_uri_peek_scheme
 libglib-2.0.so.0:g_uri_to_string
 libglib-2.0.so.0:g_uri_unescape_bytes
 libglib-2.0.so.0:g_uri_unref
@@ -548,13 +550,13 @@ libostree-1.so.1:ostree_repo_write_config
 libostree-1.so.1:ostree_repo_write_directory_to_mtree
 libostree-1.so.1:ostree_repo_write_mtree
 libostree-1.so.1:ostree_validate_collection_id
-libxml2.so.2:xmlDocDumpFormatMemory
-libxml2.so.2:xmlDocGetRootElement
-libxml2.so.2:xmlFree
-libxml2.so.2:xmlFreeDoc
-libxml2.so.2:xmlNewChild
-libxml2.so.2:xmlNodeSetContent
-libxml2.so.2:xmlReadMemory
+libxml2.so.16:xmlDocDumpFormatMemory
+libxml2.so.16:xmlDocGetRootElement
+libxml2.so.16:xmlFree
+libxml2.so.16:xmlFreeDoc
+libxml2.so.16:xmlNewChild
+libxml2.so.16:xmlNodeSetContent
+libxml2.so.16:xmlReadMemory
 libyaml-0.so.2:yaml_document_delete
 libyaml-0.so.2:yaml_document_get_node
 libyaml-0.so.2:yaml_document_get_root_node

@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : skanpage
-version    : 26.04.3
-release    : 30
+version    : 26.08.3
+release    : 33
 source     :
-    - https://download.kde.org/stable/release-service/26.04.3/src/skanpage-26.04.3.tar.xz : 7e47a747877ee89d506efd3074d392870b9171749b7ba60f5aca1fd1ad5424a2
+    - https://download.kde.org/stable/release-service/26.08.3/src/skanpage-26.08.3.tar.xz : f2c753349f8d9e49114ed037615baab54948a528ca7f464f730b7099e19a8e6f
 homepage   : https://apps.kde.org/skanpage
 license    :
     - BSD-2-Clause

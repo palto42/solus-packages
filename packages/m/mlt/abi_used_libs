@@ -24,6 +24,7 @@ libgcc_s.so.1
 libglib-2.0.so.0
 libgomp.so.1
 libjack.so.0
+liblilv-0.so.0
 libm.so.6
 libmovit.so.8
 libopencv_core.so.413
@@ -35,11 +36,11 @@ libpulse.so.0
 librnnoise.so.0
 librubberband.so.3
 libsamplerate.so.0
-libsox_ng.so.3
+libsox_ng.so.5
 libstdc++.so.6
 libswresample.so.7
 libswscale.so.10
 libvidstab.so.1.2
 libvorbisfile.so.3
-libxml2.so.2
+libxml2.so.16
 libz.so.1

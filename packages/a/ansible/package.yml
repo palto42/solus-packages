@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : ansible
-version    : 2.21.2
-release    : 72
+version    : 2.22.1
+release    : 76
 source     :
-    - https://github.com/ansible/ansible/archive/refs/tags/v2.21.2.tar.gz : 96407120145cbcdb94ecddf1c3ab2b20c5f34bbc91bc9a62e42a6dac51e8f20a
+    - https://github.com/ansible/ansible/archive/refs/tags/v2.22.1.tar.gz : 2e3d495a9334806ddaefb4e9e57a2e28c8a380282e2fc96c5bbf46db09aa9183
 license    : GPL-3.0-or-later
 homepage   : https://www.ansible.com/
 component  : system.utils
@@ -26,7 +26,7 @@ rundeps    :
     - python-resolvelib
     - pyyaml
 build      : |
-    %python3_setup
+    %pyproject_build
 install    : |
-    %python3_install
+    %pyproject_install
     %install_license COPYING

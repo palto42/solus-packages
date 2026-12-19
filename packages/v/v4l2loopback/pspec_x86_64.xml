@@ -20,11 +20,10 @@
 </Description>
         <PartOf>kernel.drivers</PartOf>
         <RuntimeDependencies>
-            <Dependency releaseFrom="357">v4l2loopback-common</Dependency>
+            <Dependency releaseFrom="385">v4l2loopback-common</Dependency>
         </RuntimeDependencies>
         <Files>
-            <Path fileType="data">/lib64/modules/6.18.44-302.lts/extra/v4l2loopback.ko.zst</Path>
-            <Path fileType="library">/usr/lib64/modules/6.18.44-302.lts/extra/v4l2loopback.ko.zst</Path>
+            <Path fileType="library">/usr/lib64/modules/6.18.68-329.lts/extra/v4l2loopback.ko.zst</Path>
         </Files>
     </Package>
     <Package>
@@ -35,6 +34,7 @@
         <PartOf>system.utils</PartOf>
         <Files>
             <Path fileType="executable">/usr/bin/v4l2loopback-ctl</Path>
+            <Path fileType="data">/usr/share/licenses/v4l2loopback/COPYING</Path>
             <Path fileType="man">/usr/share/man/man1/v4l2loopback-ctl.1.zst</Path>
         </Files>
     </Package>
@@ -45,17 +45,16 @@
 </Description>
         <PartOf>kernel.drivers</PartOf>
         <RuntimeDependencies>
-            <Dependency releaseFrom="357">v4l2loopback-common</Dependency>
+            <Dependency releaseFrom="385">v4l2loopback-common</Dependency>
         </RuntimeDependencies>
         <Files>
-            <Path fileType="data">/lib64/modules/7.1.8-352.current/extra/v4l2loopback.ko.zst</Path>
-            <Path fileType="library">/usr/lib64/modules/7.1.8-352.current/extra/v4l2loopback.ko.zst</Path>
+            <Path fileType="library">/usr/lib64/modules/7.3.9-380.current/extra/v4l2loopback.ko.zst</Path>
         </Files>
     </Package>
     <History>
-        <Update release="357">
-            <Date>2026-08-10</Date>
-            <Version>0.15.3</Version>
+        <Update release="385">
+            <Date>2026-12-15</Date>
+            <Version>0.15.4</Version>
             <Comment>Packaging update</Comment>
             <Name>Troy Harvey</Name>
             <Email>harvey@getsol.us</Email>

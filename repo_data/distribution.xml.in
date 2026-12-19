@@ -4339,6 +4339,16 @@
 		<Package>tetrs</Package>
 		<Package>tetrs-dbginfo</Package>
 
+		<!-- Budgie 10.10 deprecations -->
+		<Package>budgie-screensaver</Package>
+		<Package>budgie-screensaver-dbginfo</Package>
+		<Package>budgie-hotcorners-applet</Package>
+		<Package>budgie-window-shuffler</Package>
+		<Package>budgie-screenshot-applet</Package>
+		<Package>budgie-screenshot-applet-dbginfo</Package>
+		<Package>budgie-restart-applet</Package>
+		<Package>budgie-shutdown-timer</Package>
+		
 		<Package>pulseaudio-equalizer</Package>
 		<Package>pulseaudio-module-jack</Package>
 		<Package>pulseaudio-module-jack-32bit</Package>
@@ -4516,6 +4526,228 @@
 		<Package>cheese</Package>
 		<Package>cheese-devel</Package>
 		<Package>cheese-dbginfo</Package>
+		<Package>cheese-docs</Package>
+		<Package>libcheese</Package>
+
+		<!-- Dead upstream, depended on qt5-webengine -->
+		<Package>wiznote</Package>
+		<Package>wiznote-dbginfo</Package>
+
+		<!-- Ancient unmaintained -->
+		<Package>gdl</Package>
+		<Package>gdl-dbginfo</Package>
+		<Package>gdl-devel</Package>
+
+		<!-- Unmaintained KDE 5 app, depended on qt5-webengine -->
+		<Package>semantik</Package>
+		<Package>semantik-dbginfo</Package>
+
+		<!-- Archived upstream, depended on qt5-webengine -->
+		<Package>fcitx-libpinyin</Package>
+		<Package>fcitx-libpinyin-dbginfo</Package>
+
+		<!-- Renamed to jellyfin-desktop -->
+		<Package>jellyfin-media-player</Package>
+		<Package>jellyfin-media-player-dbginfo</Package>
+
+		<!-- EOL Chromium, no remaining reverse dependencies -->
+		<Package>python-qtwebengine</Package>
+		<Package>python-qtwebengine-dbginfo</Package>
+		<Package>qt5-webengine</Package>
+		<Package>qt5-webengine-dbginfo</Package>
+		<Package>qt5-webengine-demos</Package>
+		<Package>qt5-webengine-devel</Package>
+
+		<!-- No longer in active development -->
+		<Package>gjitenkai</Package>
+		<Package>gjitenkai-dbginfo</Package>
+
+		<!-- No active development -->
+		<Package>bookworm</Package>
+		<Package>bookworm-dbginfo</Package>		
+
+		<!-- No active development -->
+		<Package>easyssh</Package>
+		<Package>easyssh-dbginfo</Package>
+
+		<!-- LLVM re organization -->
+		<Package>llvm-clang</Package>
+		<Package>llvm-clang-32bit</Package>
+		<Package>llvm-clang-devel</Package>
+		<Package>llvm-clang-32bit-devel</Package>
+		<Package>libcxx-32bit</Package>
+		<Package>libcxx-32bit-devel</Package>
+
+		<!-- No longer built -->
+		<Package>libp11-kit-docs</Package>
+
+		<!-- Unmaintained -->
+		<Package>gnome-vfs</Package>
+		<Package>gnome-vfs-dbginfo</Package>
+		<Package>gnome-vfs-devel</Package>
+		<Package>gnome-vfs-docs</Package>
+
+		<!-- We don't need two versions of QGIS -->
+		<Package>qgis-ltr</Package>
+		<Package>qgis-ltr-dbginfo</Package>
+		<Package>qgis-ltr-devel</Package>
+
+		<!-- Dead upstream, use zoxide -->
+		<Package>autojump</Package>
+
+		<!-- Part of Opus codec since 2011 -->
+		<Package>celt</Package>
+		<Package>celt-32bit</Package>
+		<Package>celt-dbginfo</Package>
+		<Package>celt-devel</Package>
+
+		<!-- Dead upstream -->
+		<Package>libgda</Package>
+		<Package>libgda-dbginfo</Package>
+		<Package>libgda-devel</Package>
+		<Package>libgda-docs</Package>
+		<Package>sequeler</Package>
+		<Package>sequeler-dbginfo</Package>
+
+		<!-- No active development -->
+		<Package>moc</Package>
+		<Package>moc-dbginfo</Package>
+
+		<!-- No update since 2020ish -->
+		<Package>psensor</Package>
+		<Package>psensor-dbginfo</Package>
+
+		<!-- Replaced with active fork plank-reloaded -->
+		<Package>plank</Package>
+		<Package>plank-dbginfo</Package>
+		<Package>plank-devel</Package>
+
+		<!-- Dead upstream, Not used by other packages -->
+		<Package>shntool</Package>
+		<Package>shntool-dbginfo</Package>
+
+		<!-- Dead for 7ish years, nothing uses it now-->
+		<Package>liblastfm</Package>
+		<Package>liblastfm-dbginfo</Package>
+		<Package>liblastfm-devel</Package>
+
+		<!-- Obsolete, newer version in repo, nothing uses it -->
+		<Package>allegro4</Package>
+		<Package>allegro4-dbginfo</Package>
+		<Package>allegro4-devel</Package>
+
+		<!-- Dead upstream, replaced by ZeroSpades -->
+		<Package>openspades</Package>
+		<Package>openspades-dbginfo</Package>
+
+		<!-- Dead upstream, not used by other packages -->
+		<Package>seccure</Package>
+		<Package>seccure-dbginfo</Package>
+
+		<!-- Now part of KDE Framworks, see kf6-kmime -->
+		<Package>kmime</Package>
+		<Package>kmime-devel</Package>
+		<Package>kmime-dbginfo</Package>
+
+		<!-- Archived upstream -->
+		<Package>libchamplain</Package>
+		<Package>libchamplain-dbginfo</Package>
+		<Package>libchamplain-devel</Package>
+		<Package>libchamplain-docs</Package>
+		<Package>input-leap</Package>
+		<Package>input-leap-dbginfo</Package>
+		<Package>clutter-gst</Package>
+		<Package>clutter-gst-dbginfo</Package>
+		<Package>clutter-gst-devel</Package>
+		<Package>clutter-gst-docs</Package>
+		<Package>clutter-gtk</Package>
+		<Package>clutter-gtk-dbginfo</Package>
+		<Package>clutter-gtk-devel</Package>
+		<Package>clutter-gtk-docs</Package>
+
+		<!-- Dead upstream, not used by other packages -->
+		<Package>adms</Package>
+		<Package>adms-dbginfo</Package>
+
+		<!-- devel package no longer exists -->
+		<Package>umbrello-devel</Package>
+
+		<!-- Dead upstream, many alternatives -->
+		<Package>cuppa</Package>
+		<Package>cuppa-dbginfo</Package>
+
+		<!-- Merged back into main gedit package -->
+		<Package>gedit-plugins</Package>
+		<Package>gedit-plugins-common</Package>
+		<Package>gedit-plugins-dbginfo</Package>
+		<Package>gedit-plugin-bookmarks</Package>
+		<Package>gedit-plugin-drawspaces</Package>
+		<Package>gedit-plugin-smartspaces</Package>
+		<Package>gedit-plugin-wordcompletion</Package>
+
+		<!-- Dead upstream, does not function -->
+		<Package>haste-client</Package>
+
+		<!-- Renamed to dux-foo -->
+		<Package>dankcalendar</Package>
+		<Package>dankcalendar-dbginfo</Package>
+		<Package>dankmaterialshell</Package>
+		<Package>dankmaterialshell-dbgunfo</Package>
+		<Package>dgop</Package>
+		<Package>dgop-dbginfo</Package>
+		<Package>dsearch</Package>
+		<Package>dsearch-dbginfo</Package>
+
+		<!-- Deprecated upstream with Plasma v6.8.0 -->
+		<Package>kgamma</Package>
+		<Package>kgamma-dbginfo</Package>
+		<Package>plasma-x11</Package>
+		<Package>kwin-x11</Package>
+		<Package>kwin-x11-devel</Package>
+		<Package>kwin-x11-dbginfo</Package>
+		<Package>wacomtablet</Package>
+		<Package>wacomtablet-dbginfo</Package>
+
+		<!-- Merged with python-proton-vpn-core-api -->
+		<Package>python-proton-vpn-local-agent</Package>
+		<Package>python-proton-vpn-local-agent-dbginfo</Package>
+
+		<!-- Dead upstream, no longer functions -->
+		<Package>haste-it</Package>
+		<Package>haste-it-dgbinfo</Package>
+
+		<!-- Project archived, does not build -->
+		<Package>fb2converter</Package>
+		<Package>fb2converter-dbginfo</Package>
+		<Package>fb2converter-32bit-dbginfo</Package>
+
+		<!-- Renamed to match upstream, geode-gem -->
+	        <Package>gem</Package>
+
+		<!-- Archived long ago -->
+		<Package>budgie-haste-applet</Package>
+		<Package>budgie-haste-applet-dbginfo</Package>
+
+		<!-- Renamed to match upstream, focus-time -->
+	        <Package>gnome-pomodoro</Package>
+	        <Package>gnome-pomodoro-devel</Package>
+	        <Package>gnome-pomodoro-dbginfo</Package>
+
+		<!-- No longer required for suricata  -->
+		<Package>libhtp</Package>
+		<Package>libhtp-dbginfo</Package>
+		<Package>libhtp-devel</Package>
+
+		<!-- Project archived, does not build -->
+		<Package>cli-visualizer</Package>
+		<Package>cli-visualizer-dbginfo</Package>
+
+		<!-- 0.13 doesn't build with Rust 1.100, next version just entered beta, and still doesn't work -->
+		<Package>naev</Package>
+		<Package>naev-dbginfo</Package>
+
+		<Package>libmpack</Package>
+		<Package>libmpack-dbginfo</Package>
 
 	</Obsoletes>
 </PISI>

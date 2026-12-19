@@ -4,7 +4,7 @@
         <Homepage>https://www.kernel.org/</Homepage>
         <Packager>
             <Name>Evan Maddock</Name>
-            <Email>maddock.evan@vivaldi.net</Email>
+            <Email>evan@getsol.us</Email>
         </Packager>
         <License>GPL-2.0-only</License>
         <PartOf>system.devel</PartOf>
@@ -171,7 +171,9 @@
             <Path fileType="header">/usr/include/linux/affs_hardblocks.h</Path>
             <Path fileType="header">/usr/include/linux/agpgart.h</Path>
             <Path fileType="header">/usr/include/linux/aio_abi.h</Path>
+            <Path fileType="header">/usr/include/linux/alloc_tag.h</Path>
             <Path fileType="header">/usr/include/linux/am437x-vpfe.h</Path>
+            <Path fileType="header">/usr/include/linux/amd-pmf.h</Path>
             <Path fileType="header">/usr/include/linux/amt.h</Path>
             <Path fileType="header">/usr/include/linux/android/binder.h</Path>
             <Path fileType="header">/usr/include/linux/android/binder_netlink.h</Path>
@@ -184,23 +186,12 @@
             <Path fileType="header">/usr/include/linux/aspeed-video.h</Path>
             <Path fileType="header">/usr/include/linux/atalk.h</Path>
             <Path fileType="header">/usr/include/linux/atm.h</Path>
-            <Path fileType="header">/usr/include/linux/atm_eni.h</Path>
-            <Path fileType="header">/usr/include/linux/atm_he.h</Path>
-            <Path fileType="header">/usr/include/linux/atm_idt77105.h</Path>
-            <Path fileType="header">/usr/include/linux/atm_nicstar.h</Path>
-            <Path fileType="header">/usr/include/linux/atm_tcp.h</Path>
-            <Path fileType="header">/usr/include/linux/atm_zatm.h</Path>
             <Path fileType="header">/usr/include/linux/atmapi.h</Path>
-            <Path fileType="header">/usr/include/linux/atmarp.h</Path>
             <Path fileType="header">/usr/include/linux/atmbr2684.h</Path>
-            <Path fileType="header">/usr/include/linux/atmclip.h</Path>
             <Path fileType="header">/usr/include/linux/atmdev.h</Path>
             <Path fileType="header">/usr/include/linux/atmioc.h</Path>
-            <Path fileType="header">/usr/include/linux/atmlec.h</Path>
-            <Path fileType="header">/usr/include/linux/atmmpc.h</Path>
             <Path fileType="header">/usr/include/linux/atmppp.h</Path>
             <Path fileType="header">/usr/include/linux/atmsap.h</Path>
-            <Path fileType="header">/usr/include/linux/atmsvc.h</Path>
             <Path fileType="header">/usr/include/linux/audit.h</Path>
             <Path fileType="header">/usr/include/linux/auto_dev-ioctl.h</Path>
             <Path fileType="header">/usr/include/linux/auto_fs.h</Path>
@@ -229,7 +220,6 @@
             <Path fileType="header">/usr/include/linux/btrfs_tree.h</Path>
             <Path fileType="header">/usr/include/linux/byteorder/big_endian.h</Path>
             <Path fileType="header">/usr/include/linux/byteorder/little_endian.h</Path>
-            <Path fileType="header">/usr/include/linux/cachefiles.h</Path>
             <Path fileType="header">/usr/include/linux/can.h</Path>
             <Path fileType="header">/usr/include/linux/can/bcm.h</Path>
             <Path fileType="header">/usr/include/linux/can/error.h</Path>
@@ -283,6 +273,9 @@
             <Path fileType="header">/usr/include/linux/dns_resolver.h</Path>
             <Path fileType="header">/usr/include/linux/dpll.h</Path>
             <Path fileType="header">/usr/include/linux/dqblk_xfs.h</Path>
+            <Path fileType="header">/usr/include/linux/drbd.h</Path>
+            <Path fileType="header">/usr/include/linux/drbd_genl.h</Path>
+            <Path fileType="header">/usr/include/linux/drbd_limits.h</Path>
             <Path fileType="header">/usr/include/linux/dvb/audio.h</Path>
             <Path fileType="header">/usr/include/linux/dvb/ca.h</Path>
             <Path fileType="header">/usr/include/linux/dvb/dmx.h</Path>
@@ -293,7 +286,6 @@
             <Path fileType="header">/usr/include/linux/dvb/video.h</Path>
             <Path fileType="header">/usr/include/linux/dw100.h</Path>
             <Path fileType="header">/usr/include/linux/edd.h</Path>
-            <Path fileType="header">/usr/include/linux/efs_fs_sb.h</Path>
             <Path fileType="header">/usr/include/linux/elf-em.h</Path>
             <Path fileType="header">/usr/include/linux/elf-fdpic.h</Path>
             <Path fileType="header">/usr/include/linux/elf.h</Path>
@@ -429,6 +421,7 @@
             <Path fileType="header">/usr/include/linux/ipv6_route.h</Path>
             <Path fileType="header">/usr/include/linux/irqnr.h</Path>
             <Path fileType="header">/usr/include/linux/iso_fs.h</Path>
+            <Path fileType="header">/usr/include/linux/issei.h</Path>
             <Path fileType="header">/usr/include/linux/isst_if.h</Path>
             <Path fileType="header">/usr/include/linux/ivtv.h</Path>
             <Path fileType="header">/usr/include/linux/ivtvfb.h</Path>
@@ -474,6 +467,7 @@
             <Path fileType="header">/usr/include/linux/media.h</Path>
             <Path fileType="header">/usr/include/linux/media/amlogic/c3-isp-config.h</Path>
             <Path fileType="header">/usr/include/linux/media/arm/mali-c55-config.h</Path>
+            <Path fileType="header">/usr/include/linux/media/dreamchip/rppx1-config.h</Path>
             <Path fileType="header">/usr/include/linux/media/raspberrypi/pisp_be_config.h</Path>
             <Path fileType="header">/usr/include/linux/media/raspberrypi/pisp_common.h</Path>
             <Path fileType="header">/usr/include/linux/media/raspberrypi/pisp_fe_config.h</Path>
@@ -803,13 +797,13 @@
             <Path fileType="header">/usr/include/linux/stm.h</Path>
             <Path fileType="header">/usr/include/linux/string.h</Path>
             <Path fileType="header">/usr/include/linux/sunrpc/debug.h</Path>
+            <Path fileType="header">/usr/include/linux/sunrpc_netlink.h</Path>
             <Path fileType="header">/usr/include/linux/surface_aggregator/cdev.h</Path>
             <Path fileType="header">/usr/include/linux/surface_aggregator/dtx.h</Path>
             <Path fileType="header">/usr/include/linux/suspend_ioctls.h</Path>
             <Path fileType="header">/usr/include/linux/swab.h</Path>
             <Path fileType="header">/usr/include/linux/switchtec_ioctl.h</Path>
             <Path fileType="header">/usr/include/linux/sync_file.h</Path>
-            <Path fileType="header">/usr/include/linux/synclink.h</Path>
             <Path fileType="header">/usr/include/linux/sysctl.h</Path>
             <Path fileType="header">/usr/include/linux/sysinfo.h</Path>
             <Path fileType="header">/usr/include/linux/target_core_user.h</Path>
@@ -922,6 +916,7 @@
             <Path fileType="header">/usr/include/linux/virtio_balloon.h</Path>
             <Path fileType="header">/usr/include/linux/virtio_blk.h</Path>
             <Path fileType="header">/usr/include/linux/virtio_bt.h</Path>
+            <Path fileType="header">/usr/include/linux/virtio_can.h</Path>
             <Path fileType="header">/usr/include/linux/virtio_config.h</Path>
             <Path fileType="header">/usr/include/linux/virtio_console.h</Path>
             <Path fileType="header">/usr/include/linux/virtio_crypto.h</Path>
@@ -1036,9 +1031,7 @@
             <Path fileType="header">/usr/include/sound/sb16_csp.h</Path>
             <Path fileType="header">/usr/include/sound/scarlett2.h</Path>
             <Path fileType="header">/usr/include/sound/sfnt_info.h</Path>
-            <Path fileType="header">/usr/include/sound/skl-tplg-interface.h</Path>
             <Path fileType="header">/usr/include/sound/snd_ar_tokens.h</Path>
-            <Path fileType="header">/usr/include/sound/snd_sst_tokens.h</Path>
             <Path fileType="header">/usr/include/sound/sof/abi.h</Path>
             <Path fileType="header">/usr/include/sound/sof/fw.h</Path>
             <Path fileType="header">/usr/include/sound/sof/header.h</Path>
@@ -1058,12 +1051,12 @@
         </Replaces>
     </Package>
     <History>
-        <Update release="117">
-            <Date>2026-07-14</Date>
-            <Version>7.1.3</Version>
+        <Update release="119">
+            <Date>2026-11-07</Date>
+            <Version>7.3.3</Version>
             <Comment>Packaging update</Comment>
             <Name>Evan Maddock</Name>
-            <Email>maddock.evan@vivaldi.net</Email>
+            <Email>evan@getsol.us</Email>
         </Update>
     </History>
 </PISI>

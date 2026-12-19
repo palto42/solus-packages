@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : gstreamer
-version    : 1.28.6
-release    : 142
+version    : 1.28.10
+release    : 153
 source     :
-    - https://gitlab.freedesktop.org/gstreamer/gstreamer/-/archive/1.28.6/gstreamer-1.28.6.tar.gz : c46ea808af5f073ee68cd0e66734c1c103a2bd001e7a3e35c79908613f11d17b
+    - https://gitlab.freedesktop.org/gstreamer/gstreamer/-/archive/1.28.10/gstreamer-1.28.10.tar.gz : 86303cf683ca70189b8dc5e10dbb22e4faa281e8ec14155a476228cd820f6d54
 homepage   : https://gstreamer.freedesktop.org/
 license    : LGPL-2.1-or-later
 component  :
@@ -221,7 +221,8 @@ rundeps    :
     - plugins-ugly-devel :
         - gstreamer-plugins-ugly
 clang      : true
-optimize   : thin-lto
+optimize   :
+    - thin-lto
 environment: |
     # Make cargo use system libzstd
     export ZSTD_SYS_USE_PKG_CONFIG=1
@@ -270,13 +271,13 @@ setup      : |
         -D ges=enabled \
         $CONFIGURE_OPTIONS
 build      : |
-    %ninja_build
+    %meson_build
 install    : |
-    %ninja_install
+    %meson_install
     %install_license LICENSE
 check      : |
     unset LD_PRELOAD
-    %ninja_check
+    %meson_test
 patterns   :
     - 32bit :
         - /usr/share/gdb/auto-load/usr/lib32/
@@ -668,6 +669,7 @@ patterns   :
         - /usr/lib64/libgstcodecs-1.0.so.*
         - /usr/lib64/libgstcuda-1.0.so.*
         - /usr/lib64/libgstdxva-1.0.so.*
+        - /usr/lib64/libgsthip-1.0.so.*
         - /usr/lib64/libgsthip.so.*
         - /usr/lib64/libgstinsertbin-1.0.so.*
         - /usr/lib64/libgstisoff-1.0.so.*
@@ -725,6 +727,7 @@ patterns   :
         - /usr/lib64/libgstcodecs-1.0.so
         - /usr/lib64/libgstcuda-1.0.so
         - /usr/lib64/libgstdxva-1.0.so
+        - /usr/lib64/libgsthip-1.0.so
         - /usr/lib64/libgsthip.so
         - /usr/lib64/libgstinsertbin-1.0.so
         - /usr/lib64/libgstisoff-1.0.so

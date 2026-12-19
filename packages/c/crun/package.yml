@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : crun
-version    : '1.28'
-release    : 4
+version    : '1.31'
+release    : 7
 source     :
-    - https://github.com/containers/crun/releases/download/1.28/crun-1.28.tar.zst : 62b82f7db89df3652970d9ad76f635a177d09bcb543c8d1dae13a749cd3e6e35
+    - https://github.com/containers/crun/releases/download/1.31/crun-1.31.tar.zst : cb76a7951438205466725307e4061da6d1dfdc202bdf675cf209c7037b94002b
 homepage   : https://github.com/containers/crun
 license    :
     - GPL-2.0-only
@@ -20,7 +20,6 @@ builddeps  :
     - go-md2man
     - gperf
 setup      : |
-    %patch -p1 -i ${pkgfiles}/export-json-gen-symbols.patch
     %configure \
         --enable-shared \
         --disable-static

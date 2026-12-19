@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : fooyin
-version    : 0.12.2
-release    : 27
+version    : 0.16.2
+release    : 33
 source     :
-    - https://github.com/fooyin/fooyin/archive/refs/tags/v0.12.2.tar.gz : 4a4f511ad2a538478f6c9b5ddd397cf4b1616d66ab0d78d9d501527d6943d92f
+    - https://github.com/fooyin/fooyin/archive/refs/tags/v0.16.2.tar.gz : 4b27dde2e12ba1be89cdfda5a3481983b7ffe39556ed7e3aa4f89c815530e482
 homepage   : https://www.fooyin.org/
 license    : GPL-3.0-or-later
 component  : multimedia.audio
@@ -17,7 +17,10 @@ builddeps  :
     - pkgconfig(Qt6SvgWidgets)
     - pkgconfig(alsa)
     - pkgconfig(icu-i18n)
+    - pkgconfig(libarchive)
     - pkgconfig(libavfilter)
+    - pkgconfig(libcdio)
+    - pkgconfig(libcdio_paranoia)
     - pkgconfig(libspa-0.2)
     - pkgconfig(sdl2)
     - pkgconfig(sndfile)

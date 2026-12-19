@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : libp11
-version    : 0.4.18
-release    : 4
+version    : 0.4.21
+release    : 6
 source     :
-    - https://github.com/OpenSC/libp11/releases/download/libp11-0.4.18/libp11-0.4.18.tar.gz : 9292de67ca73aba1deacf577c9086b595765f36ef47712cfeb49fa31f6e772fb
+    - https://github.com/OpenSC/libp11/releases/download/libp11-0.4.21/libp11-0.4.21.tar.gz : efdb523aef8613d447e6a2d38227d4b389866f4bcf4b503130acd7f759490847
 homepage   : https://github.com/OpenSC/libp11
 license    : LGPL-2.1-or-later
 component  : programming.devel
@@ -19,5 +19,6 @@ build      : |
     %make
 install    : |
     %make_install
+    %install_license COPYING
 check      : |
     %make check

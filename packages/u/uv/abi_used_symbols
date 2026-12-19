@@ -43,7 +43,6 @@ libc.so.6:execvp
 libc.so.6:exit
 libc.so.6:fchmod
 libc.so.6:fcntl
-libc.so.6:fdatasync
 libc.so.6:fdopendir
 libc.so.6:flock
 libc.so.6:fork
@@ -84,7 +83,6 @@ libc.so.6:memcpy
 libc.so.6:memmove
 libc.so.6:memset
 libc.so.6:mkdir
-libc.so.6:mlock
 libc.so.6:mmap
 libc.so.6:mmap64
 libc.so.6:mprotect
@@ -216,5 +214,4 @@ libgcc_s.so.1:_Unwind_GetTextRelBase
 libgcc_s.so.1:_Unwind_Resume
 libgcc_s.so.1:_Unwind_SetGR
 libgcc_s.so.1:_Unwind_SetIP
-libm.so.6:log2f
 libm.so.6:pow

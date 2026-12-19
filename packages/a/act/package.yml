@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
+name       : act
+version    : 0.2.99
+release    : 3
+source     :
+    - https://github.com/nektos/act/archive/refs/tags/v0.2.99.tar.gz : 4dd92764a93c82e8a6a088424677b8eac4f77456e52d3de2b91bb9b21f43232c
+homepage   : https://nektosact.com/
+license    : MIT
+component  : programming.tools
+summary    : A tool to run your GitHub Actions locally
+description: |
+    Act is a tool to let you run and test your GitHub repo's workflows locally using Docker.
+networking : true
+builddeps  :
+    - golang
+rundeps    :
+    - docker
+build      : |
+    %make build VERSION=%version%
+install    : |
+    %install_bin ./dist/local/act
+    %install_license LICENSE

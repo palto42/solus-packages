@@ -5,4 +5,6 @@ kallsyms
 mk_elfconfig
 modpost
 objtool
+resolve_btfids
+sign-file
 sorttable

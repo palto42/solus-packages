@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : broot
-version    : 1.58.0
-release    : 36
+version    : 1.63.0
+release    : 41
 source     :
-    - https://github.com/Canop/broot/archive/refs/tags/v1.58.0.tar.gz : 2e61f7cddafa39417ff1484d24773190c6a472975a400204d901080a6335a652
+    - https://github.com/Canop/broot/archive/refs/tags/v1.63.0.tar.gz : e3543b9946ec281a30168ff8e5781775b9d5a7be38741ea56bd5edf2a7f2480a
 homepage   : https://dystroy.org/broot/
 license    : MIT
 component  : system.utils
@@ -16,9 +16,9 @@ builddeps  :
     - pkgconfig(xcb)
     - rust
 setup      : |
+    export LIBGIT2_NO_VENDOR=1
     %cargo_fetch
 build      : |
-    export LIBGIT2_NOVENDOR=1
     %cargo_build --features clipboard
 install    : |
     %cargo_install
@@ -27,9 +27,9 @@ install    : |
     # Install manpage
     sed -i "s/#date//" man/page
     sed -i "s/#version/%version%/" man/page
-    install -Dm00644 man/page $installdir/usr/share/man/man1/broot.1
+    %install_file man/page ${installdir}/usr/share/man/man1/broot.1
 
     # Install font
-    install -Dm00644 resources/icons/vscode/vscode.ttf $installdir/usr/share/fonts/truetype/vscode.ttf
+    %install_file resources/icons/vscode/vscode.ttf ${installdir}/usr/share/fonts/truetype/vscode.ttf
 check      : |
     %cargo_test

@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kldap
-version    : 26.04.3
-release    : 102
+version    : 26.08.3
+release    : 105
 source     :
-    - https://download.kde.org/stable/release-service/26.04.3/src/kldap-26.04.3.tar.xz : 50d0f6675c13323023fc4305ce516d37884e244231ff82b09be00324e6c9bdbe
+    - https://download.kde.org/stable/release-service/26.08.3/src/kldap-26.08.3.tar.xz : a3460ece61ab2bb48f6eef24375317c22e897336912bc95ba9fecfb0d21597c2
 homepage   : https://kde.org/
 license    :
     - BSD-3-Clause

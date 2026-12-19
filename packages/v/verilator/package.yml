@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : verilator
-version    : '5.050'
-release    : 56
+version    : '5.054'
+release    : 58
 source     :
-    - https://github.com/verilator/verilator/archive/refs/tags/v5.050.tar.gz : ec6723f30c1798b1fbbbed97364f09c431fb4875577c314f37240e99b60a4a04
+    - https://github.com/verilator/verilator/archive/refs/tags/v5.054.tar.gz : 18658731b46922ef660bcb650be0aa503d751e5c17eb9d4644fdfabb11835198
 license    :
     - Artistic-2.0
     - LGPL-3.0-only

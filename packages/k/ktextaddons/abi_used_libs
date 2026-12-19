@@ -5,6 +5,7 @@ libKF6ConfigGui.so.6
 libKF6CoreAddons.so.6
 libKF6I18n.so.6
 libKF6IconThemes.so.6
+libKF6IconWidgets.so.6
 libKF6ItemViews.so.6
 libKF6KIOCore.so.6
 libKF6KIOFileWidgets.so.6
@@ -26,5 +27,6 @@ libQt6TextToSpeech.so.6
 libQt6Widgets.so.6
 libQt6Xml.so.6
 libc.so.6
+libm.so.6
 libqt6keychain.so.1
 libstdc++.so.6

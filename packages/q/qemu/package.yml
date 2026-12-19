@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : qemu
-version    : 11.0.2
-release    : 84
+version    : 11.1.4
+release    : 89
 source     :
-    - https://download.qemu.org/qemu-11.0.2.tar.xz : 3745f6ea88e2e87fe0dc838b2b1d4e0a770bf48e01a1d5a186842a1fff76ccf5
+    - https://download.qemu.org/qemu-11.1.4.tar.xz : 2ec793f6eb71425797906837e05f7539df2ba580810d5bcfcbb06f2dc9b07458
 homepage   : https://www.qemu.org/
 license    : GPL-2.0-only
 component  :
@@ -24,42 +24,7 @@ description: |
     When used as a machine emulator, QEMU can run OSes and programs made for one machine (e.g. an ARM board) on a different machine (e.g. your own PC). By using dynamic translation, it achieves very good performance.
 
     When used as a virtualizer, QEMU achieves near native performances by executing the guest code directly on the host CPU. QEMU supports virtualization when executing under the Xen hypervisor or using the KVM kernel module in Linux. When using KVM, QEMU can virtualize x86, server and embedded PowerPC, and S390 guests.
-patterns   :
-    - arm :
-        - /usr/bin/qemu*-aarch64*
-        - /usr/bin/qemu*-arm*
-    - loong :
-        - /usr/bin/qemu*-loongarch64
-    - mips :
-        - /usr/bin/qemu*-mips*
-    - ppc :
-        - /usr/bin/qemu*-ppc*
-    - riscv :
-        - /usr/bin/qemu*-riscv*
-    - misc :
-        - /usr/bin/qemu*-alpha
-        - /usr/bin/qemu*-avr
-        - /usr/bin/qemu*-hexagon
-        - /usr/bin/qemu*-hppa
-        - /usr/bin/qemu*-m68k
-        - /usr/bin/qemu*-microblaze
-        - /usr/bin/qemu*-microblazeel
-        - /usr/bin/qemu*-or1k
-        - /usr/bin/qemu*-rx
-        - /usr/bin/qemu*-s390x
-        - /usr/bin/qemu*-sh4
-        - /usr/bin/qemu*-sh4eb
-        - /usr/bin/qemu*-sparc*
-        - /usr/bin/qemu*-tricore
-        - /usr/bin/qemu*-xtensa*
-    - docs :
-        - /usr/share/doc
-    - guest-agent :
-        - /usr/bin/qemu-ga
-        - /usr/lib/systemd/system/qemu-guest-agent.service
-        - /usr/lib/tmpfiles.d/qemu-guest-agent.conf
-        - /usr/lib/udev/rules.d/99-qemu-guest-agent.rules
-        - /usr/share/man/man8/qemu-ga.8*
+clang      : true
 builddeps  :
     - pkgconfig(SDL2_image)
     - pkgconfig(alsa)
@@ -114,35 +79,35 @@ rundeps    :
         - edk2-riscv64
     - virtiofsd
 setup      : |
-    ./configure --prefix=/usr \
-                --libdir=%libdir% \
-                --sysconfdir=/etc \
-                --libexecdir=%libdir%/qemu \
-                --localstatedir=/var \
-                --audio-drv-list=pipewire,pa,alsa \
-                --disable-strip \
-                --enable-attr \
-                --enable-bpf \
-                --enable-curl \
-                --enable-curses \
-                --enable-gtk \
-                --enable-kvm \
-                --enable-libnfs \
-                --enable-libusb \
-                --enable-linux-aio \
-                --enable-lto \
-                --enable-opengl \
-                --enable-pie \
-                --enable-png \
-                --enable-sdl-image \
-                --enable-spice \
-                --enable-vhost-net \
-                --enable-virglrenderer \
-                --enable-virtfs \
-                --enable-vnc \
-                --enable-vnc-jpeg \
-                --enable-zstd
-clang      : true
+    ./configure \
+        --prefix=/usr \
+        --libdir=%libdir% \
+        --sysconfdir=/etc \
+        --libexecdir=%libdir%/qemu \
+        --localstatedir=/var \
+        --audio-drv-list=pipewire,pa,alsa \
+        --disable-strip \
+        --enable-attr \
+        --enable-bpf \
+        --enable-curl \
+        --enable-curses \
+        --enable-gtk \
+        --enable-kvm \
+        --enable-libnfs \
+        --enable-libusb \
+        --enable-linux-aio \
+        --enable-lto \
+        --enable-opengl \
+        --enable-pie \
+        --enable-png \
+        --enable-sdl-image \
+        --enable-spice \
+        --enable-vhost-net \
+        --enable-virglrenderer \
+        --enable-virtfs \
+        --enable-vnc \
+        --enable-vnc-jpeg \
+        --enable-zstd
 build      : |
     %make
 install    : |
@@ -150,22 +115,58 @@ install    : |
     %install_license COPYING LICENSE
 
     # Qemu installs this during build..
-    rm -rfv $installdir/{var,usr/include}
+    rm -rfv ${installdir}/{var,usr/include}
 
     # Set capabilities so the bridge helper works.
-    setcap cap_net_admin+ep $installdir/usr/lib64/qemu/qemu-bridge-helper
+    setcap cap_net_admin+ep ${installdir}/usr/lib64/qemu/qemu-bridge-helper
 
     # Qemu-guest-agent
-    install -Dm00644 $pkgfiles/qemu-guest-agent.tmpfiles $installdir/usr/lib/tmpfiles.d/qemu-guest-agent.conf
-    install -Dm00644 $pkgfiles/qemu-guest-agent.service $installdir/usr/lib/systemd/system/qemu-guest-agent.service
-    install -Dm00644 $pkgfiles/99-qemu-guest-agent.rules $installdir/usr/lib/udev/rules.d/99-qemu-guest-agent.rules
+    %install_file ${pkgfiles}/qemu-guest-agent.tmpfiles ${installdir}/usr/lib/tmpfiles.d/qemu-guest-agent.conf
+    %install_file ${pkgfiles}/qemu-guest-agent.service ${installdir}/usr/lib/systemd/system/qemu-guest-agent.service
+    %install_file ${pkgfiles}/99-qemu-guest-agent.rules ${installdir}/usr/lib/udev/rules.d/99-qemu-guest-agent.rules
 
     # Provided by the edk2-ovmf package
-    rm -rfv $installdir/usr/share/qemu/edk2*
-    rm -rfv $installdir/usr/share/qemu/firmware
+    rm -rfv ${installdir}/usr/share/qemu/edk2*
+    rm -rfv ${installdir}/usr/share/qemu/firmware
 
-    find $installdir -type d -empty -print -delete
+    find ${installdir} -type d -empty -print -delete
 check      : |
     unset LD_PRELOAD
     # Currently flaking on aarch64
     %make check V=1 || :
+patterns   :
+    - arm :
+        - /usr/bin/qemu*-aarch64*
+        - /usr/bin/qemu*-arm*
+    - loong :
+        - /usr/bin/qemu*-loongarch64
+    - mips :
+        - /usr/bin/qemu*-mips*
+    - ppc :
+        - /usr/bin/qemu*-ppc*
+    - riscv :
+        - /usr/bin/qemu*-riscv*
+    - misc :
+        - /usr/bin/qemu*-alpha
+        - /usr/bin/qemu*-avr
+        - /usr/bin/qemu*-hexagon
+        - /usr/bin/qemu*-hppa
+        - /usr/bin/qemu*-m68k
+        - /usr/bin/qemu*-microblaze
+        - /usr/bin/qemu*-microblazeel
+        - /usr/bin/qemu*-or1k
+        - /usr/bin/qemu*-rx
+        - /usr/bin/qemu*-s390x
+        - /usr/bin/qemu*-sh4
+        - /usr/bin/qemu*-sh4eb
+        - /usr/bin/qemu*-sparc*
+        - /usr/bin/qemu*-tricore
+        - /usr/bin/qemu*-xtensa*
+    - docs :
+        - /usr/share/doc
+    - guest-agent :
+        - /usr/bin/qemu-ga
+        - /usr/lib/systemd/system/qemu-guest-agent.service
+        - /usr/lib/tmpfiles.d/qemu-guest-agent.conf
+        - /usr/lib/udev/rules.d/99-qemu-guest-agent.rules
+        - /usr/share/man/man8/qemu-ga.8*

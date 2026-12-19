@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : codelite
-version    : 18.4.0
-release    : 30
+version    : 18.5.0
+release    : 32
 source     :
-    - git|https://github.com/eranif/codelite.git : 18.4.0
+    - git|https://github.com/eranif/codelite.git : 18.5.0
 homepage   : https://codelite.org/
 component  : programming.ide
 license    : GPL-2.0-or-later
@@ -18,10 +18,11 @@ builddeps  :
     - pkgconfig(sqlite3)
     - wxwidgets-devel
 setup      : |
-    %cmake -B build \
+    %cmake_ninja \
         -DENABLE_LLDB=0 \
         -DWITH_MYSQL=0 \
 build      : |
-    %make -C build
+    %cmake_build
 install    : |
-    %make_install -C build
+    %cmake_install
+    %install_license COPYING LICENSE

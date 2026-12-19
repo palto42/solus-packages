@@ -117,7 +117,7 @@ libQt6Core.so.6:_ZN7QStringaSE13QLatin1String
 libQt6Core.so.6:_ZN7QStringaSERKS_
 libQt6Core.so.6:_ZN7QThread13currentThreadEv
 libQt6Core.so.6:_ZN8QVariantC1E9QMetaTypePKv
-libQt6Core.so.6:_ZN8QVariantC1ERK10QByteArray
+libQt6Core.so.6:_ZN8QVariantC1EO10QByteArray
 libQt6Core.so.6:_ZN8QVariantC1ERK5QListI7QStringE
 libQt6Core.so.6:_ZN8QVariantC1ERK7QString
 libQt6Core.so.6:_ZN8QVariantC1ERKS_
@@ -182,7 +182,6 @@ libQt6Core.so.6:qt_version_tag
 libQt6DBus.so.6:_Z14qDBusReplyFillRK12QDBusMessageR10QDBusErrorR8QVariant
 libQt6DBus.so.6:_Z41qRegisterNormalizedMetaType_QDBusArgumentRK10QByteArray
 libQt6DBus.so.6:_Z43qRegisterNormalizedMetaType_QDBusObjectPathRK10QByteArray
-libQt6DBus.so.6:_ZN10QDBusErrorC1ERK12QDBusMessage
 libQt6DBus.so.6:_ZN10QDBusErrorC1Ev
 libQt6DBus.so.6:_ZN12QDBusMessage12setArgumentsERK5QListI8QVariantE
 libQt6DBus.so.6:_ZN12QDBusMessage16createMethodCallERK7QStringS2_S2_S2_

@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : kitty
-version    : 0.48.2
-release    : 103
+version    : 0.51.1
+release    : 108
 source     :
-    - https://github.com/kovidgoyal/kitty/releases/download/v0.48.2/kitty-0.48.2.tar.xz : 792a2bbde715bb26839677875a44202f1c30e91a20351842e0a61b5c6a1e666e
+    - https://github.com/kovidgoyal/kitty/releases/download/v0.51.1/kitty-0.51.1.tar.xz : d10050949feed8bfa584eb28c2a458996aa6e96d9c6b199f8f03980e37c42312
     - https://github.com/ryanoasis/nerd-fonts/releases/download/v3.4.0/NerdFontsSymbolsOnly.tar.xz : 7f8c090da3b0eaa7108646bf34cbbb6ed13d5358a72460522108b06c7ecd716a
 homepage   : https://sw.kovidgoyal.net/kitty/
 license    :
@@ -28,6 +28,7 @@ builddeps  :
     - pkgconfig(libxxhash)
     - pkgconfig(python3)
     - pkgconfig(simde)
+    - pkgconfig(slang-compiler)
     - pkgconfig(wayland-protocols)
     - pkgconfig(wayland-scanner)
     - pkgconfig(xcursor)
@@ -41,6 +42,7 @@ rundeps    :
     - libcanberra
     - libpng
     - pygments
+    - shader-slang
 environment: |
     export CGO_CPPFLAGS="${CPPFLAGS}"
     export CGO_CFLAGS="${CFLAGS}"

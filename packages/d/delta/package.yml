@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : delta
-version    : 0.19.2
-release    : 4
+version    : 0.25.0
+release    : 9
 source     :
-    - https://github.com/dandavison/delta/archive/refs/tags/0.19.2.tar.gz : f59b86f8c8dda4d76a3ba34b8553777a20c3b461646917d8e480fac6531bba9f
+    - https://github.com/dandavison/delta/archive/refs/tags/0.25.0.tar.gz : 01039e7f14e2a42c79498b188291f8a739153848fd2b8a0e1613102cb4a940fe
 homepage   : https://dandavison.github.io/delta/
 license    : MIT
 component  : programming.tools
@@ -12,10 +12,17 @@ description: |
     A syntax-highlighting pager for git, diff, and grep output
 networking : true
 builddeps  :
+    - pkgconfig(libgit2)
     - pkgconfig(oniguruma)
     - rust
 checkdeps  :
     - git
+environment: |
+    # Devendor (has trouble with LTO anyway)
+    export RUSTONIG_DYNAMIC_LIBONIG=1
+
+    # Avoid fallback to vendoring if our version isn't accepted
+    export LIBGIT2_NO_VENDOR=1
 setup      : |
     %cargo_fetch
 build      : |
@@ -23,15 +30,18 @@ build      : |
     %cargo_build --all-features
 
     for shell in bash fish zsh; do
-        target/release/delta --generate-completion="$shell" > "${shell}-completion"
+        target/release/delta --generate-completion="${shell}" > "${shell}-completion"
     done
 install    : |
     %cargo_install
     %install_license LICENSE
 
     # Completions
-    install -Dm00644 bash-completion ${installdir}/usr/share/bash-completion/completions/delta
-    install -Dm00644 fish-completion ${installdir}/usr/share/fish/vendor_completions.d/delta.fish
-    install -Dm00644 zsh-completion ${installdir}/usr/share/zsh/site-functions/_delta
+    %install_file bash-completion ${installdir}/usr/share/bash-completion/completions/delta
+    %install_file fish-completion ${installdir}/usr/share/fish/vendor_completions.d/delta.fish
+    %install_file zsh-completion ${installdir}/usr/share/zsh/site-functions/_delta
+
+    # Themes
+    %install_file -t ${installdir}/usr/share/${package} themes.gitconfig
 check      : |
-    %cargo_test
+    %cargo_test --all-features

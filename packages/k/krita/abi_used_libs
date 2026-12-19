@@ -15,9 +15,10 @@ libKF6WidgetsAddons.so.6
 libKSeExpr.so.6
 libKSeExprUI.so.6
 libOpenColorIO.so.2.5
-libOpenEXR-3_4.so.33
+libOpenEXR-3_5.so.34
 libQt6Core.so.6
 libQt6Core5Compat.so.6
+libQt6DBus.so.6
 libQt6Gui.so.6
 libQt6Network.so.6
 libQt6OpenGL.so.6
@@ -49,8 +50,8 @@ libgsl.so.25
 libharfbuzz.so.0
 libheif.so.1
 libjpeg.so.8
-libjxl.so.0.12
-libjxl_threads.so.0.12
+libjxl.so.0.13
+libjxl_threads.so.0.13
 liblcms2.so.2
 liblcms2_fast_float.so.2
 libm.so.6

@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : waypipe
-version    : 0.11.0
-release    : 4
+version    : 0.11.3
+release    : 6
 source     :
-    - https://gitlab.freedesktop.org/mstoeckl/waypipe/-/archive/v0.11.0/waypipe-v0.11.0.tar.gz : dc4741bd4435666b4b45ef9b8354c9f742e9c2c5fb99bb49b2ac4f32a371bcd7
+    - https://gitlab.freedesktop.org/mstoeckl/waypipe/-/archive/v0.11.3/waypipe-v0.11.3.tar.gz : 92482a459eb86bef2dae025ea2eb37f5560aea3d3744a097bed9d284b863a5a6
 homepage   : https://gitlab.freedesktop.org/mstoeckl/waypipe
 license    : MIT
 component  : network.util

@@ -1,21 +1,21 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : buildkit
-version    : 0.32.1
-release    : 13
+version    : 0.35.2
+release    : 21
 source     :
-    - https://github.com/moby/buildkit/archive/refs/tags/v0.32.1.tar.gz : 23370825c523e11655690818c7e9b571f9b7b498383b49f592791b64977265bb
+    - https://github.com/moby/buildkit/archive/refs/tags/v0.35.2.tar.gz : 7912de3a25c79658ce09e48fdc54da27b46d4c118b7d1290b90c0b2e6b932c45
 homepage   : https://github.com/moby/buildkit
 license    : Apache-2.0
 component  : virt
 summary    : Container builder toolkit
 description: |
     Concurrent, cache-efficient, and Dockerfile-agnostic builder toolkit 
+networking : true
 builddeps  :
     - git
     - golang
 rundeps    :
     - containerd
-networking : true
 environment: |
     export GO111MODULE=auto
 

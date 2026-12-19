@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : bovo
-version    : 26.04.3
-release    : 100
+version    : 26.08.3
+release    : 103
 source     :
-    - https://download.kde.org/stable/release-service/26.04.3/src/bovo-26.04.3.tar.xz : bb38f2f9c3c3694d3b9869f5d1d97eda2b1621374f5a85ce2b30a4aefa53549d
+    - https://download.kde.org/stable/release-service/26.08.3/src/bovo-26.08.3.tar.xz : b21fcd3d355336ac71e1aa8be3507421e483216f783be66acb3928c5f72b1da8
 homepage   : https://kde.org/applications/games/org.kde.bovo
 license    :
     - BSD-3-Clause

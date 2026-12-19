@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : krdc
-version    : 26.04.3
-release    : 93
+version    : 26.08.3
+release    : 99
 source     :
-    - https://download.kde.org/stable/release-service/26.04.3/src/krdc-26.04.3.tar.xz : 74cd7e55f2a0a72a8211043122bdaaf1d15fe8393466baa57b593feb3ae1fd04
+    - https://download.kde.org/stable/release-service/26.08.3/src/krdc-26.08.3.tar.xz : 9700a20bc4b45abeaae0731e47aaf75321089ac8f4011e66e52d7e5afcd08e4c
 homepage   : https://kde.org/applications/internet/org.kde.krdc
 license    :
     - BSD-3-Clause

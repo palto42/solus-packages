@@ -10,6 +10,7 @@ libc.so.6:bcmp
 libc.so.6:bind
 libc.so.6:calloc
 libc.so.6:chdir
+libc.so.6:chmod
 libc.so.6:chroot
 libc.so.6:clock_gettime
 libc.so.6:clock_nanosleep
@@ -106,7 +107,6 @@ libc.so.6:recvmsg
 libc.so.6:rmdir
 libc.so.6:sched_getaffinity
 libc.so.6:sched_yield
-libc.so.6:send
 libc.so.6:sendmsg
 libc.so.6:setgid
 libc.so.6:setgroups
@@ -123,6 +123,7 @@ libc.so.6:socket
 libc.so.6:socketpair
 libc.so.6:stat64
 libc.so.6:strlen
+libc.so.6:symlink
 libc.so.6:syscall
 libc.so.6:sysconf
 libc.so.6:sysinfo
