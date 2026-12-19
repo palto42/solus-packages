@@ -1,8 +1,8 @@
 name       : epsonscan2
-version    : 6.7.91
-release    : 7
+version    : 6.7.94
+release    : 8
 source     :
-    - https://download-center.epson.com/f/module/b35a1723-196e-44d9-b272-6cfd3e0e6349/epsonscan2-6.7.91.1-1.src.tar.gz : b26e75aa1fe56213891a15e4b9b00d750135c59daad4567aa0233560a3797f09
+    - https://download-center.epson.com/f/module/ad39b0da-850b-4e39-b8e0-500dd0ac1167/epsonscan2-6.7.94.0-1.src.tar.gz : 4fbf42d00b6d2078719a655158c677c9cccce6b53e56bc1ca89c97bab26f0350
 homepage   : https://support.epson.net/linux/en/epsonscan2.php
 license    : GPL-2.1-or-later
 component  : office

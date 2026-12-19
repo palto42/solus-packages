@@ -1334,6 +1334,38 @@
             <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02C5/ALL/ES02C5.json</Path>
             <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02C5/ConvertTable.json</Path>
             <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02C5/ES02C5.dti</Path>
+            <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02C9/ALL/ES02C9.json</Path>
+            <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02C9/ConvertTable.json</Path>
+            <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02C9/ES02C9.dti</Path>
+            <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02CA/ALL/ES02CA.json</Path>
+            <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02CA/ConvertTable.json</Path>
+            <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02CA/ES02CA.dti</Path>
+            <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02CB/ALL/ES02CB.json</Path>
+            <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02CB/ConvertTable.json</Path>
+            <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02CB/ES02CB.dti</Path>
+            <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02CC/ConvertTable.json</Path>
+            <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02CC/ES02CC.dti</Path>
+            <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02CC/JP/ES02CC.json</Path>
+            <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02CC/WW/ES02CC.json</Path>
+            <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02CD/ConvertTable.json</Path>
+            <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02CD/ES02CD.dti</Path>
+            <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02CD/JP/ES02CD.json</Path>
+            <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02CD/WW/ES02CD.json</Path>
+            <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02CE/ALL/ES02CE.json</Path>
+            <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02CE/ConvertTable.json</Path>
+            <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02CE/ES02CE.dti</Path>
+            <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02CF/ALL/ES02CF.json</Path>
+            <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02CF/ConvertTable.json</Path>
+            <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02CF/ES02CF.dti</Path>
+            <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02D0/ALL/ES02D0.json</Path>
+            <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02D0/ConvertTable.json</Path>
+            <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02D0/ES02D0.dti</Path>
+            <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02D1/ALL/ES02D1.json</Path>
+            <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02D1/ConvertTable.json</Path>
+            <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02D1/ES02D1.dti</Path>
+            <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02D2/ALL/ES02D2.json</Path>
+            <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02D2/ConvertTable.json</Path>
+            <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ES02D2/ES02D2.dti</Path>
             <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ESA001/ALL/ESA001.json</Path>
             <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ESA001/ConvertTable.json</Path>
             <Path fileType="library">/usr/lib64/epsonscan2/Resources/Models/ESA001/ESA001.dti</Path>
@@ -1969,20 +2001,20 @@
             <Path fileType="library">/usr/lib64/sane/libsane-epsonscan2.so.1</Path>
             <Path fileType="library">/usr/lib64/sane/libsane-epsonscan2.so.1.0.0</Path>
             <Path fileType="data">/usr/share/applications/epsonscan2.desktop</Path>
-            <Path fileType="doc">/usr/share/doc/epsonscan2-6.7.91-1/AUTHORS</Path>
-            <Path fileType="doc">/usr/share/doc/epsonscan2-6.7.91-1/COPYING</Path>
-            <Path fileType="doc">/usr/share/doc/epsonscan2-6.7.91-1/LICENSE</Path>
-            <Path fileType="doc">/usr/share/doc/epsonscan2-6.7.91-1/NEWS</Path>
-            <Path fileType="doc">/usr/share/doc/epsonscan2-6.7.91-1/README</Path>
-            <Path fileType="doc">/usr/share/doc/epsonscan2-6.7.91-1/README_fr</Path>
+            <Path fileType="doc">/usr/share/doc/epsonscan2-6.7.94-1/AUTHORS</Path>
+            <Path fileType="doc">/usr/share/doc/epsonscan2-6.7.94-1/COPYING</Path>
+            <Path fileType="doc">/usr/share/doc/epsonscan2-6.7.94-1/LICENSE</Path>
+            <Path fileType="doc">/usr/share/doc/epsonscan2-6.7.94-1/NEWS</Path>
+            <Path fileType="doc">/usr/share/doc/epsonscan2-6.7.94-1/README</Path>
+            <Path fileType="doc">/usr/share/doc/epsonscan2-6.7.94-1/README_fr</Path>
             <Path fileType="data">/usr/share/licenses/epsonscan2/LICENSE</Path>
             <Path fileType="data">/usr/share/metainfo/net.epson.epsonscan2.metainfo.xml</Path>
         </Files>
     </Package>
     <History>
-        <Update release="7">
-            <Date>2026-08-15</Date>
-            <Version>6.7.91</Version>
+        <Update release="8">
+            <Date>2026-12-19</Date>
+            <Version>6.7.94</Version>
             <Comment>Packaging update</Comment>
             <Name>Matthias Homann</Name>
             <Email>palto@mailbox.org</Email>
