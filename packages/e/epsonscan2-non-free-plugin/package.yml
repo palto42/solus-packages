@@ -1,8 +1,8 @@
 name       : epsonscan2-non-free-plugin
-version    : 1.0.0.6
-release    : 5
+version    : 1.0.0.7
+release    : 6
 source     :
-    - https://download-center.epson.com/f/module/ee3a3a45-95aa-4c80-b14d-ad4cff5f7428/epsonscan2-bundle-6.7.90.0.x86_64.deb.tar.gz : 4073188052dcad04dcd768bb6742a3fa68cbf5bdf0ffb3096c628e62b7131708
+    - https://download-center.epson.com/f/module/4c785440-32b9-4e17-bb60-5a82c92341dc/epsonscan2-bundle-6.7.94.0.x86_64.deb.tar.gz : c576ddf6f2478f3598791cdb52f9ae6e37476e653bb7ec6c7b568bcc090d9311
 homepage   : https://support.epson.net/linux/en/epsonscan2.php
 license    : proprietary
 component  : office

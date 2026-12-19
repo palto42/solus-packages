@@ -11,7 +11,6 @@ UNKNOWN:_ZN18esintA1_SYMBOL_51220L2L_PICE_Release_MemEh
 UNKNOWN:_ZN18esintA1_SYMBOL_51221L2L_PICE_Allocate_MemEh
 UNKNOWN:_ZN18esintA1_SYMBOL_51223Shading_Correction_PICEE16stScanning_Param
 UNKNOWN:_ZN18esintA1_SYMBOL_51229Calc_Sht_Time_Req_Type_2_PICEE16stScanning_ParamjjP7stShiftj
-UNKNOWN:_ZN19CPDFScanLib_OCR_PDFC1Ev
 UNKNOWN:_ZN5FocusC1EP16tagIMAGE_SETTINGP17tagFILTER_SETTINGh
 libc.so.6:_IO_putc
 libc.so.6:__assert_fail
@@ -78,6 +77,7 @@ libc.so.6:ftello64
 libc.so.6:ftok
 libc.so.6:fwrite
 libc.so.6:getenv
+libc.so.6:geteuid
 libc.so.6:gethostbyname
 libc.so.6:getpid
 libc.so.6:getsockname
@@ -319,6 +319,7 @@ libstdc++.so.6:_ZSt25__throw_bad_function_callv
 libstdc++.so.6:_ZSt28_Rb_tree_rebalance_for_erasePSt18_Rb_tree_node_baseRS_
 libstdc++.so.6:_ZSt29_Rb_tree_insert_and_rebalancebPSt18_Rb_tree_node_baseS0_RS_
 libstdc++.so.6:_ZSt4cerr
+libstdc++.so.6:_ZSt4cout
 libstdc++.so.6:_ZSt4endlIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_
 libstdc++.so.6:_ZSt7getlineIcSt11char_traitsIcESaIcEERSt13basic_istreamIT_T0_ES7_RSbIS4_S5_T1_ES4_
 libstdc++.so.6:_ZSt7nothrow
@@ -326,11 +327,14 @@ libstdc++.so.6:_ZSt9terminatev
 libstdc++.so.6:_ZSt9use_facetISt5ctypeIcEERKT_RKSt6locale
 libstdc++.so.6:_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc
 libstdc++.so.6:_ZTISt13runtime_error
+libstdc++.so.6:_ZTISt16invalid_argument
 libstdc++.so.6:_ZTISt8bad_cast
 libstdc++.so.6:_ZTISt9bad_alloc
+libstdc++.so.6:_ZTISt9exception
 libstdc++.so.6:_ZTIb
 libstdc++.so.6:_ZTIi
 libstdc++.so.6:_ZTTSt14basic_ifstreamIcSt11char_traitsIcEE
+libstdc++.so.6:_ZTTSt14basic_ofstreamIcSt11char_traitsIcEE
 libstdc++.so.6:_ZTTSt18basic_stringstreamIcSt11char_traitsIcESaIcEE
 libstdc++.so.6:_ZTTSt19basic_istringstreamIcSt11char_traitsIcESaIcEE
 libstdc++.so.6:_ZTTSt19basic_ostringstreamIcSt11char_traitsIcESaIcEE
@@ -341,6 +345,7 @@ libstdc++.so.6:_ZTVN10__cxxabiv121__vmi_class_type_infoE
 libstdc++.so.6:_ZTVSt13basic_filebufIcSt11char_traitsIcEE
 libstdc++.so.6:_ZTVSt13runtime_error
 libstdc++.so.6:_ZTVSt14basic_ifstreamIcSt11char_traitsIcEE
+libstdc++.so.6:_ZTVSt14basic_ofstreamIcSt11char_traitsIcEE
 libstdc++.so.6:_ZTVSt15basic_streambufIcSt11char_traitsIcEE
 libstdc++.so.6:_ZTVSt15basic_stringbufIcSt11char_traitsIcESaIcEE
 libstdc++.so.6:_ZTVSt18basic_stringstreamIcSt11char_traitsIcESaIcEE

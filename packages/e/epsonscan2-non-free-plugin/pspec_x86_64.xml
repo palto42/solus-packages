@@ -113,12 +113,12 @@
             <Path fileType="library">/usr/lib64/epsonscan2/non-free-exec/libimf6.so</Path>
             <Path fileType="library">/usr/lib64/epsonscan2/non-free-exec/libpdflib.so</Path>
             <Path fileType="library">/usr/lib64/epsonscan2/non-free-exec/pdfplugin</Path>
-            <Path fileType="doc">/usr/share/doc/epsonscan2-non-free-plugin-1.0.0.6-1/COPYING.EPSON</Path>
-            <Path fileType="doc">/usr/share/doc/epsonscan2-non-free-plugin-1.0.0.6-1/COPYING_fr.EPSON</Path>
-            <Path fileType="doc">/usr/share/doc/epsonscan2-non-free-plugin-1.0.0.6-1/NEWS</Path>
-            <Path fileType="doc">/usr/share/doc/epsonscan2-non-free-plugin-1.0.0.6-1/changelog.Debian</Path>
-            <Path fileType="doc">/usr/share/doc/epsonscan2-non-free-plugin-1.0.0.6-1/copyright</Path>
-            <Path fileType="doc">/usr/share/doc/epsonscan2-non-free-plugin-1.0.0.6-1/copyright_fr</Path>
+            <Path fileType="doc">/usr/share/doc/epsonscan2-non-free-plugin-1.0.0.7-1/COPYING.EPSON</Path>
+            <Path fileType="doc">/usr/share/doc/epsonscan2-non-free-plugin-1.0.0.7-1/COPYING_fr.EPSON</Path>
+            <Path fileType="doc">/usr/share/doc/epsonscan2-non-free-plugin-1.0.0.7-1/NEWS</Path>
+            <Path fileType="doc">/usr/share/doc/epsonscan2-non-free-plugin-1.0.0.7-1/changelog.Debian</Path>
+            <Path fileType="doc">/usr/share/doc/epsonscan2-non-free-plugin-1.0.0.7-1/copyright</Path>
+            <Path fileType="doc">/usr/share/doc/epsonscan2-non-free-plugin-1.0.0.7-1/copyright_fr</Path>
             <Path fileType="data">/usr/share/epsonscan2-ocr/ocr/dic/Rotate.ptn</Path>
             <Path fileType="data">/usr/share/epsonscan2-ocr/ocr/dic/YdrecEN.flt</Path>
             <Path fileType="data">/usr/share/epsonscan2-ocr/ocr/dic/YdrecEN.ptn</Path>
@@ -137,9 +137,9 @@
         </Files>
     </Package>
     <History>
-        <Update release="5">
-            <Date>2026-08-15</Date>
-            <Version>1.0.0.6</Version>
+        <Update release="6">
+            <Date>2026-12-19</Date>
+            <Version>1.0.0.7</Version>
             <Comment>Packaging update</Comment>
             <Name>Matthias Homann</Name>
             <Email>palto@mailbox.org</Email>
